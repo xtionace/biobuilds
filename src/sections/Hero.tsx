@@ -1,13 +1,58 @@
+import { useCallback } from "react"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
+import { heroFireTestPoster, videos } from "@/assets"
+
+/** Max seconds of the hero clip before it loops back to start. */
+const LOOP_DURATION = 5
 
 export function Hero() {
+  const initVideo = useCallback((video: HTMLVideoElement | null) => {
+    if (!video) return
+    video.playbackRate = 0.5
+
+    // Loop back to the start after LOOP_DURATION seconds of real video time
+    const onTimeUpdate = () => {
+      if (video.currentTime >= LOOP_DURATION) {
+        video.currentTime = 0
+      }
+    }
+    video.addEventListener("timeupdate", onTimeUpdate)
+  }, [])
+
   return (
     <section
       id="hero"
-      className="relative flex min-h-[calc(100vh-4rem)] items-center justify-center bg-gradient-to-br from-neutral-900 via-neutral-800 to-neutral-700 text-white"
+      className="relative flex min-h-[calc(100vh-4rem)] items-center justify-center overflow-hidden bg-gradient-to-br from-neutral-900 via-neutral-800 to-neutral-700 text-white"
     >
-      <div className="mx-auto max-w-4xl px-4 text-center md:px-8">
+      {/* Background Video — scaled up to crop edges and reduce visible shake */}
+      <video
+        ref={initVideo}
+        autoPlay
+        muted
+        loop
+        playsInline
+        poster={heroFireTestPoster}
+        className="absolute inset-0 size-full scale-125 object-cover blur-[0.5px]"
+      >
+        <source src={videos.heroFireTest} type="video/mp4" />
+      </video>
+
+      {/* Dot-grid texture — masks video softness */}
+      <div
+        className="absolute inset-0 z-[1] opacity-[0.07]"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle, white 0.8px, transparent 0.8px)",
+          backgroundSize: "4px 4px",
+        }}
+      />
+
+      {/* Dark Overlay */}
+      <div className="absolute inset-0 z-[2] bg-black/60" />
+
+      {/* Content */}
+      <div className="relative z-10 mx-auto max-w-4xl px-4 text-center md:px-8">
         <Badge
           variant="secondary"
           className="mb-6 bg-white/10 text-white hover:bg-white/20"
@@ -33,7 +78,7 @@ export function Hero() {
             variant="outline"
             size="lg"
             asChild
-            className="border-white/30 text-white hover:bg-white/10 hover:text-white"
+            className="border-white/30 bg-transparent text-white hover:bg-white/10 hover:text-white"
           >
             <a href="#benefits">Learn More</a>
           </Button>

@@ -22,3 +22,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Raw media files (keep only optimized web assets)
+src/assets/Fiber/
+*.mov
+*.MOV
+*.HEIC
+*.heic
+src/assets/Fiber/
+
+# Raw unoptimized assets (large HEIC/MOV/PNG originals)
+src/assets/Fiber/

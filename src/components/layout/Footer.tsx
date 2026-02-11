@@ -1,4 +1,5 @@
 import { Facebook, Instagram, MapPin, Phone, Mail } from "lucide-react"
+import { Logo } from "@/components/Logo"
 
 const navLinks = [
   { label: "Home", href: "#hero" },
@@ -21,12 +22,7 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           {/* Brand Column */}
           <div>
-            <p className="text-xl font-bold tracking-tight">
-              <span className="text-primary">Bio</span>Builds
-            </p>
-            <p className="mt-3 text-sm text-neutral-400">
-              Sustainable building blocks from Philippine rice husks.
-            </p>
+            <Logo inverted showTagline />
             <div className="mt-4 flex gap-4">
               {socialLinks.map((social) => (
                 <a
@@ -72,10 +68,10 @@ export function Footer() {
               <li className="flex items-center gap-2">
                 <Mail className="size-4 shrink-0" />
                 <a
-                  href="mailto:info@biobuilds.ph"
+                  href="mailto:sales@biobuildsystems.com"
                   className="transition-colors hover:text-white"
                 >
-                  info@biobuilds.ph
+                  sales@biobuildsystems.com
                 </a>
               </li>
               <li className="flex items-center gap-2">

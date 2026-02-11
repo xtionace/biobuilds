@@ -82,7 +82,8 @@ Key patterns from HempBlockUSA that BioBuilds should adopt:
 #### 1. Hero Section
 - Bold headline establishing unique position: "Sustainable Building Blocks Made from Philippine Rice Husks"
 - Subheadline with value proposition
-- Hero image — eco block product shot or construction scene
+- **Hero background: slow-motion fire test video** — looping, muted, autoplaying video showing a ricecrete eco block withstanding a fire/flame test. Demonstrates fire resistance in a dramatic, visually compelling way. Fallback to a still frame for browsers that don't autoplay video.
+- Dark overlay on video with white text (per Canva brand mood — high-contrast, architectural feel)
 - Primary CTA: "Contact Us" / "Learn More"
 - Secondary CTA: scroll to product section
 
@@ -128,7 +129,7 @@ Key patterns from HempBlockUSA that BioBuilds should adopt:
 
 #### 6. Contact Section
 - Phone number(s)
-- Email address
+- Email: sales@biobuildsystems.com
 - Social media links (Facebook, Instagram)
 - Office/factory location
 - Simple CTA: "Get in touch for pricing and availability"
@@ -175,7 +176,7 @@ Key patterns from HempBlockUSA that BioBuilds should adopt:
 
 | Section | Primary Content | CTA |
 |---------|----------------|-----|
-| Hero | Headline + value prop + hero image | Contact Us / Learn More |
+| Hero | Headline + value prop + fire test video background | Contact Us / Learn More |
 | Benefits | 6-8 icon cards with brief descriptions | See Our Product |
 | Product | Specs, materials, use cases, photos | Contact for Pricing |
 | Why Rice Husks | PH rice stats, comparison table, environmental impact | Learn More |
@@ -186,20 +187,35 @@ Key patterns from HempBlockUSA that BioBuilds should adopt:
 
 ## 7. Design Direction
 
-### Visual Style (Referencing HempBlockUSA, Adapted for BioBuilds)
+### Brand Assets
 
-- **Clean, modern layout** with generous whitespace — not cluttered
-- **Earth tones as primary palette**:
-  - Greens (sustainable, natural)
-  - Warm grays and taupes (concrete, building materials)
-  - Golden/amber accents (rice, harvest, warmth)
-  - White backgrounds for content sections
-- **Photography-driven** — big, bold images of blocks, construction, rice fields, finished structures
-- **Trust layout patterns from HempBlockUSA**:
+- **Logo**: `src/assets/biobuilds-logo.png` — two-tone wordmark: "bio" in dark charcoal (#3C3C3C), "builds" in warm gold/brown (#9E7A38), tagline "natural home building systems" beneath in light gray. The logo uses a geometric frame motif (overlapping rectangles) at top-right.
+- **Brand mood board**: [Canva reference site](https://biobuilds.my.canva.site/) — NOT for content, but for visual tone and layout feel:
+  - High-end architectural / interior design aesthetic
+  - Large full-bleed photography with dark overlays and white text
+  - Generous whitespace and minimalist typography
+  - Section breaks using full-width images
+  - Muted, sophisticated palette — charcoal, warm neutrals, natural textures
+  - Team/people photography with clean card layouts
+  - Portfolio-style project showcases
+  - Testimonials with clean quote styling
+
+### Visual Style (Refined: Canva Mood + HempBlockUSA Structure)
+
+- **Architectural minimalism** — the Canva reference's high-end, spacious feel applied to a building materials site
+- **Dark hero sections** with full-bleed imagery/video and white overlay text (per Canva mood)
+- **Earth tones as primary palette** (aligned with logo colors):
+  - Dark charcoal (#3C3C3C) — primary dark, headings, hero backgrounds
+  - Warm gold/brown (#9E7A38) — accent color, CTAs, highlights (from logo)
+  - Warm grays and taupes — concrete textures, section backgrounds
+  - Clean white — content section backgrounds
+  - Soft neutrals — body text, subtle borders
+- **Photography & video-driven** — big, bold images of blocks, construction, rice fields, finished structures; hero features video content
+- **Trust layout patterns from HempBlockUSA** (adapted with Canva's cleaner aesthetic):
   - Benefits icon grid
-  - Full-width hero with overlay text
+  - Full-width hero with overlay text / video background
   - Alternating content sections (text left/image right, then reverse)
-  - Strong CTAs in contrasting colors
+  - Strong CTAs in warm gold accent color
   - Partner/certification logos strip
 
 ### shadcn/ui Configuration (Pre-installed)
@@ -235,7 +251,7 @@ Use this as the design system foundation. Add shadcn components via `pnpm dlx sh
 | UI Components | shadcn/ui (base-nova) | Pre-configured, add components as needed |
 | Icons | Lucide React | Configured in shadcn |
 | Package Manager | pnpm | Already in use |
-| Deployment | Static hosting (Vercel, Netlify, or similar) | `pnpm build` → static files |
+| Deployment | DreamHost Shared Hosting | SFTP/SSH deploy to biobuildsystems.com |
 
 **No backend, no database, no API, no forms.**
 
@@ -246,7 +262,7 @@ Path alias `@/` maps to `./src/`.
 ## 9. Site Map
 
 ```
-biobuilds.com (Single Page)
+biobuildsystems.com (Single Page)
 │
 ├── #hero          — Hero / Landing
 ├── #benefits      — Benefits Grid
@@ -299,13 +315,27 @@ biobuilds/
 
 ## 11. Implementation Phases
 
-### Phase 1: Foundation (Current Priority)
+### Phase 1: Foundation ✅
 - [x] Project scaffolding (Vite + React + Tailwind + shadcn)
-- [ ] Install needed shadcn components (Button, Card, Badge, Separator, etc.)
-- [ ] Layout components: Header (sticky), Footer
-- [ ] Hero section with placeholder content and CTA
-- [ ] Basic responsive structure (mobile-first)
-- [ ] Anchor navigation between sections
+- [x] Install needed shadcn components (Button, Card, Badge, Separator, Sheet)
+- [x] Layout components: Header (sticky with mobile Sheet menu), Footer
+- [x] Hero section with headline, subheadline, and CTA buttons
+- [x] Reusable Section wrapper component
+- [x] Basic responsive structure (mobile-first)
+- [x] Anchor navigation between sections with smooth scroll
+- [x] Placeholder sections for all content areas
+
+### Phase 1.5: Look & Feel (Brand Identity & Visual Polish)
+Apply the BioBuilds brand identity and visual mood across the site before building out content sections. This ensures every subsequent section is built on the correct visual foundation.
+
+- [ ] **Logo integration** — Replace text-only "BioBuilds" in Header and Footer with the actual logo asset (`src/assets/biobuilds-logo.png`); size appropriately for header (compact) and footer
+- [ ] **Color palette update** — Update CSS custom properties in `src/index.css` to match brand colors: dark charcoal (#3C3C3C), warm gold/brown (#9E7A38), supporting neutrals; ensure primary, accent, and background tokens align with logo palette
+- [ ] **Typography selection** — Choose and integrate a clean sans-serif font (e.g., Inter or DM Sans) that matches the Canva mood's architectural minimalism; configure via Tailwind/CSS
+- [ ] **Hero video background** — Replace the solid gradient hero with a looping, muted, autoplay slow-motion fire test video background; add dark overlay for text legibility; provide a poster/fallback image for non-autoplay browsers
+- [ ] **Dark hero aesthetic** — Style the hero to match the Canva mood: full-viewport dark section with white text overlay, generous spacing, cinematic feel
+- [ ] **Section visual rhythm** — Establish alternating section background treatment (white / light neutral / dark) following the Canva mood's spacing and contrast patterns
+- [ ] **CTA styling** — Update primary Button/CTA to use the warm gold accent color; ensure hover/focus states are polished
+- [ ] **Favicon & meta** — Add BioBuilds favicon derived from logo; update page title and basic meta tags
 
 ### Phase 2: Core Content Sections
 - [ ] Benefits grid section with icons
@@ -375,7 +405,35 @@ biobuilds/
 
 ---
 
-## 15. Reference
+## 15. Deployment
+
+### Domain
+- **URL**: https://biobuildsystems.com
+- **Email**: sales@biobuildsystems.com
+
+### Hosting — DreamHost Shared Unlimited
+- **Server**: IAD1-SHARED-B8-34
+- **Host**: iad1-shared-b8-34.dreamhost.com
+- **Username**: xtionace
+- **Port**: 22 (SFTP/SSH)
+- **Shell**: /usr/bin/zsh
+- **Path**: /home/xtionace
+- **Web root**: /home/xtionace/biobuildsystems.com (standard DreamHost convention)
+
+### Deploy Process
+1. `pnpm build` → generates static files in `dist/`
+2. Upload `dist/` contents to web root via SFTP/SSH:
+   ```bash
+   rsync -avz --delete dist/ xtionace@iad1-shared-b8-34.dreamhost.com:~/biobuildsystems.com/
+   ```
+   Or via SCP:
+   ```bash
+   scp -r dist/* xtionace@iad1-shared-b8-34.dreamhost.com:~/biobuildsystems.com/
+   ```
+
+---
+
+## 16. Reference
 
 ### Inspiration
 - [HempBlockUSA.com](https://hempblockusa.com/) — Primary reference for site structure, content strategy, and trust-building patterns
