@@ -1,0 +1,388 @@
+# BioBuilds — Marketing Website PRD
+
+## 1. Executive Summary
+
+BioBuilds is a Philippines-based company producing sustainable building blocks made from **rice husks and lime** — called **eco blocks** or **ricecrete blocks**. This marketing website serves as the company's digital presence: educating visitors about the product, building credibility, and driving inquiries.
+
+The site is modeled after industry leaders like [HempBlockUSA.com](https://hempblockusa.com/) — a professional, content-rich marketing site that communicates product value through clear sections on products, benefits, services, pricing, and team credibility. BioBuilds adapts this proven structure for the Philippine market, substituting rice husks for hemp (hemp is illegal in the Philippines, but rice husks are abundantly available as agricultural waste).
+
+**MVP Goal:** Launch a professional marketing website that positions BioBuilds as a credible, innovative building materials company and educates the Philippine market on ricecrete eco blocks as a sustainable, affordable alternative to traditional concrete blocks.
+
+---
+
+## 2. Mission
+
+**Mission Statement:** Present BioBuilds as the Philippines' leading producer of rice-husk eco blocks — a sustainable, affordable, and high-performance alternative to traditional concrete blocks — and educate builders, contractors, and architects on why ricecrete is the future of Philippine construction.
+
+### Core Principles
+
+1. **Clarity First** — Visitors understand the product within seconds of landing
+2. **Credibility Through Content** — Product specs, benefits, use cases, and real data (inspired by HempBlockUSA's technical data sheets and certifications approach)
+3. **Visual Impact** — Strong imagery: product close-ups, construction in progress, raw materials, finished projects
+4. **Mobile-Ready** — Philippine users browse primarily on mobile; responsive design is essential
+5. **Simple & Fast** — Static site, no bloat, fast load on Philippine mobile networks
+
+---
+
+## 3. Target Audience
+
+### Primary: Builders, Contractors & Architects (Philippines)
+- Looking for affordable, sustainable building materials
+- Need to understand product specs, strength, pricing, and availability
+- Want to see real-world applications and construction examples
+- Practical decision-makers — care about cost savings, build speed, and durability
+
+### Secondary: Property Developers & Eco-Conscious Buyers
+- Interested in green building and sustainable construction
+- Want to understand environmental benefits vs traditional concrete hollow blocks (CHB)
+- May be looking for LEED or BERDE green building certification support
+
+### Tertiary: Potential Partners & Investors
+- Want to understand the business, technology, and market opportunity
+- Philippine agricultural sector partners (rice mills, farmers)
+
+---
+
+## 4. Competitive Analysis — HempBlockUSA.com
+
+Key patterns from HempBlockUSA that BioBuilds should adopt:
+
+### Site Structure (What Works)
+- **Hero with bold positioning** — "America's ONLY Supplier of..." — strong unique value proposition
+- **Benefits grid** — Visual icon grid showing key properties (Fast Assembly, Thermal, Load Bearing, Fire Resistant, Termite Proof, etc.)
+- **Product pages with specs** — Detailed product dimensions, weight, use cases, block types
+- **Services section** — Architecture, Engineering, Quotation/Logistics/Technical Support
+- **About page with team bios** — Founder story, credentials, vision statement
+- **Pricing page** — Indicative pricing with "contact for quote" CTA
+- **Technical data sheet downloads** — PDFs for product certifications and specs
+- **Trust signals** — Member of industry associations, partner logos, certifications
+- **Strong CTAs throughout** — "Contact Us Today" buttons on every section
+- **Footer with full nav, social links, contact info**
+
+### What BioBuilds Should Adapt
+- Replace hemp references with rice husk / ricecrete
+- Philippine market context: peso pricing, local building codes (NSCP), Philippine Green Building Code
+- Simpler service offering initially (no architecture/engineering service yet)
+- Filipino/English bilingual consideration for future
+- Facebook and Viber as primary social channels (not LinkedIn/Twitter focus)
+
+### What BioBuilds Should Skip (MVP)
+- Materials estimator tool (future enhancement)
+- Blog / news section
+- E-commerce / online ordering
+- Contact form with file uploads (keep it simple: phone, email, social)
+- Multiple product lines (start with one core block product)
+
+---
+
+## 5. MVP Scope
+
+### Pages / Sections (Single-Page with Anchor Navigation)
+
+#### 1. Hero Section
+- Bold headline establishing unique position: "Sustainable Building Blocks Made from Philippine Rice Husks"
+- Subheadline with value proposition
+- Hero image — eco block product shot or construction scene
+- Primary CTA: "Contact Us" / "Learn More"
+- Secondary CTA: scroll to product section
+
+#### 2. Benefits Section
+- Visual icon grid (inspired by HempBlockUSA's benefits bar)
+- Key properties with icons:
+  - **Affordable** — Lower cost than traditional CHB
+  - **Sustainable** — Made from agricultural waste
+  - **Thermal Insulation** — Keeps buildings cooler in tropical heat
+  - **Fire Resistant** — Lime-based composition
+  - **Termite Resistant** — Alkaline materials repel termites
+  - **Fast Assembly** — Reduces construction time
+  - **Lightweight** — Easier to transport and handle
+  - **Carbon Negative** — Sequesters CO2 during curing
+- Brief explanatory text under each benefit
+
+#### 3. Product Section
+- What are eco blocks / ricecrete blocks
+- How they're made: rice husks + lime + water
+- Product specifications (dimensions, weight, compressive strength)
+- Block types available
+- Use cases: homes, commercial buildings, partitions, insulation walls
+- Product photo gallery (placeholder images initially)
+
+#### 4. Why Rice Husks? Section
+- The rice husk opportunity in the Philippines
+  - Philippines produces ~19M tons of rice annually → ~4M tons of rice husks
+  - Currently burned or dumped — environmental problem turned into building material
+- Comparison table: Eco Blocks vs Traditional Concrete Hollow Blocks (CHB)
+  - Cost per unit
+  - Weight
+  - Thermal insulation
+  - Carbon footprint
+  - Termite resistance
+  - Fire rating
+- Environmental impact stats
+
+#### 5. About Section
+- Company story and mission
+- Founder / team (placeholder bios)
+- Vision for sustainable Philippine construction
+- "Why we use rice, not hemp" — brief explanation (hemp is illegal in PH; rice husks are abundant, local, and equally effective as a natural fiber aggregate)
+
+#### 6. Contact Section
+- Phone number(s)
+- Email address
+- Social media links (Facebook, Instagram)
+- Office/factory location
+- Simple CTA: "Get in touch for pricing and availability"
+- No form in MVP — just direct contact info
+
+#### 7. Navigation
+- **Header**: Logo + nav links (sticky on scroll)
+  - Links: Home, Benefits, Product, Why Rice Husks, About, Contact
+- **Footer**: Full nav links, social media, contact info, copyright
+
+### Out of Scope (Future Enhancements)
+- Contact form with file uploads
+- Materials estimator / pricing calculator
+- Technical data sheet PDF downloads
+- Blog / news section
+- Multi-language (Filipino/English)
+- E-commerce / online ordering
+- Video content / embedded media
+- Pricing page (provide on request initially)
+- Services page (architecture, engineering partnerships)
+- Gallery page (separate from product section)
+- FAQ page
+
+---
+
+## 6. Content Strategy
+
+### Key Messages (Priority Order)
+
+1. **Eco blocks are a real, proven building material** — not experimental, not a concept
+2. **Made from Philippine rice husks** — turning abundant agricultural waste into high-value building material
+3. **Stronger and more affordable than you think** — comparable to CHB with superior insulation and sustainability
+4. **Built for Philippine conditions** — tropical heat insulation, termite resistance, typhoon durability
+5. **Local production, local impact** — supporting Philippine farmers, reducing imports, creating jobs
+
+### Tone of Voice
+- **Professional but approachable** — not academic or overly technical
+- **Confident** — this is a real product with real performance data
+- **Sustainability-focused without being preachy** — lead with practical benefits (cost, speed, comfort), sustainability is the bonus
+- **Philippine-proud** — local materials, local innovation, local benefit
+- **Inspired by HempBlockUSA's authority** — position BioBuilds as the definitive expert on ricecrete in the Philippines
+
+### Content Per Section
+
+| Section | Primary Content | CTA |
+|---------|----------------|-----|
+| Hero | Headline + value prop + hero image | Contact Us / Learn More |
+| Benefits | 6-8 icon cards with brief descriptions | See Our Product |
+| Product | Specs, materials, use cases, photos | Contact for Pricing |
+| Why Rice Husks | PH rice stats, comparison table, environmental impact | Learn More |
+| About | Company story, team, mission | Contact Us |
+| Contact | Phone, email, social, location | Direct contact info |
+
+---
+
+## 7. Design Direction
+
+### Visual Style (Referencing HempBlockUSA, Adapted for BioBuilds)
+
+- **Clean, modern layout** with generous whitespace — not cluttered
+- **Earth tones as primary palette**:
+  - Greens (sustainable, natural)
+  - Warm grays and taupes (concrete, building materials)
+  - Golden/amber accents (rice, harvest, warmth)
+  - White backgrounds for content sections
+- **Photography-driven** — big, bold images of blocks, construction, rice fields, finished structures
+- **Trust layout patterns from HempBlockUSA**:
+  - Benefits icon grid
+  - Full-width hero with overlay text
+  - Alternating content sections (text left/image right, then reverse)
+  - Strong CTAs in contrasting colors
+  - Partner/certification logos strip
+
+### shadcn/ui Configuration (Pre-installed)
+
+The project uses shadcn/ui with the following configuration:
+- **Style**: base-nova
+- **Base color**: neutral
+- **Icon library**: Lucide
+- **CSS variables**: enabled
+- **Path aliases**: `@/components`, `@/lib`, `@/hooks`, `@/components/ui`
+
+Use this as the design system foundation. Add shadcn components via `pnpm dlx shadcn@latest add <component>` as needed.
+
+### Typography
+- Clear, bold headings — impactful and scannable
+- Body text optimized for mobile readability
+- Use system font stack via Tailwind defaults, or add a clean sans-serif (Inter, DM Sans)
+
+### Responsive Breakpoints
+- Mobile-first (< 768px) — **this is the primary view**
+- Tablet (768px - 1024px)
+- Desktop (> 1024px)
+
+---
+
+## 8. Technology Stack
+
+| Layer | Technology | Notes |
+|-------|-----------|-------|
+| Framework | React 19 + TypeScript | Already scaffolded |
+| Build Tool | Vite 7 | Already configured |
+| Styling | Tailwind CSS 4 | `@tailwindcss/vite` plugin |
+| UI Components | shadcn/ui (base-nova) | Pre-configured, add components as needed |
+| Icons | Lucide React | Configured in shadcn |
+| Package Manager | pnpm | Already in use |
+| Deployment | Static hosting (Vercel, Netlify, or similar) | `pnpm build` → static files |
+
+**No backend, no database, no API, no forms.**
+
+Path alias `@/` maps to `./src/`.
+
+---
+
+## 9. Site Map
+
+```
+biobuilds.com (Single Page)
+│
+├── #hero          — Hero / Landing
+├── #benefits      — Benefits Grid
+├── #product       — The Product (Eco Blocks)
+├── #why-rice      — Why Rice Husks?
+├── #about         — About BioBuilds
+└── #contact       — Contact / Get in Touch
+
+Fixed Header: Logo + Nav (Home | Benefits | Product | Why Rice Husks | About | Contact)
+Footer: Full nav + social + contact info + copyright
+```
+
+Single-page with smooth-scroll anchor navigation. Can split into React Router routes later if content grows significantly.
+
+---
+
+## 10. Project Structure
+
+```
+biobuilds/
+├── src/
+│   ├── components/
+│   │   ├── ui/               # shadcn/ui primitives (Button, Card, Badge, etc.)
+│   │   └── layout/           # Header, Footer, Navigation
+│   ├── sections/             # Page sections (Hero, Benefits, Product, etc.)
+│   │   ├── Hero.tsx
+│   │   ├── Benefits.tsx
+│   │   ├── Product.tsx
+│   │   ├── WhyRice.tsx
+│   │   ├── About.tsx
+│   │   └── Contact.tsx
+│   ├── assets/               # Images, icons, static files
+│   ├── lib/                  # Utility functions (cn helper, etc.)
+│   ├── hooks/                # Custom React hooks (if needed)
+│   ├── App.tsx               # Root component — assembles sections
+│   ├── main.tsx              # Entry point
+│   └── index.css             # Tailwind base styles + CSS variables
+├── public/                   # Static assets (favicon, OG images)
+├── components.json           # shadcn/ui config
+├── package.json
+├── vite.config.ts
+├── tsconfig.json
+└── .claude/
+    ├── PRD.md                # This file
+    ├── notes.txt             # Quick project notes
+    └── reference/            # Best practices docs
+```
+
+---
+
+## 11. Implementation Phases
+
+### Phase 1: Foundation (Current Priority)
+- [x] Project scaffolding (Vite + React + Tailwind + shadcn)
+- [ ] Install needed shadcn components (Button, Card, Badge, Separator, etc.)
+- [ ] Layout components: Header (sticky), Footer
+- [ ] Hero section with placeholder content and CTA
+- [ ] Basic responsive structure (mobile-first)
+- [ ] Anchor navigation between sections
+
+### Phase 2: Core Content Sections
+- [ ] Benefits grid section with icons
+- [ ] Product section with specs and placeholder images
+- [ ] Why Rice Husks section with comparison table
+- [ ] About section with company story
+- [ ] Contact section with info
+
+### Phase 3: Polish & Launch
+- [ ] Replace placeholder images with real product photos
+- [ ] Finalize all copy and content
+- [ ] SEO basics: meta tags, Open Graph, favicon, page title
+- [ ] Accessibility pass: alt text, keyboard nav, ARIA labels, contrast
+- [ ] Performance: image optimization, lazy loading
+- [ ] Deploy to production hosting
+
+---
+
+## 12. Success Criteria
+
+- [ ] Site loads fast (< 3s on Philippine mobile networks)
+- [ ] Product value proposition is immediately clear from hero section
+- [ ] All content is readable, professional, and free of placeholder text
+- [ ] Fully responsive across mobile, tablet, and desktop
+- [ ] Smooth anchor navigation between all sections
+- [ ] Contact information is easy to find from any section
+- [ ] Images are optimized for web (WebP where possible)
+- [ ] Builds successfully with `pnpm build` for static deployment
+- [ ] Passes basic accessibility checks (alt text, contrast, keyboard nav)
+- [ ] Looks credible — would convince a Philippine builder/contractor to call
+
+---
+
+## 13. Future Considerations
+
+### Post-MVP Enhancements
+- **Contact form** — Lead capture with project details and file upload (like HempBlockUSA)
+- **Pricing page** — Indicative pricing table with "contact for exact quote"
+- **Services page** — As BioBuilds expands to offer construction support
+- **Gallery page** — Dedicated photo gallery of projects, production, materials
+- **FAQ page** — Common questions about eco blocks, ordering, delivery
+- **Materials estimator** — Calculator for project material needs (like HempBlockUSA's tool)
+- **Technical data sheets** — Downloadable PDF specs and certifications
+- **Blog / news** — Company updates, project showcases, sustainability articles
+- **Multi-language** — Filipino / English toggle
+- **Partner logos strip** — Industry associations, certifications, partners
+- **Testimonials** — Builder/contractor quotes and project case studies
+
+### Technical Improvements
+- **React Router** — Split into pages if content grows too large for single-page
+- **PWA support** — Installable web app for offline brochure access
+- **Analytics** — Google Analytics or Plausible for visitor tracking
+- **CMS integration** — Headless CMS for non-developer content updates
+- **Image CDN** — Cloudinary or similar for automatic image optimization
+
+---
+
+## 14. Risks & Mitigations
+
+| Risk | Impact | Mitigation |
+|------|--------|------------|
+| **No real product images yet** | Site looks unprofessional with stock/placeholder photos | Use high-quality placeholders; design layout so images can be swapped easily; prioritize getting real photos |
+| **Content not finalized** | Delays launch | Write clear placeholder copy that communicates intent; swap in final copy as available |
+| **Slow load on PH mobile** | Users bounce before seeing content | Optimize images aggressively; lazy load below-fold content; target sub-3s load |
+| **Scope creep** | MVP never ships | Strict phase boundaries; defer features explicitly to future phases |
+| **Competitor sites look more established** | BioBuilds seen as less credible | Professional design, solid content, trust signals (even if fewer); quality over quantity |
+
+---
+
+## 15. Reference
+
+### Inspiration
+- [HempBlockUSA.com](https://hempblockusa.com/) — Primary reference for site structure, content strategy, and trust-building patterns
+
+### Key Dependencies
+- [React Documentation](https://react.dev/)
+- [Vite Documentation](https://vitejs.dev/)
+- [Tailwind CSS 4 Documentation](https://tailwindcss.com/)
+- [shadcn/ui Documentation](https://ui.shadcn.com/)
+- [Lucide Icons](https://lucide.dev/)

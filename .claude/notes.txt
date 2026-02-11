@@ -1,0 +1,1 @@
+BioBuilds marketing site — Philippines company making eco blocks (limecrete blocks) from rice husks and lime. Simple static marketing site: React + Vite + Tailwind + shadcn/ui. No backend, no forms, no database. Pages with images, text, and navigation only.

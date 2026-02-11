@@ -1,0 +1,10 @@
+Next: Implement Phase 1 (Foundation) from .claude/PRD.md Section 11:
+- Install needed shadcn components (Button, Card, Badge, Separator, etc.)
+- Build layout components: Header (sticky with anchor nav), Footer
+- Build Hero section with placeholder content and CTA
+- Set up basic responsive structure (mobile-first)
+- Wire up anchor navigation between sections (#hero, #benefits, #product, #why-rice, #about, #contact)
+- Create src/sections/ folder with section components
+- Create src/components/layout/ folder with Header.tsx and Footer.tsx
+
+PRD was fully rewritten based on HempBlockUSA.com competitive analysis. Old copy-paste artifacts from a habit tracker project were removed. See .claude/PRD.md for full details.
