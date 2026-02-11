@@ -12,7 +12,7 @@ import { Badge } from "@/components/ui/badge"
 
 export function Contact() {
   return (
-    <Section id="contact">
+    <Section id="contact" variant="muted">
       {/* Block 1 — Header */}
       <div className="text-center">
         <Badge variant="secondary" className="mb-4">
