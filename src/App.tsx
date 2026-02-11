@@ -3,7 +3,9 @@ import { Footer } from "@/components/layout/Footer"
 import { Hero } from "@/sections/Hero"
 import { Benefits } from "@/sections/Benefits"
 import { Product } from "@/sections/Product"
-import { PlaceholderSection } from "@/sections/Placeholder"
+import { WhyRice } from "@/sections/WhyRice"
+import { About } from "@/sections/About"
+import { Contact } from "@/sections/Contact"
 
 export function App() {
   return (
@@ -13,9 +15,9 @@ export function App() {
         <Hero />
         <Benefits />
         <Product />
-        <PlaceholderSection id="why-rice" title="Why Rice Husks?" />
-        <PlaceholderSection id="about" title="About BioBuilds" variant="dark" />
-        <PlaceholderSection id="contact" title="Contact Us" />
+        <WhyRice />
+        <About />
+        <Contact />
       </main>
       <Footer />
     </>

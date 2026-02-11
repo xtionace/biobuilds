@@ -83,9 +83,8 @@ export function Benefits() {
           Why Choose Eco Blocks?
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-          Ricecrete building blocks deliver real advantages for Philippine
-          builders — better performance, lower cost, and a smaller environmental
-          footprint.
+          Ricecrete building blocks deliver real advantages for builders —
+          better performance, lower cost, and a smaller environmental footprint.
         </p>
       </div>
 

@@ -1,4 +1,4 @@
-import { Facebook, Instagram, MapPin, Phone, Mail } from "lucide-react"
+import { MapPin, Phone, Mail } from "lucide-react"
 import { Logo } from "@/components/Logo"
 
 const navLinks = [
@@ -10,10 +10,6 @@ const navLinks = [
   { label: "Contact", href: "#contact" },
 ] as const
 
-const socialLinks = [
-  { label: "Facebook", href: "#", icon: Facebook },
-  { label: "Instagram", href: "#", icon: Instagram },
-] as const
 
 export function Footer() {
   return (
@@ -23,18 +19,6 @@ export function Footer() {
           {/* Brand Column */}
           <div>
             <Logo inverted showTagline />
-            <div className="mt-4 flex gap-4">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  aria-label={social.label}
-                  className="text-neutral-400 transition-colors hover:text-white"
-                >
-                  <social.icon className="size-5" />
-                </a>
-              ))}
-            </div>
           </div>
 
           {/* Quick Links Column */}
@@ -63,7 +47,12 @@ export function Footer() {
             <ul className="flex flex-col gap-3 text-sm text-neutral-400">
               <li className="flex items-center gap-2">
                 <Phone className="size-4 shrink-0" />
-                <span>+63 (XXX) XXX-XXXX</span>
+                <a
+                  href="tel:+12065957831"
+                  className="transition-colors hover:text-white"
+                >
+                  +1 (206) 595-7831
+                </a>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="size-4 shrink-0" />
@@ -76,7 +65,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <MapPin className="size-4 shrink-0" />
-                <span>Philippines</span>
+                <span>San Carlos City, Negros Occidental</span>
               </li>
             </ul>
           </div>

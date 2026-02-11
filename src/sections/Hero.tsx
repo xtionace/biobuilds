@@ -67,7 +67,7 @@ export function Hero() {
         <p className="mx-auto mt-6 max-w-2xl text-lg text-neutral-300 md:text-xl">
           BioBuilds produces eco-friendly ricecrete blocks — turning abundant
           agricultural waste into high-performance, affordable building materials
-          for the Philippine construction industry.
+          for the construction industry.
         </p>
 
         <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center">

@@ -29,7 +29,7 @@ export function Logo({
             inverted ? "text-neutral-400" : "text-muted-foreground",
           )}
         >
-          Sustainable building blocks from Philippine rice husks.
+          Natural home building systems
         </span>
       )}
     </div>

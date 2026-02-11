@@ -64,7 +64,7 @@ const manufacturingSteps: ManufacturingStep[] = [
     icon: Wheat,
     title: "Rice Husks",
     description:
-      "Abundant agricultural waste from Philippine rice mills — 4 million tons available annually.",
+      "Abundant agricultural waste from local rice mills — 4 million tons available annually.",
   },
   {
     step: 2,
