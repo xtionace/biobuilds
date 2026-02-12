@@ -38,10 +38,10 @@ export function Contact() {
           </CardHeader>
           <CardContent>
             <a
-              href="tel:+12065957831"
+              href="tel:+17015817578"
               className="text-primary hover:underline"
             >
-              +1 (206) 595-7831
+              +1 (701) 581-7578
             </a>
           </CardContent>
         </Card>
