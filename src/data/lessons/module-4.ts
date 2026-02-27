@@ -12,7 +12,7 @@ export const module4Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_blender_beginner_orientation",
+        videoId: "nIoXOplUvAw",
         title: "Blender Beginner Tutorial — Interface and Navigation",
         caption: "Official Blender Foundation beginner orientation. Search 'Blender Fundamentals' on the Blender YouTube channel for their official beginner series.",
       },

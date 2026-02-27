@@ -12,7 +12,7 @@ export const module5Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_freecad_bim_intro",
+        videoId: "IV-nv9ygZPM",
         title: "FreeCAD BIM Workbench — Getting Started for Architecture",
         caption: "FreeCAD BIM/Arch workbench introduction. Search 'FreeCAD BIM architecture tutorial' or look for Yorik van Havre's FreeCAD tutorials on YouTube.",
       },
@@ -77,7 +77,7 @@ export const module5Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_freecad_import_workflow",
+        videoId: "7LbOmSGW9F0",
         title: "FreeCAD — Importing OBJ and Mesh Files for Technical Drawings",
         caption: "How to import external 3D geometry into FreeCAD for technical drawing generation. Search 'FreeCAD import OBJ mesh TechDraw' on YouTube.",
       },
@@ -128,7 +128,7 @@ export const module5Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_freecad_techdraw_floorplan",
+        videoId: "uNjXg-m38aI",
         title: "FreeCAD TechDraw — Generating a Floor Plan from a 3D Model",
         caption: "Using FreeCAD's TechDraw workbench to create a floor plan drawing. Search 'FreeCAD TechDraw floor plan tutorial' on YouTube.",
       },
@@ -174,7 +174,7 @@ export const module5Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_freecad_sections_elevations",
+        videoId: "3zSdeFV6I5o",
         title: "FreeCAD TechDraw — Creating Sections and Elevations",
         caption: "Generating cross-section and elevation drawings in FreeCAD TechDraw. Search 'FreeCAD TechDraw section elevation' on YouTube.",
       },
@@ -225,7 +225,7 @@ export const module5Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_freecad_dimensioning",
+        videoId: "z3w84RfvqaE",
         title: "FreeCAD TechDraw — Dimensioning and Annotation",
         caption: "Adding dimensions, leader lines, and annotations to FreeCAD drawings. Search 'FreeCAD TechDraw dimensioning annotation' on YouTube.",
       },
@@ -276,7 +276,7 @@ export const module5Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_freecad_export_pdf",
+        videoId: "kcmdJ7xa7gg",
         title: "FreeCAD — Exporting Technical Drawings as PDF and DXF",
         caption: "Exporting FreeCAD TechDraw drawings to PDF and DXF for builders and permit submissions. Search 'FreeCAD export PDF DXF' on YouTube.",
       },
@@ -319,7 +319,7 @@ export const module5Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_freecad_complete_drawing_set",
+        videoId: "IV-nv9ygZPM",
         title: "FreeCAD — Complete Architectural Drawing Set Workflow",
         caption: "Watch a complete FreeCAD workflow from 3D model to finished drawing set. Search 'FreeCAD architectural drawings complete tutorial' on YouTube.",
       },
