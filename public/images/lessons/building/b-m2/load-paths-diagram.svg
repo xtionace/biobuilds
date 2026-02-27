@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 420" fill="none">
+  <title>Structural Load Paths in a Bamboo Building</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; }
+    .label { font-size: 12px; fill: #374151; }
+    .label-bold { font-size: 13px; fill: #1f2937; font-weight: 600; }
+    .dim { font-size: 11px; fill: #6b7280; }
+    .title-text { font-size: 18px; fill: #064e3b; font-weight: 700; }
+    .arrow-label { font-size: 11px; fill: #dc2626; font-weight: 600; }
+  </style>
+
+  <rect width="650" height="420" rx="12" fill="#f0fdf4"/>
+  <rect width="650" height="420" rx="12" stroke="#bbf7d0" stroke-width="1.5" fill="none"/>
+
+  <text x="325" y="30" text-anchor="middle" class="title-text">Load Paths in a Bamboo Post-and-Beam Structure</text>
+
+  <!-- Roof -->
+  <path d="M120 110 L325 50 L530 110" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="325" y1="50" x2="325" y2="43" stroke="#f59e0b" stroke-width="1.5"/>
+
+  <!-- Purlins on roof -->
+  <line x1="175" y1="95" x2="475" y2="95" stroke="#84cc16" stroke-width="4" stroke-linecap="round"/>
+  <line x1="152" y1="101" x2="498" y2="101" stroke="#84cc16" stroke-width="4" stroke-linecap="round"/>
+  <line x1="135" y1="107" x2="515" y2="107" stroke="#84cc16" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Ridge beam -->
+  <line x1="310" y1="52" x2="340" y2="52" stroke="#65a30d" stroke-width="6" stroke-linecap="round"/>
+  <text x="352" y="47" class="dim">Ridge beam</text>
+
+  <!-- Rafters -->
+  <line x1="130" y1="110" x2="325" y2="55" stroke="#65a30d" stroke-width="3" stroke-linecap="round"/>
+  <line x1="520" y1="110" x2="325" y2="55" stroke="#65a30d" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Wall plate / top beam -->
+  <line x1="120" y1="115" x2="530" y2="115" stroke="#4d7c0f" stroke-width="5" stroke-linecap="round"/>
+  <text x="545" y="118" class="dim">Wall plate</text>
+
+  <!-- Posts -->
+  <rect x="125" y="115" width="14" height="180" rx="7" fill="#65a30d" stroke="#4d7c0f" stroke-width="1.5"/>
+  <rect x="260" y="115" width="14" height="180" rx="7" fill="#65a30d" stroke="#4d7c0f" stroke-width="1.5"/>
+  <rect x="387" y="115" width="14" height="180" rx="7" fill="#65a30d" stroke="#4d7c0f" stroke-width="1.5"/>
+  <rect x="517" y="115" width="14" height="180" rx="7" fill="#65a30d" stroke="#4d7c0f" stroke-width="1.5"/>
+
+  <!-- Diagonal bracing -->
+  <line x1="139" y1="115" x2="260" y2="260" stroke="#a3e635" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 4"/>
+  <line x1="401" y1="115" x2="524" y2="260" stroke="#a3e635" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 4"/>
+
+  <!-- Foundation plinths -->
+  <rect x="113" y="295" width="38" height="25" rx="4" fill="#d1d5db" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="248" y="295" width="38" height="25" rx="4" fill="#d1d5db" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="375" y="295" width="38" height="25" rx="4" fill="#d1d5db" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="505" y="295" width="38" height="25" rx="4" fill="#d1d5db" stroke="#9ca3af" stroke-width="1.5"/>
+
+  <!-- Ground line -->
+  <line x1="80" y1="320" x2="570" y2="320" stroke="#78716c" stroke-width="2"/>
+  <text x="580" y="323" class="dim">Ground</text>
+
+  <!-- Load arrows: gravity (red, pointing down) -->
+  <g>
+    <!-- Rain/roof load -->
+    <line x1="220" y1="42" x2="220" y2="68" stroke="#dc2626" stroke-width="2" marker-end="url(#arrowRed)"/>
+    <line x1="325" y1="32" x2="325" y2="43" stroke="#dc2626" stroke-width="2" marker-end="url(#arrowRed)"/>
+    <line x1="430" y1="42" x2="430" y2="68" stroke="#dc2626" stroke-width="2" marker-end="url(#arrowRed)"/>
+    <text x="325" y="25" text-anchor="middle" class="arrow-label">↓ Gravity loads (roof, rain)</text>
+  </g>
+
+  <!-- Load flow arrows inside structure (blue) -->
+  <defs>
+    <marker id="arrowBlue" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" markerWidth="8" markerHeight="6" refX="0" refY="3" orient="auto">
+      <path d="M8,0 L0,3 L8,6" fill="#f59e0b"/>
+    </marker>
+  </defs>
+
+  <!-- Blue flow arrows: rafter to wall plate to post to foundation -->
+  <line x1="200" y1="90" x2="145" y2="112" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="132" y1="130" x2="132" y2="285" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="267" y1="130" x2="267" y2="285" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Wind load arrows (amber, horizontal) -->
+  <line x1="80" y1="165" x2="120" y2="165" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="80" y1="200" x2="120" y2="200" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="80" y1="235" x2="120" y2="235" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <text x="73" y="155" text-anchor="end" class="arrow-label">Wind →</text>
+
+  <!-- Legend -->
+  <g transform="translate(80, 345)">
+    <rect width="490" height="60" rx="8" fill="white" stroke="#d1d5db" stroke-width="1"/>
+    <line x1="20" y1="25" x2="45" y2="25" stroke="#dc2626" stroke-width="2.5"/>
+    <text x="52" y="29" class="label">Gravity loads (dead + live)</text>
+    <line x1="200" y1="25" x2="225" y2="25" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="232" y="29" class="label">Load flow path</text>
+    <line x1="350" y1="25" x2="375" y2="25" stroke="#f59e0b" stroke-width="2.5"/>
+    <text x="382" y="29" class="label">Lateral (wind) load</text>
+    <text x="245" y="48" text-anchor="middle" class="dim">All loads must reach the foundation — bracing resists lateral loads</text>
+  </g>
+</svg>

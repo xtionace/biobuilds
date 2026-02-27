@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 350" fill="none">
+  <title>Ricecrete Squeeze Test — Too Wet vs Correct vs Too Dry</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; }
+    .label { font-size: 12px; fill: #374151; }
+    .label-bold { font-size: 14px; fill: #1f2937; font-weight: 700; }
+    .dim { font-size: 11px; fill: #6b7280; }
+    .title-text { font-size: 18px; fill: #064e3b; font-weight: 700; }
+    .bad { font-size: 13px; fill: #dc2626; font-weight: 600; }
+    .good { font-size: 13px; fill: #16a34a; font-weight: 600; }
+  </style>
+
+  <rect width="650" height="350" rx="12" fill="#f0fdf4"/>
+  <rect width="650" height="350" rx="12" stroke="#bbf7d0" stroke-width="1.5" fill="none"/>
+
+  <text x="325" y="30" text-anchor="middle" class="title-text">The Squeeze Test — Getting the Mix Right</text>
+
+  <!-- Test 1: Too Wet -->
+  <g transform="translate(25, 50)">
+    <rect width="185" height="260" rx="10" fill="white" stroke="#fca5a5" stroke-width="1.5"/>
+    <text x="92" y="25" text-anchor="middle" class="bad">✗ Too Wet</text>
+
+    <!-- Hand squeezing -->
+    <path d="M55 80 Q60 65 80 60 Q100 55 110 65 Q120 75 125 85 L130 100 Q132 120 120 130 L60 130 Q48 120 50 100 Z" fill="#fecdd3" stroke="#f87171" stroke-width="1.5"/>
+    <!-- Water dripping -->
+    <path d="M75 130 Q75 145 78 150" stroke="#60a5fa" stroke-width="2" fill="none"/>
+    <circle cx="79" cy="155" r="3" fill="#60a5fa"/>
+    <path d="M95 130 Q95 148 98 155" stroke="#60a5fa" stroke-width="2" fill="none"/>
+    <circle cx="99" cy="160" r="3" fill="#60a5fa"/>
+    <path d="M115 130 Q115 142 116 148" stroke="#60a5fa" stroke-width="2" fill="none"/>
+    <circle cx="117" cy="153" r="3" fill="#60a5fa"/>
+
+    <!-- Mix clump (mushy) -->
+    <ellipse cx="92" cy="110" rx="35" ry="18" fill="#d4a574" stroke="#a3784c" stroke-width="1"/>
+
+    <text x="92" y="190" text-anchor="middle" class="label">Water drips out freely</text>
+    <text x="92" y="206" text-anchor="middle" class="label">when squeezed.</text>
+    <text x="92" y="230" text-anchor="middle" class="dim">Mix is too sloppy —</text>
+    <text x="92" y="246" text-anchor="middle" class="dim">won't hold shape in wall.</text>
+  </g>
+
+  <!-- Test 2: Correct -->
+  <g transform="translate(230, 50)">
+    <rect width="185" height="260" rx="10" fill="white" stroke="#86efac" stroke-width="2"/>
+    <text x="92" y="25" text-anchor="middle" class="good">✓ Just Right</text>
+
+    <!-- Hand squeezing -->
+    <path d="M55 80 Q60 65 80 60 Q100 55 110 65 Q120 75 125 85 L130 100 Q132 120 120 130 L60 130 Q48 120 50 100 Z" fill="#fecdd3" stroke="#f87171" stroke-width="1.5"/>
+
+    <!-- Mix clump (holds shape, slight moisture) -->
+    <ellipse cx="92" cy="110" rx="30" ry="16" fill="#c4956a" stroke="#8b6e4e" stroke-width="1.5"/>
+
+    <!-- Moisture glistening (tiny dots) -->
+    <circle cx="78" cy="105" r="1.5" fill="#93c5fd" opacity="0.7"/>
+    <circle cx="100" cy="108" r="1.5" fill="#93c5fd" opacity="0.7"/>
+
+    <!-- Checkmark -->
+    <circle cx="92" cy="150" r="14" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+    <path d="M83 150 L89 156 L101 144" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="92" y="185" text-anchor="middle" class="label">Ball holds shape.</text>
+    <text x="92" y="201" text-anchor="middle" class="label">Moist but no drips.</text>
+    <text x="92" y="225" text-anchor="middle" class="dim">Surface glistens slightly —</text>
+    <text x="92" y="241" text-anchor="middle" class="dim">perfect for packing into</text>
+    <text x="92" y="257" text-anchor="middle" class="dim">formwork.</text>
+  </g>
+
+  <!-- Test 3: Too Dry -->
+  <g transform="translate(435, 50)">
+    <rect width="185" height="260" rx="10" fill="white" stroke="#fca5a5" stroke-width="1.5"/>
+    <text x="92" y="25" text-anchor="middle" class="bad">✗ Too Dry</text>
+
+    <!-- Hand squeezing -->
+    <path d="M55 80 Q60 65 80 60 Q100 55 110 65 Q120 75 125 85 L130 100 Q132 120 120 130 L60 130 Q48 120 50 100 Z" fill="#fecdd3" stroke="#f87171" stroke-width="1.5"/>
+
+    <!-- Mix crumbling apart -->
+    <ellipse cx="80" cy="115" rx="15" ry="10" fill="#d4a574" stroke="#a3784c" stroke-width="1"/>
+    <ellipse cx="105" cy="112" rx="12" ry="8" fill="#d4a574" stroke="#a3784c" stroke-width="1"/>
+    <!-- Falling pieces -->
+    <ellipse cx="75" cy="140" rx="6" ry="4" fill="#d4a574" opacity="0.7"/>
+    <ellipse cx="92" cy="148" rx="5" ry="3" fill="#d4a574" opacity="0.6"/>
+    <ellipse cx="110" cy="143" rx="4" ry="3" fill="#d4a574" opacity="0.5"/>
+
+    <text x="92" y="185" text-anchor="middle" class="label">Crumbles apart when</text>
+    <text x="92" y="201" text-anchor="middle" class="label">released.</text>
+    <text x="92" y="225" text-anchor="middle" class="dim">Lime can't bind husks —</text>
+    <text x="92" y="241" text-anchor="middle" class="dim">wall will be weak</text>
+    <text x="92" y="257" text-anchor="middle" class="dim">and crumbly.</text>
+  </g>
+
+  <!-- Bottom note -->
+  <text x="325" y="335" text-anchor="middle" class="dim">Mix ratio: ~8 parts rice husks : 1 part lime : ~1.5 parts water — adjust water gradually until squeeze test passes</text>
+</svg>

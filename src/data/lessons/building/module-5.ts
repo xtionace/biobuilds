@@ -10,6 +10,15 @@ export const buildingModule5Lessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Compare five foundation types: pad footings, raised plinths, rubble trench, strip, and post-in-sleeve",
+          "Choose the right foundation for your soil type and building loads",
+          "Understand minimum dimensions and reinforcement requirements",
+          "Design foundations that keep bamboo 200+ mm above ground moisture",
+        ],
+      },
+      {
         type: "paragraph",
         text: "The foundation is where your bamboo building meets the earth, and getting this interface right determines how long the structure lasts. Bamboo's greatest vulnerability is moisture — ground contact causes rapid decay. Every foundation system in bamboo construction must accomplish two things: transfer building loads safely into the soil, and keep the bamboo well above ground moisture. This lesson covers the five foundation types used for bamboo buildings in the Philippines and how to choose between them.",
       },
@@ -143,6 +152,15 @@ export const buildingModule5Lessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Install the recommended steel pipe sleeve connection method",
+          "Compare four connection approaches from best to worst practice",
+          "Understand uplift resistance requirements for typhoon zones",
+          "Prevent moisture transfer between concrete and bamboo",
+        ],
+      },
+      {
         type: "paragraph",
         text: "The connection between your bamboo posts and their concrete foundations is the most critical detail in the entire building. Get it right and the building stands firm for decades. Get it wrong and you face moisture decay, wind uplift failure, or posts that slowly shift out of position. This lesson covers four connection methods — from best practice to worst — so you can choose and execute the right approach for your project.",
       },
@@ -154,6 +172,12 @@ export const buildingModule5Lessons: Lesson[] = [
       {
         type: "paragraph",
         text: "A short section of galvanized steel pipe is cast vertically into the concrete plinth. The bamboo post slides over or into the pipe, and the gap is filled with mortar. This is the best all-around method: it provides positive uplift resistance, allows precise post positioning, and creates an air gap between the bamboo and concrete that prevents moisture transfer.",
+      },
+      {
+        type: "image",
+        src: "/images/lessons/building/b-m5/steel-pipe-sleeve-connection.svg",
+        alt: "Cutaway diagram of a steel pipe sleeve foundation connection showing: concrete pad footing at the base, raised concrete plinth with galvanized steel pipe cast vertically into it, bamboo post sliding over the pipe, mortar fill in the gap between pipe and bamboo, and an air gap preventing moisture transfer",
+        caption: "Steel pipe sleeve connection — the recommended method for connecting bamboo posts to concrete foundations",
       },
       {
         type: "step",
@@ -262,8 +286,23 @@ export const buildingModule5Lessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Understand how bamboo frame and ricecrete infill interact structurally",
+          "Detail the frame-infill junction for long-lasting performance",
+          "Identify all wall layers from plinth to eave in the hybrid system",
+          "Design moisture management: stem wall, DPC, and render continuity",
+        ],
+      },
+      {
         type: "paragraph",
         text: "A hybrid bamboo-ricecrete wall combines a structural bamboo frame with ricecrete infill — the bamboo carries the loads while the ricecrete provides insulation, fire resistance, acoustic dampening, and a finished wall surface. This combination is the core building system of this course. In this lesson you will learn how the two materials interact, where the design challenges are, and how to detail the junction between frame and infill for long-lasting performance.",
+      },
+      {
+        type: "image",
+        src: "/images/lessons/building/b-m5/hybrid-wall-section.svg",
+        alt: "Complete vertical section through a hybrid bamboo-ricecrete wall showing all layers from bottom to top: concrete pad footing, raised plinth with steel pipe sleeve, DPC membrane, bamboo post with ricecrete infill on both sides, bamboo lath ties connecting frame to infill, lime render on exterior and interior surfaces, wall plate beam at the top, and roof overhang above",
+        caption: "Complete hybrid wall section — plinth to eave, showing every layer in the bamboo-ricecrete building system",
       },
       {
         type: "heading",
@@ -379,6 +418,15 @@ export const buildingModule5Lessons: Lesson[] = [
     duration: "12 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Compare four floor systems: compacted earth, concrete slab, raised bamboo, and hybrid",
+          "Match floor type to site conditions and building use",
+          "Install moisture barriers and termite protection",
+          "Design raised bamboo floors for flood-prone areas",
+        ],
+      },
+      {
         type: "paragraph",
         text: "The floor is the surface your occupants interact with every day, and in the Philippines it must handle moisture, flooding risk, termites, and tropical heat. This lesson covers the four main floor options for bamboo-ricecrete buildings and helps you choose the right system for your project conditions.",
       },
@@ -487,6 +535,15 @@ export const buildingModule5Lessons: Lesson[] = [
     title: "Utilities and Services Integration",
     duration: "15 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Plan all utility routes before casting ricecrete walls",
+          "Embed electrical conduit and junction boxes during wall casting",
+          "Route plumbing to avoid penetrating ricecrete wherever possible",
+          "Design natural ventilation strategies for tropical comfort",
+        ],
+      },
       {
         type: "paragraph",
         text: "A building is not habitable until it has electrical, plumbing, and ventilation systems. In bamboo-ricecrete construction, these services must be planned and partially installed before you start casting walls — because once the ricecrete is in place, you cannot chase channels or cut holes without damaging the wall. This lesson covers the critical planning-before-casting approach for each utility type.",
@@ -608,6 +665,15 @@ export const buildingModule5Lessons: Lesson[] = [
     title: "Module Project: Design a Hybrid Foundation",
     duration: "30 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Design a complete foundation layout for a 4×5 m bamboo-ricecrete room",
+          "Specify connection details, floor system, and utility routes",
+          "Calculate concrete quantities and produce a cost estimate",
+          "Create a foundation design package ready for construction",
+        ],
+      },
       {
         type: "paragraph",
         text: "In this project, you will design a complete foundation system for a small bamboo-ricecrete building — a single-room structure approximately 4 × 5 m. This exercise brings together everything from this module: foundation types, bamboo-to-concrete connections, hybrid wall detailing, floor systems, and utility planning. Your deliverable is a foundation design package ready for construction.",

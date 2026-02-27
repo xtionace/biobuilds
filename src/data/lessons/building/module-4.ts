@@ -12,6 +12,15 @@ const existingLessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Understand what bucks are and why they're needed for wall openings",
+          "Build and install rigid buck frames for doors and windows",
+          "Design lintels to carry wall load above openings",
+          "Apply waterproofing details at sills and jambs",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Creating openings in cast-in-place ricecrete walls requires 'bucks' — rigid frames built before casting that define the opening shape and provide a fixing surface for door and window frames. Planning and building bucks correctly is essential before any ricecrete is mixed.",
       },
@@ -70,6 +79,15 @@ const placeholderLessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Select the right plywood grade and thickness for reusable panels",
+          "Size panels to match your lift height and wall bay width",
+          "Build stiffened panels with battens and a tie rod system",
+          "Apply release agents and maintain panels for 20+ reuses",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Good formwork is the difference between a smooth, plumb ricecrete wall and a wavy, uneven mess that needs extensive patching. In this lesson you will learn to build reusable formwork panels that are stiff, easy to handle, and designed for repeated assembly and stripping across many lifts and many wall bays.",
       },
@@ -113,6 +131,12 @@ const placeholderLessons: Lesson[] = [
         type: "heading",
         level: 2,
         text: "Stiffener Framing",
+      },
+      {
+        type: "image",
+        src: "/images/lessons/building/b-m4/formwork-panel-exploded.svg",
+        alt: "Exploded isometric view of a ricecrete formwork panel showing plywood face, timber stiffener battens screwed to the back, tie rods with spacer tubes passing through the wall cavity, and large washers with nuts on each side",
+        caption: "Formwork panel assembly — plywood face, stiffener battens, and tie rod system hold the wall cavity at the correct thickness",
       },
       {
         type: "paragraph",
@@ -215,6 +239,15 @@ const placeholderLessons: Lesson[] = [
     title: "Reinforcement in Ricecrete Walls",
     duration: "15 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Identify where reinforcement is needed: corners, openings, and tall walls",
+          "Prepare and place bamboo strip reinforcement in horizontal courses",
+          "Install wire mesh around door and window openings",
+          "Create positive connections between ricecrete infill and bamboo frame",
+        ],
+      },
       {
         type: "paragraph",
         text: "Ricecrete is an infill material — it insulates and encloses, but on its own it has very low tensile strength. In most of your wall, the bamboo frame handles all structural loads and the ricecrete simply fills the space between posts. However, certain locations in the wall need additional reinforcement to prevent cracking, improve connection to the frame, and handle localized stresses. This lesson covers when, where, and how to add reinforcement to your ricecrete walls.",
@@ -337,6 +370,16 @@ const placeholderLessons: Lesson[] = [
     title: "Cast-in-Place Construction Sequence",
     duration: "20 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Complete the pre-casting checklist before mix day",
+          "Follow the day-by-day strip–inspect–reposition casting cycle",
+          "Place reinforcement at the correct lift intervals",
+          "Manage curing conditions for 4–6 weeks to full strength",
+          "Avoid the six most common casting mistakes",
+        ],
+      },
       {
         type: "paragraph",
         text: "This lesson walks you through the complete day-by-day process of casting a ricecrete wall from bottom to top. It ties together everything you have learned about mix design, formwork, and reinforcement into a practical construction sequence. Follow this sequence and you will produce a solid, well-finished wall on your first attempt.",
@@ -465,6 +508,15 @@ const placeholderLessons: Lesson[] = [
     title: "Module Project: Build a Sample Wall Panel",
     duration: "45 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Build a 600×600×250 mm test formwork box",
+          "Mix, pack, and cure a sample ricecrete panel",
+          "Evaluate surface finish, density, and structural integrity",
+          "Document results as a quality reference for full-scale wall work",
+        ],
+      },
       {
         type: "paragraph",
         text: "Before committing to a full-size wall, build a small test panel to practice your mix design, formwork setup, and tamping technique. This project produces a 600 × 600 × 250 mm ricecrete sample — large enough to evaluate mix quality, surface finish, and structural integrity, but small enough to complete in an afternoon.",

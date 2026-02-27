@@ -10,6 +10,15 @@ const existingLessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Understand what ricecrete and limecrete are and how they relate to hempcrete",
+          "Compare cast-in-place ricecrete walls to compressed eco-blocks",
+          "Learn the seven-step cast-in-place construction process",
+          "Evaluate ricecrete advantages vs. traditional CHB construction",
+        ],
+      },
+      {
         type: "paragraph",
         text: "BioBuilds works with rice husk — the papery outer shell of rice grains removed during milling. The Philippines produces over 19 million metric tons of rice per year, generating enormous volumes of husk that is often burned in open fields. Ricecrete turns this waste stream into a building material.",
       },
@@ -148,6 +157,15 @@ const existingLessons: Lesson[] = [
     duration: "20 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Understand the science behind lime-aggregate binding and carbonation",
+          "Identify all layers in a ricecrete wall section from stem wall to roof",
+          "Learn the complete wall assembly: stem wall, DPC, frame, ricecrete, render",
+          "Compare ricecrete thermal, moisture, and structural performance to CHB",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Cast-in-place ricecrete is directly analogous to hempcrete — a mixture of natural aggregate (rice husks instead of hemp hurd), lime binder, and water that is packed into temporary formwork to form walls. The process, tools, and structural logic are nearly identical. The video below shows hempcrete being built; everywhere you see hemp hurd, picture rice husks.",
       },
@@ -221,6 +239,12 @@ const existingLessons: Lesson[] = [
       {
         type: "tip",
         text: "Think of bamboo as the skeleton and ricecrete as the skin. The bamboo frame stands alone structurally; ricecrete is packed around it to form walls. But the skin must be kept dry at its feet — a stem wall and DPC are non-negotiable.",
+      },
+      {
+        type: "image",
+        src: "/images/lessons/building/b-m3/wall-cross-section.svg",
+        alt: "Annotated vertical cross-section of a ricecrete wall showing layers from bottom to top: concrete stem wall, DPC membrane, bamboo frame post, ricecrete infill packed around the frame, and lime render finish coat on both sides",
+        caption: "Ricecrete wall cross-section — stem wall and DPC keep moisture out; lime render protects the surface",
       },
       {
         type: "heading",
@@ -382,6 +406,15 @@ const placeholderLessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Source and assess rice husk quality from local mills",
+          "Follow the standard 4:1:1 mix ratio (husks:lime:water) and adjust for conditions",
+          "Perform the squeeze test to verify correct moisture content",
+          "Cast and test quality control cubes at 7, 14, and 28 days",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Getting the mix right is the most critical hands-on skill in ricecrete construction. As the GreenHome Institute hempcrete video demonstrates, the same principles apply: the right aggregate-to-binder ratio, the right water content, and consistent batch-to-batch quality determine whether your wall will be strong, insulating, and durable — or weak and crumbly.",
       },
@@ -445,6 +478,12 @@ const placeholderLessons: Lesson[] = [
         text: "The GreenHome Institute video shows this essential field test: grab a handful of mixed ricecrete and squeeze it firmly in your fist. When you open your hand, the mix should hold its shape as a solid clump — it should not crumble or fall apart. But your hand should not be wet or have a film of water on it. If it crumbles, add a little more water. If your hand is wet, add more aggregate. Do this test on every batch.",
       },
       {
+        type: "image",
+        src: "/images/lessons/building/b-m3/squeeze-test-comparison.svg",
+        alt: "Three-panel diagram showing the ricecrete squeeze test: left panel shows a hand opening to reveal a crumbling mix labeled 'Too Dry — add water', center panel shows a solid clump with a dry hand labeled 'Correct — holds shape, hand is dry', right panel shows a wet hand with sloppy mix labeled 'Too Wet — add more husks'",
+        caption: "The squeeze test — the single most important quality check for every batch of ricecrete mix",
+      },
+      {
         type: "heading",
         level: 2,
         text: "Test Cubes",
@@ -464,6 +503,15 @@ const placeholderLessons: Lesson[] = [
     title: "Curing, Drying, and Finishing Ricecrete",
     duration: "12 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Follow the full curing timeline from formwork stripping to render-ready",
+          "Manage drying conditions to prevent surface cracking",
+          "Apply lime render in two coats: scratch coat and finish coat",
+          "Choose appropriate surface finishes for Philippine climate",
+        ],
+      },
       {
         type: "paragraph",
         text: "After casting, the wall enters the most patient phase of the build — curing and drying. As the GreenHome Institute hempcrete video explains, this phase cannot be rushed without compromising the wall's long-term strength and moisture behavior. The science is the same for ricecrete: lime carbonation requires time, air, and CO₂.",
@@ -563,6 +611,15 @@ const placeholderLessons: Lesson[] = [
     duration: "12 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Evaluate ricecrete thermal insulation compared to concrete block",
+          "Understand moisture buffering and its benefits in tropical climates",
+          "Assess fire resistance, acoustic performance, and structural capacity",
+          "Compare ricecrete to CHB across cost, comfort, and sustainability metrics",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Understanding how ricecrete performs in real buildings helps you build with confidence and explain the benefits to clients. The GreenHome Institute video covers key performance metrics for hempcrete — thermal, moisture, fire, and acoustic — all of which transfer directly to ricecrete.",
       },
@@ -631,6 +688,15 @@ const placeholderLessons: Lesson[] = [
     title: "Module Project: Plan a Ricecrete Wall",
     duration: "30 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Calculate ricecrete volume and material quantities for a single wall bay",
+          "Create a material shopping list with local sourcing plan",
+          "Develop a day-by-day casting and curing schedule",
+          "Prepare a quality checklist for on-site wall construction",
+        ],
+      },
       {
         type: "paragraph",
         text: "In this project you will plan a complete ricecrete wall build for a single wall bay — roughly 3 m long × 2.7 m high × 250 mm thick. By the end, you will have a material shopping list, a supplier plan, a day-by-day casting schedule, and a quality checklist you can take straight to the job site. This is the kind of preparation that separates a smooth build from a chaotic one.",

@@ -7,6 +7,15 @@ export const module4Lessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Download and install Blender 4.x from blender.org",
+          "Navigate the Blender interface: 3D Viewport, Properties, and Outliner",
+          "Understand key differences between Blender and SketchUp workflows",
+          "Learn essential keyboard shortcuts for architectural modeling",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Blender is a free, professional-grade 3D application used in film, game development, and architectural visualization. It has a steeper learning curve than SketchUp, but its rendering capabilities are far beyond what SketchUp can do. Watch this beginner orientation from the official Blender Foundation before reading on.",
       },
@@ -55,6 +64,15 @@ export const module4Lessons: Lesson[] = [
     title: "Importing Your SketchUp Model",
     duration: "12 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Export your SketchUp model as .dae (Collada) or .obj format",
+          "Import cleanly into Blender with correct scale and orientation",
+          "Reorganize imported objects into Blender Collections",
+          "Fix common import issues: scale, normals, and duplicated materials",
+        ],
+      },
       {
         type: "paragraph",
         text: "The bridge between SketchUp and Blender is a file format export. The most reliable route is SketchUp → .dae (Collada) or .obj format → Blender. Watch this tutorial showing the full import workflow before attempting it yourself.",
@@ -110,6 +128,15 @@ export const module4Lessons: Lesson[] = [
     title: "Materials: Bamboo and Ricecrete Textures",
     duration: "18 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Create PBR (Physically Based Rendering) materials for bamboo and ricecrete",
+          "Use Blender's Shader Editor to build realistic wood and lime textures",
+          "Apply texture maps: albedo, roughness, normal, and displacement",
+          "Download and use free textures from polyhaven.com and ambientCG",
+        ],
+      },
       {
         type: "paragraph",
         text: "Realistic materials are what transform a SketchUp stick model into a convincing architectural visualization. This lesson covers creating PBR (Physically Based Rendering) materials for bamboo poles and ricecrete walls. Watch this Blender materials fundamentals tutorial first.",
@@ -168,6 +195,15 @@ export const module4Lessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Set up HDRI environment lighting for tropical outdoor scenes",
+          "Add and position Sun and Area lights for realistic shadows",
+          "Configure Ambient Occlusion for subtle contact shadows",
+          "Light interior spaces with natural-feeling window light",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Lighting is responsible for 50% of the realism in any architectural render. For bamboo and ricecrete buildings in the Philippines, you want bright tropical sun, warm shadows, and natural sky light. Watch this tutorial on Blender HDRI and sun lighting before setting up your scene.",
       },
@@ -209,6 +245,15 @@ export const module4Lessons: Lesson[] = [
     title: "Camera Setup and Composition",
     duration: "10 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Set camera focal length and sensor size for architectural shots",
+          "Apply the rule of thirds and golden ratio for strong compositions",
+          "Position cameras for exterior hero shots and interior views",
+          "Save multiple camera angles as Blender scenes",
+        ],
+      },
       {
         type: "paragraph",
         text: "The camera angle determines how your building is perceived. Architectural photographers spend as much time on composition as on lighting — and in Blender, you have complete control. Watch this tutorial on Blender camera setup and architectural composition.",
@@ -257,6 +302,15 @@ export const module4Lessons: Lesson[] = [
     title: "Rendering with Cycles",
     duration: "15 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Configure Cycles render engine for photorealistic output",
+          "Set sample counts, denoising, and resolution for quality vs. speed",
+          "Use GPU acceleration for dramatically faster render times",
+          "Preview renders quickly with Viewport Render before final output",
+        ],
+      },
       {
         type: "paragraph",
         text: "Blender's Cycles renderer is a photorealistic ray-traced engine that simulates real light physics. It produces stunning results but requires patience — renders take minutes to hours depending on settings. Watch this tutorial on Cycles settings before rendering your bamboo pavilion.",
@@ -309,6 +363,15 @@ export const module4Lessons: Lesson[] = [
     title: "Module Project: Render Your Bamboo Pavilion",
     duration: "40 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Import your Module 2 pavilion model into Blender",
+          "Apply bamboo and ricecrete materials, HDRI lighting, and camera setup",
+          "Produce a hero-quality photorealistic render at 1920×1080",
+          "Create a presentation-ready image for client proposals",
+        ],
+      },
       {
         type: "paragraph",
         text: "This project takes your Module 2 bamboo pavilion model all the way to a finished photorealistic render. You will apply materials, set up lighting, position the camera, and produce a hero image suitable for a project presentation or client proposal.",

@@ -1,4 +1,4 @@
-import { Info, AlertTriangle, Video } from "lucide-react"
+import { Info, AlertTriangle, Video, BookOpen } from "lucide-react"
 import { cn } from "@/lib/utils"
 import type { LessonContent } from "@/types/course"
 
@@ -128,6 +128,28 @@ function ContentBlock({ block }: { block: LessonContent }) {
             </figcaption>
           )}
         </figure>
+      )
+
+    case "overview":
+      return (
+        <div className="my-6 rounded-lg border border-emerald-200 bg-emerald-50 p-5 dark:border-emerald-800 dark:bg-emerald-950">
+          <div className="mb-3 flex items-center gap-2">
+            <BookOpen className="size-5 text-emerald-600 dark:text-emerald-400" />
+            <h3 className="text-base font-bold text-emerald-900 dark:text-emerald-100">
+              What You'll Learn
+            </h3>
+          </div>
+          <ul className="ml-6 list-disc space-y-1.5">
+            {block.items?.map((item, i) => (
+              <li
+                key={i}
+                className="text-sm leading-6 text-emerald-800 dark:text-emerald-200"
+              >
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
       )
 
     default:

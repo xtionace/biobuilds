@@ -7,6 +7,15 @@ export const module2Lessons: Lesson[] = [
     duration: "12 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Compare post-and-beam, grid-shell, and hybrid structural systems",
+          "Identify the key bamboo members: posts, beams, purlins, and bracing",
+          "Understand why connections are the most critical element in bamboo structures",
+          "Learn typhoon-zone bracing requirements for the Philippines",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Before modeling bamboo in SketchUp, you need to understand how bamboo buildings actually stand up. This lesson covers the main structural systems used in bamboo architecture — post-and-beam, grid-shell, and hybrid frames — and how to recognize which system suits your project.",
       },
@@ -55,6 +64,15 @@ export const module2Lessons: Lesson[] = [
     title: "Creating a Bamboo Component Library",
     duration: "15 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Understand the difference between Groups and Components in SketchUp",
+          "Create four standard bamboo pole components (BB-100, BB-080, BB-060, BB-BRACE)",
+          "Save components to a reusable Bamboo Library collection",
+          "Place and update multiple instances efficiently",
+        ],
+      },
       {
         type: "paragraph",
         text: "In SketchUp, a 'Component' is a reusable 3D object — like a block of Lego. Once you create a bamboo pole component, you can place hundreds of copies and update them all at once. This tutorial covers how to create and manage components in SketchUp:",
@@ -111,6 +129,15 @@ export const module2Lessons: Lesson[] = [
     duration: "20 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Set up a structural column grid with correct bamboo post spacing",
+          "Place foundation plinth components at each grid intersection",
+          "Define the floor boundary and interior floor area",
+          "Switch between plan view and perspective to check your model",
+        ],
+      },
+      {
         type: "paragraph",
         text: "This lesson takes you from a blank SketchUp model to a complete structural floor plan for a small bamboo building. Watch this official SketchUp floor plan tutorial first — the techniques apply directly to bamboo column grid layout.",
       },
@@ -160,6 +187,15 @@ export const module2Lessons: Lesson[] = [
     title: "Modeling Bamboo Roof Structures",
     duration: "18 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Identify all bamboo roof components: ridge beam, rafters, purlins, wall plate",
+          "Model a gable roof with correct pitch for Philippine typhoon zones",
+          "Place rafter components from wall plate to ridge at proper spacing",
+          "Calculate ridge height from building width and roof pitch angle",
+        ],
+      },
       {
         type: "paragraph",
         text: "The roof is structurally the most complex part of any bamboo building. This lesson covers modeling gable roof framing in SketchUp. Watch the tutorial below on SketchUp roof modeling before working through the steps.",
@@ -213,6 +249,15 @@ export const module2Lessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Model four connection types: fish-mouth, through-bolt, steel ring, and lashed joints",
+          "Create detail-scale models at 1:1 for builder clarity",
+          "Save connection details as reusable library Components",
+          "Place connection components at joints in the main structural model",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Bamboo connections are the most critical — and most often under-designed — part of any bamboo structure. This lesson covers how to model connections at detail scale in SketchUp so builders understand exactly how poles join together.",
       },
@@ -260,6 +305,15 @@ export const module2Lessons: Lesson[] = [
     duration: "10 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Use SketchUp's Component attributes for automated counting",
+          "Extract a bill of materials with Generate Report or Entity Info",
+          "Calculate total linear meters of each pole diameter",
+          "Build a spreadsheet takeoff with a 15% waste factor",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Your SketchUp model is a database of every pole in the building. The Generate Report feature extracts a complete bill of materials automatically. Watch this tutorial on SketchUp's report tools before going through the steps below.",
       },
@@ -305,6 +359,15 @@ export const module2Lessons: Lesson[] = [
     title: "Module Project: Design a Small Bamboo Pavilion",
     duration: "45 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Design a complete 4×6 m open pavilion from column grid to roof framing",
+          "Apply all Module 2 skills: components, floor plan, roof, connections, bracing",
+          "Generate plan and section view scenes with dimensions",
+          "Produce a complete material takeoff for the pavilion",
+        ],
+      },
       {
         type: "paragraph",
         text: "This project integrates everything from Module 2. You'll design a complete 4×6 m open pavilion in SketchUp — including column grid, beams, roof framing, diagonal bracing, and a material takeoff.",

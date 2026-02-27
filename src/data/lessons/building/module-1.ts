@@ -16,6 +16,16 @@ const placeholderLessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Identify the four main structural bamboo species in the Philippines",
+          "Compare wall thickness, diameter, and load capacity across species",
+          "Match each species to the right construction application",
+          "Apply field identification techniques to verify species",
+          "Understand cost and availability in the Philippine market",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Choosing the right bamboo species is the first decision that determines how strong, durable, and workable your structure will be. The Philippines is home to dozens of bamboo species, but only a handful are suitable for structural construction. In this lesson you will learn to identify the key species, understand their properties, and match each species to the right application in your building project.",
       },
@@ -23,6 +33,12 @@ const placeholderLessons: Lesson[] = [
         type: "heading",
         level: 2,
         text: "Bambusa blumeana — Kawayan Tinik",
+      },
+      {
+        type: "image",
+        src: "/images/lessons/building/b-m1/bamboo-species-comparison.svg",
+        alt: "Side-by-side comparison of four Philippine bamboo species showing relative culm diameter, wall thickness, and typical height: Kawayan Tinik, Giant Bamboo, Guadua, and Kawayan Kiling",
+        caption: "Philippine structural bamboo species compared — diameter and wall thickness determine load capacity",
       },
       {
         type: "paragraph",
@@ -145,6 +161,16 @@ const placeholderLessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Understand why untreated bamboo fails within 1–3 years",
+          "Follow the step-by-step borax-boric acid soaking method",
+          "Apply Vertical Soak Diffusion for freshly cut bamboo",
+          "Compare smoke treatment and lime washing as supplementary methods",
+          "Implement proper drying and storage after treatment",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Untreated bamboo in contact with weather and insects lasts 1–3 years before it becomes structurally compromised. Properly treated bamboo lasts 15–25 years or more — even in the Philippines' harsh tropical conditions. Treatment is not optional for any structural application. This lesson covers the most effective and accessible preservation methods, with step-by-step instructions for borax-boric acid treatment — the gold standard for small to medium building projects.",
       },
@@ -177,6 +203,12 @@ const placeholderLessons: Lesson[] = [
       {
         type: "step",
         text: "Build a soaking trough: use a long, shallow trough made from concrete, timber-lined plastic sheeting, or a halved PVC pipe large enough to fully submerge the bamboo culms.",
+      },
+      {
+        type: "image",
+        src: "/images/lessons/building/b-m1/borax-soaking-trough.svg",
+        alt: "Diagram of a bamboo soaking trough setup showing a long rectangular trough with bamboo culms fully submerged in borax-boric acid solution, weighted down with concrete blocks, and covered with a tarp",
+        caption: "Borax-boric acid soaking trough — submerge culms completely and weight down to prevent floating",
       },
       {
         type: "step",
@@ -260,6 +292,16 @@ const placeholderLessons: Lesson[] = [
     title: "Bamboo Grading and Quality Control",
     duration: "12 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Assess bamboo age using visual and physical field tests",
+          "Apply visual defect grading criteria for structural acceptance",
+          "Measure and evaluate straightness, wall thickness, and moisture content",
+          "Perform tap, thumbnail, flex, and weight field tests",
+          "Establish accept/reject thresholds for structural members",
+        ],
+      },
       {
         type: "paragraph",
         text: "Not every bamboo culm that comes from a supplier or bamboo stand is suitable for structural construction. Just as a carpenter grades timber before building, you must inspect and grade every bamboo culm before it becomes part of your structure. This lesson covers the key criteria for grading bamboo, practical field testing techniques, and clear accept/reject standards you can apply on site.",
@@ -381,6 +423,15 @@ const placeholderLessons: Lesson[] = [
     title: "Module Project: Evaluate and Source Bamboo",
     duration: "30 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Identify and visit local bamboo suppliers within your region",
+          "Document available species with photos and measurements",
+          "Grade sample culms using the criteria from previous lessons",
+          "Create a complete sourcing plan for a small bamboo pavilion",
+        ],
+      },
       {
         type: "paragraph",
         text: "In this project you will put the knowledge from this module into practice by identifying local bamboo sources, visiting them, evaluating available species and quality, and producing a sourcing plan for a small building project. This is the essential groundwork that every bamboo builder must do before starting construction.",

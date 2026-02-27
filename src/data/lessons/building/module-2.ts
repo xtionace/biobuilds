@@ -10,6 +10,15 @@ const existingLessons: Lesson[] = [
     duration: "12 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Compare post-and-beam, grid-shell, and hybrid structural systems",
+          "Understand foundation requirements for bamboo buildings",
+          "Learn the four main connection types for bamboo construction",
+          "Apply bracing principles for typhoon-resistant frames",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Before you start building with bamboo, you need to understand how bamboo structures actually stand up. This lesson covers the main structural systems used in bamboo architecture — post-and-beam, grid-shell, and hybrid frames — and how to recognize which system suits your project.",
       },
@@ -74,6 +83,15 @@ const placeholderLessons: Lesson[] = [
     duration: "18 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Master four essential bamboo joint types: fish-mouth, lashed, through-bolt, and steel ring",
+          "Follow step-by-step fabrication instructions for each joint",
+          "Choose the right joint type for each structural situation",
+          "Understand why mortar-filled internodes are critical for bolted connections",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Joinery is where bamboo construction succeeds or fails. Unlike timber, you cannot simply drive a nail into bamboo — it will split instantly. Every joint must be designed to work with bamboo's hollow, cylindrical, tapered geometry. In this lesson you will learn the four essential joint types used in Philippine bamboo building: fish-mouth joints, lashed joints, through-bolt connections, and steel ring connectors.",
       },
@@ -104,6 +122,12 @@ const placeholderLessons: Lesson[] = [
       {
         type: "step",
         text: "Fine-fit by test-fitting repeatedly and trimming high spots. The goal is full contact across at least 60% of the saddle surface. Use coarse sandpaper wrapped around a scrap pole of the same diameter for final shaping.",
+      },
+      {
+        type: "image",
+        src: "/images/lessons/building/b-m2/bamboo-joint-types.svg",
+        alt: "Four bamboo joint types illustrated side by side: fish-mouth joint showing saddle cut, lashed joint with figure-8 rope wrapping, through-bolt connection with mortar-filled internode and steel washers, and steel ring connector clamped around pole",
+        caption: "The four essential bamboo joints — from left: fish-mouth, lashed, through-bolt, and steel ring connector",
       },
       {
         type: "step",
@@ -206,6 +230,16 @@ const placeholderLessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Trace gravity load paths from roof to foundation through a bamboo frame",
+          "Understand lateral load paths for typhoon wind and earthquake forces",
+          "Apply bracing patterns for complete lateral resistance",
+          "Identify the five most common failure modes and how to prevent them",
+          "Design for Philippine typhoon conditions using NSCP wind zones",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Understanding how loads travel through your structure is essential for designing safe bamboo buildings. Every force applied to the building — gravity, wind, earthquake — must find a continuous path from the point of application down to the foundations. If any link in that chain is missing or weak, that is where the structure will fail. This lesson maps the critical load paths in a typical bamboo post-and-beam building.",
       },
@@ -232,6 +266,12 @@ const placeholderLessons: Lesson[] = [
       {
         type: "paragraph",
         text: "The critical principle is continuity: there must be a solid, connected member at every stage. A rafter that is simply resting on a beam without a fastener can lift off in a storm. A post sitting on soil without a concrete plinth will rot and settle. Check every link.",
+      },
+      {
+        type: "image",
+        src: "/images/lessons/building/b-m2/load-paths-diagram.svg",
+        alt: "Annotated diagram of a bamboo post-and-beam frame showing gravity load path arrows flowing downward from roof through purlins, rafters, beams, and posts to foundations, and lateral load path arrows showing wind force transferred through diagonal bracing to ground",
+        caption: "Load paths through a bamboo frame — gravity loads (blue arrows) flow downward; lateral loads (red arrows) transfer through bracing to the foundations",
       },
       {
         type: "heading",
@@ -341,6 +381,16 @@ const placeholderLessons: Lesson[] = [
     duration: "18 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Compare gable and hip roof framing for bamboo structures",
+          "Select the optimal roof pitch for Philippine climate and typhoon conditions",
+          "Size eave overhangs for rain protection and wind management",
+          "Design continuous tie-down connections from roof to foundation",
+          "Choose roof covering materials appropriate for bamboo frames",
+        ],
+      },
+      {
         type: "paragraph",
         text: "The roof is the most complex structural assembly in a bamboo building — and also the most critical for typhoon survival. In this lesson you will learn the framing principles and construction details for the two most common roof forms (gable and hip), proper pitch selection for the Philippines, eave overhang sizing, and how to tie the roof down to resist wind uplift.",
       },
@@ -380,6 +430,12 @@ const placeholderLessons: Lesson[] = [
           "Common rafters: full-length rafters between the ridge beam and wall plate, same as in a gable roof (used in the central rectangular section only)",
           "Ridge beam: shorter than the building length — it extends only between the two hip rafters",
         ],
+      },
+      {
+        type: "image",
+        src: "/images/lessons/building/b-m2/gable-vs-hip-roof.svg",
+        alt: "Side-by-side 3D isometric diagrams of gable and hip roof framing on bamboo structures, with labeled members: ridge beam, common rafters, hip rafters, jack rafters, purlins, wall plate, and collar ties",
+        caption: "Gable roof (left) vs hip roof (right) — hip roofs perform significantly better in typhoons by eliminating flat gable ends",
       },
       {
         type: "tip",
@@ -479,6 +535,16 @@ const placeholderLessons: Lesson[] = [
     title: "Building a Bamboo Post-and-Beam Frame",
     duration: "20 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Follow the six-phase construction sequence from site prep to roof",
+          "Build concrete pad foundations with steel pin anchors",
+          "Erect posts, install beams, and bolt permanent bracing",
+          "Frame the roof with rafters, purlins, and CGI covering",
+          "Apply quality checkpoints at each construction phase",
+        ],
+      },
       {
         type: "paragraph",
         text: "This lesson is a complete construction walkthrough — from clearing the site to installing the roof frame. It ties together all the structural concepts, joinery techniques, and load path principles from this module into a practical, step-by-step sequence for building a bamboo post-and-beam frame.",
@@ -611,6 +677,15 @@ const placeholderLessons: Lesson[] = [
     title: "Module Project: Plan a Bamboo Pavilion Build",
     duration: "30 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Develop a complete material list with species, sizes, and quantities",
+          "Create a week-by-week construction schedule with milestones",
+          "Prepare tool, equipment, and labor plans for a 4×6 m pavilion",
+          "Estimate total project cost in Philippine pesos",
+        ],
+      },
       {
         type: "paragraph",
         text: "In this project, you will plan the complete construction of a 4 × 6 m bamboo pavilion — an open-sided roof structure supported by bamboo posts and beams. This is the most common first building project for bamboo builders and the ideal structure to practice your skills before tackling an enclosed building. By the end, you will have a material list, construction schedule, tool checklist, labor plan, and cost estimate ready for building day.",

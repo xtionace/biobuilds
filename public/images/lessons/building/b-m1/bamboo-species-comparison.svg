@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" fill="none">
+  <title>Bamboo Species Comparison for Building</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; }
+    .label { font-size: 12px; fill: #374151; }
+    .species { font-size: 14px; fill: #1f2937; font-weight: 700; }
+    .val { font-size: 12px; fill: #065f46; font-weight: 600; }
+    .header { font-size: 13px; fill: #6b7280; font-weight: 600; }
+    .title-text { font-size: 18px; fill: #064e3b; font-weight: 700; }
+    .dim { font-size: 11px; fill: #6b7280; }
+  </style>
+
+  <rect width="700" height="420" rx="12" fill="#f0fdf4"/>
+  <rect width="700" height="420" rx="12" stroke="#bbf7d0" stroke-width="1.5" fill="none"/>
+
+  <text x="350" y="32" text-anchor="middle" class="title-text">Bamboo Species Comparison for Structural Building</text>
+
+  <!-- Column headers -->
+  <text x="40" y="68" class="header">Species</text>
+  <text x="200" y="68" class="header">Diameter</text>
+  <text x="310" y="68" class="header">Wall</text>
+  <text x="400" y="68" class="header">Strength</text>
+  <text x="510" y="68" class="header">Best Use</text>
+
+  <line x1="30" y1="78" x2="670" y2="78" stroke="#d1d5db" stroke-width="1"/>
+
+  <!-- Species 1: Guadua angustifolia -->
+  <rect x="30" y="85" width="640" height="55" rx="6" fill="white" stroke="#e5e7eb" stroke-width="0.5"/>
+  <circle cx="55" cy="112" r="14" fill="#65a30d" opacity="0.2" stroke="#65a30d" stroke-width="1.5"/>
+  <circle cx="55" cy="112" r="8" fill="#fefce8" stroke="#65a30d" stroke-width="1"/>
+  <text x="80" y="107" class="species">Guadua angustifolia</text>
+  <text x="80" y="122" class="dim">Giant thorny bamboo</text>
+  <text x="200" y="115" class="val">100–150 mm</text>
+  <text x="310" y="115" class="val">15–20 mm</text>
+  <text x="400" y="107" class="val">★★★★★</text>
+  <text x="400" y="122" class="dim">Highest strength</text>
+  <text x="510" y="107" class="label">Primary structure:</text>
+  <text x="510" y="122" class="label">posts, beams, trusses</text>
+
+  <!-- Species 2: Bambusa blumeana -->
+  <rect x="30" y="148" width="640" height="55" rx="6" fill="#f0fdf4" stroke="#e5e7eb" stroke-width="0.5"/>
+  <circle cx="55" cy="175" r="12" fill="#65a30d" opacity="0.2" stroke="#65a30d" stroke-width="1.5"/>
+  <circle cx="55" cy="175" r="7" fill="#fefce8" stroke="#65a30d" stroke-width="1"/>
+  <text x="80" y="170" class="species">Bambusa blumeana</text>
+  <text x="80" y="185" class="dim">Kawayan tinik (PH)</text>
+  <text x="200" y="178" class="val">80–120 mm</text>
+  <text x="310" y="178" class="val">10–15 mm</text>
+  <text x="400" y="170" class="val">★★★★</text>
+  <text x="400" y="185" class="dim">Very good</text>
+  <text x="510" y="170" class="label">Posts, beams, bracing</text>
+  <text x="510" y="185" class="label">— common in Philippines</text>
+
+  <!-- Species 3: Dendrocalamus asper -->
+  <rect x="30" y="211" width="640" height="55" rx="6" fill="white" stroke="#e5e7eb" stroke-width="0.5"/>
+  <circle cx="55" cy="238" r="16" fill="#65a30d" opacity="0.2" stroke="#65a30d" stroke-width="1.5"/>
+  <circle cx="55" cy="238" r="9" fill="#fefce8" stroke="#65a30d" stroke-width="1"/>
+  <text x="80" y="233" class="species">Dendrocalamus asper</text>
+  <text x="80" y="248" class="dim">Giant bamboo (bayog)</text>
+  <text x="200" y="241" class="val">120–200 mm</text>
+  <text x="310" y="241" class="val">10–20 mm</text>
+  <text x="400" y="233" class="val">★★★</text>
+  <text x="400" y="248" class="dim">Good, large spans</text>
+  <text x="510" y="233" class="label">Heavy posts, large-span</text>
+  <text x="510" y="248" class="label">beams and ridge poles</text>
+
+  <!-- Species 4: Bambusa vulgaris -->
+  <rect x="30" y="274" width="640" height="55" rx="6" fill="#f0fdf4" stroke="#e5e7eb" stroke-width="0.5"/>
+  <circle cx="55" cy="301" r="11" fill="#65a30d" opacity="0.2" stroke="#65a30d" stroke-width="1.5"/>
+  <circle cx="55" cy="301" r="6" fill="#fefce8" stroke="#65a30d" stroke-width="1"/>
+  <text x="80" y="296" class="species">Bambusa vulgaris</text>
+  <text x="80" y="311" class="dim">Common bamboo (kawayan)</text>
+  <text x="200" y="304" class="val">60–100 mm</text>
+  <text x="310" y="304" class="val">8–12 mm</text>
+  <text x="400" y="296" class="val">★★</text>
+  <text x="400" y="311" class="dim">Moderate</text>
+  <text x="510" y="296" class="label">Purlins, secondary</text>
+  <text x="510" y="311" class="label">members, scaffolding</text>
+
+  <!-- Footer note -->
+  <rect x="30" y="345" width="640" height="55" rx="8" fill="white" stroke="#bbf7d0" stroke-width="1"/>
+  <text x="50" y="367" class="label" font-weight="600">Key:</text>
+  <text x="90" y="367" class="label">All species must be harvested at 3–5 years mature age and treated (borax-boric acid soak) before structural use.</text>
+  <text x="50" y="387" class="label">Cross-section circles show relative culm diameter. Wall thickness determines structural capacity.</text>
+</svg>

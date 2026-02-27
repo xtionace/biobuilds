@@ -7,6 +7,15 @@ export const module3Lessons: Lesson[] = [
     duration: "20 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Understand how ricecrete (rice husk + lime) works as a cast-in-place wall system",
+          "Learn the standard mix ratio, wall thickness, and curing timeline",
+          "Discover why vapor permeability matters in tropical climates",
+          "Compare ricecrete to hempcrete and conventional wall materials",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Cast-in-place ricecrete is directly analogous to hempcrete — a mixture of natural aggregate (rice husks instead of hemp hurd), lime binder, and water that is packed into temporary formwork to form walls. The process, tools, and structural logic are nearly identical. The video below shows hempcrete being built; everywhere you see hemp hurd, picture rice husks.",
       },
@@ -189,6 +198,15 @@ export const module3Lessons: Lesson[] = [
     duration: "12 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Understand formwork function and the lift-based casting process",
+          "Design formwork panels for strength, ease of stripping, and reuse",
+          "Learn proper panel sizing, bracing, and alignment techniques",
+          "Plan the lift sequence for walls with door and window openings",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Formwork is the temporary mold that holds wet ricecrete in shape while it cures. Good formwork design is the single biggest factor in a successful cast-in-place wall. Watch the video below to see how professional hempcrete builders set up, fill, and strip formwork — the same process applies to ricecrete.",
       },
@@ -263,6 +281,15 @@ export const module3Lessons: Lesson[] = [
     duration: "18 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Model a complete ricecrete wall bay in SketchUp: frame, cavity, and formwork",
+          "Use Push/Pull to create wall thickness and panel geometry",
+          "Organize layers with Tags for construction-stage visibility",
+          "Create scenes showing frame stage vs. casting stage",
+        ],
+      },
+      {
         type: "paragraph",
         text: "This lesson walks through modeling a ricecrete wall system in SketchUp — the bamboo frame, wall cavity, and formwork panels as a construction guide model. First, watch this SketchUp tutorial covering the Push/Pull and Follow Me tools, which you'll use extensively for wall and panel geometry.",
       },
@@ -308,6 +335,15 @@ export const module3Lessons: Lesson[] = [
     title: "Wall Openings: Doors and Windows",
     duration: "15 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Understand what bucks are and why they're required for cast-in-place walls",
+          "Model door and window bucks as reusable SketchUp Components",
+          "Design lintels and sill details for structural openings",
+          "Use Section Cuts to create cross-section construction views",
+        ],
+      },
       {
         type: "paragraph",
         text: "Designing openings in cast-in-place ricecrete walls requires 'bucks' — rigid frames built before casting that define the opening shape and provide a fixing surface for door and window frames. Watch this SketchUp tutorial on cutting openings and working with components, then we'll apply it to ricecrete bucks.",
@@ -370,6 +406,15 @@ export const module3Lessons: Lesson[] = [
     duration: "12 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Calculate total ricecrete volume from your SketchUp wall model",
+          "Convert volume into rice husk, lime, and water quantities",
+          "Count formwork panels, bamboo members, and fastener quantities",
+          "Build a complete material takeoff spreadsheet with waste factors",
+        ],
+      },
+      {
         type: "paragraph",
         text: "One of the most valuable things your SketchUp model does is calculate how much material you need before you buy anything. Watch this tutorial on using SketchUp's Entity Info and Generate Report features to extract quantities from your model.",
       },
@@ -426,6 +471,15 @@ export const module3Lessons: Lesson[] = [
     title: "Module Project: Design a Ricecrete Wall System",
     duration: "40 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Design a complete wall system for a 3×4 m room with door and window",
+          "Model bamboo frame, formwork panels, bucks, and lintels in SketchUp",
+          "Produce a material quantity takeoff for all wall components",
+          "Create construction-sequence scenes for builder communication",
+        ],
+      },
       {
         type: "paragraph",
         text: "This project brings together everything from Module 3. You'll design the complete wall system for a small 3×4 m room with one door and one window, produce a SketchUp model with formwork layout, and calculate your material quantities.",

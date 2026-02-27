@@ -7,6 +7,15 @@ export const module5Lessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Download and install FreeCAD 1.0 from freecad.org",
+          "Navigate the BIM and TechDraw workbenches for architectural drawings",
+          "Understand the import-and-draw workflow (not modeling from scratch)",
+          "Compare FreeCAD's parametric approach to SketchUp's direct modeling",
+        ],
+      },
+      {
         type: "paragraph",
         text: "FreeCAD is a free, open-source parametric CAD application that can generate dimensioned 2D drawings directly from 3D models. It is the tool you will use to produce floor plans, sections, and elevations for construction and building permits. Watch this beginner orientation before working through the interface overview below.",
       },
@@ -72,6 +81,15 @@ export const module5Lessons: Lesson[] = [
     duration: "12 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Export your SketchUp model as .obj for FreeCAD import",
+          "Convert imported Mesh objects to Shapes for TechDraw",
+          "Verify correct scale and fix common import issues",
+          "Simplify cylinder segments for better drawing performance",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Your SketchUp model needs to come into FreeCAD to generate drawings from it. The most reliable bridge is the .obj format. Watch this tutorial on importing geometry into FreeCAD before following the steps below.",
       },
@@ -123,6 +141,15 @@ export const module5Lessons: Lesson[] = [
     duration: "20 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Generate a floor plan by creating a horizontal section at 1.2 m height",
+          "Set drawing scale (1:50 or 1:100) and position on sheet",
+          "Add a TechDraw page with architectural title block",
+          "Configure view style for clean, professional line drawings",
+        ],
+      },
+      {
         type: "paragraph",
         text: "FreeCAD's TechDraw workbench generates 2D drawings directly from your 3D model. A floor plan is a horizontal cross-section at 1.2 m height, looking down. Watch this TechDraw tutorial before working through the steps.",
       },
@@ -168,6 +195,15 @@ export const module5Lessons: Lesson[] = [
     title: "Sections and Elevations",
     duration: "18 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Create vertical cross-sections showing wall, roof, and floor construction",
+          "Generate front and side elevation views from your 3D model",
+          "Align section and elevation views at matching scales on the drawing sheet",
+          "Understand Philippine permit requirements for sections and elevations",
+        ],
+      },
       {
         type: "paragraph",
         text: "Sections and elevations complete the drawing set needed for construction and building permits. A section cuts through the building vertically to show wall thickness, roof structure, and floor-to-ceiling heights. An elevation shows the exterior face of the building from one direction. Watch this tutorial on generating sections in FreeCAD.",
@@ -220,6 +256,15 @@ export const module5Lessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Add horizontal, vertical, and length dimensions to drawing views",
+          "Annotate with text labels, leader lines, and material callouts",
+          "Follow dimension placement conventions for construction clarity",
+          "Dimension all walls, openings, heights, and structural grid spacing",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Dimensions and annotations turn a 3D view into a usable construction document. Every wall length, opening size, and height must be dimensioned. Watch this tutorial on FreeCAD's dimension tools before adding them to your drawings.",
       },
@@ -271,6 +316,15 @@ export const module5Lessons: Lesson[] = [
     duration: "10 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Export drawings as vector PDF for print and on-site reference",
+          "Export as DXF for engineers and permitting offices",
+          "Print at correct scale on A3 or A1 paper (never fit-to-page)",
+          "Organize exported files with revision dates for version control",
+        ],
+      },
+      {
         type: "paragraph",
         text: "The final step is getting your drawings out of FreeCAD in a format builders and permitting offices can use. Watch this tutorial on FreeCAD export options before following the steps.",
       },
@@ -313,6 +367,15 @@ export const module5Lessons: Lesson[] = [
     title: "Module Project: Full Drawing Set",
     duration: "50 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Produce a complete permit-ready drawing set for the bamboo pavilion",
+          "Create site plan, floor plan, elevations, and section at standard scales",
+          "Add all required dimensions, annotations, and title block information",
+          "Export as PDF and DXF for builders and permitting offices",
+        ],
+      },
       {
         type: "paragraph",
         text: "This project produces a complete drawing set for your bamboo pavilion — the documentation that would be submitted for a building permit and used on the construction site.",

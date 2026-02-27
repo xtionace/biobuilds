@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 400" fill="none">
+  <title>Borax-Boric Acid Soaking Trough Setup</title>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; }
+    .label { font-size: 12px; fill: #374151; }
+    .label-bold { font-size: 13px; fill: #1f2937; font-weight: 600; }
+    .dim { font-size: 11px; fill: #6b7280; }
+    .title-text { font-size: 18px; fill: #064e3b; font-weight: 700; }
+  </style>
+
+  <rect width="650" height="400" rx="12" fill="#f0fdf4"/>
+  <rect width="650" height="400" rx="12" stroke="#bbf7d0" stroke-width="1.5" fill="none"/>
+
+  <text x="325" y="32" text-anchor="middle" class="title-text">Borax-Boric Acid Soaking Trough</text>
+
+  <!-- Trough (trapezoidal cross-section) -->
+  <path d="M80 320 L100 160 L550 160 L570 320 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <!-- Water level -->
+  <path d="M95 180 L555 180 L570 320 L80 320 Z" fill="#93c5fd" opacity="0.4"/>
+  <line x1="95" y1="180" x2="555" y2="180" stroke="#2563eb" stroke-width="1" stroke-dasharray="6 3"/>
+  <text x="560" y="175" class="dim" fill="#2563eb">Solution level</text>
+
+  <!-- Bamboo poles in trough -->
+  <g>
+    <!-- Pole 1 -->
+    <ellipse cx="200" cy="250" rx="18" ry="18" fill="#a3e635" stroke="#65a30d" stroke-width="1.5"/>
+    <ellipse cx="200" cy="250" rx="10" ry="10" fill="#fefce8" stroke="#65a30d" stroke-width="1"/>
+    <!-- Pole 2 -->
+    <ellipse cx="270" cy="260" rx="20" ry="20" fill="#a3e635" stroke="#65a30d" stroke-width="1.5"/>
+    <ellipse cx="270" cy="260" rx="12" ry="12" fill="#fefce8" stroke="#65a30d" stroke-width="1"/>
+    <!-- Pole 3 -->
+    <ellipse cx="340" cy="255" rx="16" ry="16" fill="#a3e635" stroke="#65a30d" stroke-width="1.5"/>
+    <ellipse cx="340" cy="255" rx="9" ry="9" fill="#fefce8" stroke="#65a30d" stroke-width="1"/>
+    <!-- Pole 4 -->
+    <ellipse cx="400" cy="265" rx="22" ry="22" fill="#a3e635" stroke="#65a30d" stroke-width="1.5"/>
+    <ellipse cx="400" cy="265" rx="14" ry="14" fill="#fefce8" stroke="#65a30d" stroke-width="1"/>
+    <!-- Pole 5 -->
+    <ellipse cx="460" cy="250" rx="17" ry="17" fill="#a3e635" stroke="#65a30d" stroke-width="1.5"/>
+    <ellipse cx="460" cy="250" rx="10" ry="10" fill="#fefce8" stroke="#65a30d" stroke-width="1"/>
+    <!-- Pole 6 (top layer) -->
+    <ellipse cx="235" cy="220" rx="19" ry="19" fill="#a3e635" stroke="#65a30d" stroke-width="1.5"/>
+    <ellipse cx="235" cy="220" rx="11" ry="11" fill="#fefce8" stroke="#65a30d" stroke-width="1"/>
+    <!-- Pole 7 (top layer) -->
+    <ellipse cx="370" cy="222" rx="18" ry="18" fill="#a3e635" stroke="#65a30d" stroke-width="1.5"/>
+    <ellipse cx="370" cy="222" rx="10" ry="10" fill="#fefce8" stroke="#65a30d" stroke-width="1"/>
+  </g>
+
+  <!-- Weight stones on top -->
+  <rect x="180" y="195" width="280" height="12" rx="4" fill="#9ca3af" stroke="#6b7280" stroke-width="1"/>
+  <text x="320" y="193" text-anchor="middle" class="dim">Weights to keep poles submerged</text>
+
+  <!-- Dimension: trough length -->
+  <line x1="80" y1="345" x2="570" y2="345" stroke="#6b7280" stroke-width="1"/>
+  <line x1="80" y1="340" x2="80" y2="350" stroke="#6b7280" stroke-width="1"/>
+  <line x1="570" y1="340" x2="570" y2="350" stroke="#6b7280" stroke-width="1"/>
+  <text x="325" y="362" text-anchor="middle" class="dim">Trough length: 6–7 m (full bamboo culm length)</text>
+
+  <!-- Labels -->
+  <!-- Solution label -->
+  <rect x="20" y="55" width="200" height="80" rx="8" fill="white" stroke="#93c5fd" stroke-width="1"/>
+  <text x="120" y="75" text-anchor="middle" class="label-bold">Borax-Boric Acid Solution</text>
+  <text x="120" y="92" text-anchor="middle" class="label">5% borax + 5% boric acid</text>
+  <text x="120" y="107" text-anchor="middle" class="label">dissolved in water</text>
+  <text x="120" y="122" text-anchor="middle" class="dim">Soak time: 5–7 days minimum</text>
+
+  <!-- Trough construction label -->
+  <rect x="430" y="55" width="200" height="80" rx="8" fill="white" stroke="#93c5fd" stroke-width="1"/>
+  <text x="530" y="75" text-anchor="middle" class="label-bold">Trough Construction</text>
+  <text x="530" y="92" text-anchor="middle" class="label">Concrete, lined timber,</text>
+  <text x="530" y="107" text-anchor="middle" class="label">or heavy-duty pond liner</text>
+  <text x="530" y="122" text-anchor="middle" class="dim">on excavated trench</text>
+
+  <!-- Node piercing note -->
+  <rect x="225" y="55" width="200" height="65" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="325" y="75" text-anchor="middle" class="label-bold" style="fill: #92400e;">⚠ Important</text>
+  <text x="325" y="92" text-anchor="middle" class="label">Pierce all internal nodes</text>
+  <text x="325" y="107" text-anchor="middle" class="label">with rebar before soaking</text>
+
+  <text x="325" y="392" text-anchor="middle" class="dim">Cross-section view — poles shown end-on with hollow interiors visible</text>
+</svg>

@@ -13,6 +13,15 @@ export const buildingModule6Lessons: Lesson[] = [
     duration: "10 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Discover advanced learning resources for bamboo and natural building",
+          "Plan your first hands-on building project at any scale",
+          "Explore the companion digital design course",
+          "Connect with the BioBuilds community and industry",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Completing this course gives you a solid foundation in bamboo and ricecrete building materials, structural systems, and construction techniques. Here are the best next steps to deepen your building knowledge and start practicing.",
       },

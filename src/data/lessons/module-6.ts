@@ -7,6 +7,15 @@ export const module6Lessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Analyze a real 60 m² bamboo community hall from concept to completion",
+          "Identify structural decisions: post spacing, bracing, roof system, and materials",
+          "Learn how Modules 1–3 principles apply to a real project",
+          "Evaluate design trade-offs for tropical climate and typhoon resistance",
+        ],
+      },
+      {
         type: "paragraph",
         text: "This lesson walks through a real bamboo community building — from structural concept to completed structure. Watch the video below to see a bamboo building being designed and constructed, then read the design analysis.",
       },
@@ -63,6 +72,15 @@ export const module6Lessons: Lesson[] = [
     duration: "15 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Analyze a complete bamboo-ricecrete family home project from design to occupancy",
+          "Review wall performance data: temperature, pest resistance, and fire behavior",
+          "Understand realistic construction timelines and crew requirements",
+          "Learn from practical lessons on formwork pacing and curing schedules",
+        ],
+      },
+      {
         type: "paragraph",
         text: "This case study covers a two-bedroom family home combining a bamboo structural frame with cast-in-place ricecrete infill walls — the full bamboo + ricecrete system this course teaches you to design. Watch the video below showing a hempcrete home construction (the same system, different aggregate).",
       },
@@ -115,6 +133,15 @@ export const module6Lessons: Lesson[] = [
     duration: "12 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Understand how grid-shell structures differ from post-and-beam systems",
+          "Learn the structural principles behind double curvature and form-finding",
+          "See how flexible bamboo laths are bent into curved shapes on site",
+          "Explore advanced design resources for grid-shell construction",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Grid-shell pavilions are among the most dramatic bamboo structures — curved surfaces made from a woven lattice of bamboo laths. Watch the video below for an example of bamboo grid-shell construction, then read the design analysis.",
       },
@@ -154,6 +181,15 @@ export const module6Lessons: Lesson[] = [
     title: "Your Project: Full Design Brief",
     duration: "20 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Choose a capstone project: family home, pavilion, farm structure, or your own design",
+          "Apply the complete design workflow from sketch to SketchUp to Blender to FreeCAD",
+          "Produce a full deliverables package: model, render, and drawing set",
+          "Follow professional presentation and documentation standards",
+        ],
+      },
       {
         type: "paragraph",
         text: "This is your final course project. Choose a project from the options below and apply the complete design workflow — from sketch concept through SketchUp model, Blender render, and FreeCAD drawing set.",
@@ -198,6 +234,15 @@ export const module6Lessons: Lesson[] = [
     title: "What to Do Next",
     duration: "10 min",
     content: [
+      {
+        type: "overview",
+        items: [
+          "Explore advanced learning resources: Bamboo U, INBAR, SketchUp Campus",
+          "Find communities and organizations for bamboo builders",
+          "Plan your next project with confidence using your new digital skills",
+          "Understand the path from digital design to real construction",
+        ],
+      },
       {
         type: "paragraph",
         text: "Completing this course gives you the digital foundation to design bamboo and ricecrete buildings. But design skills only grow through practice and exposure to real work. Here are the best next steps.",

@@ -12,6 +12,15 @@ export const designModule6Lessons: Lesson[] = [
     duration: "10 min",
     content: [
       {
+        type: "overview",
+        items: [
+          "Explore advanced SketchUp, Blender, and FreeCAD learning resources",
+          "Build a portfolio of sustainable building designs for clients and communities",
+          "Connect with bamboo building organizations and communities",
+          "Plan your path from digital design skills to real-world projects",
+        ],
+      },
+      {
         type: "paragraph",
         text: "Completing this course gives you the digital design skills to model, render, and document bamboo and ricecrete buildings. Here are the best next steps to deepen your design abilities and build a portfolio.",
       },

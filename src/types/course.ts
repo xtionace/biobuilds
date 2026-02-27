@@ -14,7 +14,7 @@ export interface Course {
 }
 
 export interface LessonContent {
-  type: "paragraph" | "heading" | "list" | "tip" | "warning" | "step" | "youtube" | "image"
+  type: "paragraph" | "heading" | "list" | "tip" | "warning" | "step" | "youtube" | "image" | "overview"
   // text-based
   text?: string
   items?: string[]

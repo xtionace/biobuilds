@@ -6,6 +6,15 @@ const lesson1: Lesson = {
   duration: "7 min",
   content: [
     {
+      type: "overview",
+      items: [
+        "Understand why digital design tools matter for natural building",
+        "Learn what SketchUp, Blender, and FreeCAD each contribute to the design workflow",
+        "See how 3D models prevent costly construction mistakes",
+        "Discover who this course is designed for and what you'll build",
+      ],
+    },
+    {
       type: "paragraph",
       text: "Welcome to Digital Design for Sustainable Building! By the end of this course, you'll be able to design bamboo structures and ricecrete buildings in 3D — using free software that professionals use every day. You don't need any prior design experience. If you can use a web browser, you can learn this.",
     },
@@ -85,6 +94,16 @@ const lesson2: Lesson = {
   duration: "8 min",
   content: [
     {
+      type: "overview",
+      items: [
+        "Understand bamboo's unique structural properties compared to timber and steel",
+        "Learn the anatomy of a bamboo culm — nodes, internodes, and wall structure",
+        "Identify the critical role of species and age in structural performance",
+        "Recognize why untreated bamboo fails and how to prevent it",
+        "Apply five key principles for bamboo durability in buildings",
+      ],
+    },
+    {
       type: "paragraph",
       text: "Before you design with bamboo, you need to understand what makes it special — and what makes it challenging. Bamboo is not just 'tropical wood.' It's a grass with structural properties that rival steel in tension and hardwood in compression, but it behaves very differently in a building.",
     },
@@ -100,6 +119,12 @@ const lesson2: Lesson = {
     {
       type: "paragraph",
       text: "The nodes are critical to how bamboo behaves structurally. They stiffen the culm and prevent buckling, but they're also the weakest points in tension. When designing connections, you always want to avoid cutting through a node — keep connections at the internodal sections.",
+    },
+    {
+      type: "image",
+      src: "/images/lessons/building/b-m1/bamboo-culm-cross-section.svg",
+      alt: "Annotated cross-section of a bamboo culm showing the hollow cavity, thick culm wall, outer skin (epidermis), inner lining, and vascular bundles that give bamboo its strength",
+      caption: "Bamboo culm anatomy — the hollow cylinder with periodic nodes gives bamboo its remarkable strength-to-weight ratio",
     },
     {
       type: "heading",
@@ -160,6 +185,16 @@ const lesson3: Lesson = {
   title: "Key Design Principles for Bamboo Structures",
   duration: "10 min",
   content: [
+    {
+      type: "overview",
+      items: [
+        "Compare post-and-beam and grid-shell structural systems",
+        "Understand how load paths flow through a bamboo frame",
+        "Apply the five key design principles for bamboo construction",
+        "Design connections for strength while managing bamboo's splitting weakness",
+        "Plan moisture protection strategies from foundation to roof",
+      ],
+    },
     {
       type: "paragraph",
       text: "Knowing bamboo's material properties is step one. Step two is understanding how to arrange bamboo poles into a structure that actually holds up. Bamboo construction follows a small set of structural systems — once you recognize them, you'll see them in every bamboo building you encounter.",
@@ -268,6 +303,15 @@ const lesson4: Lesson = {
   title: "Introduction to Ricecrete and Limecrete",
   duration: "15 min",
   content: [
+    {
+      type: "overview",
+      items: [
+        "Understand what ricecrete is and how it relates to hempcrete",
+        "Compare eco-block and cast-in-place construction methods",
+        "Learn the basic mix ratio and construction process",
+        "See why rice husk is an ideal building aggregate for the Philippines",
+      ],
+    },
     {
       type: "paragraph",
       text: "BioBuilds works with rice husk — the papery outer shell of rice grains removed during milling. Philippines produces over 19 million metric tons of rice per year, generating enormous volumes of husk that is often burned in open fields. Ricecrete turns this waste stream into a building material.",
@@ -407,6 +451,15 @@ const lesson5: Lesson = {
   duration: "10 min",
   content: [
     {
+      type: "overview",
+      items: [
+        "Follow the six-step design process from sketch to construction documents",
+        "Understand how SketchUp, Blender, and FreeCAD fit into the workflow",
+        "Learn why design iteration is cheaper digitally than on site",
+        "Preview what you'll build in the module project",
+      ],
+    },
+    {
       type: "paragraph",
       text: "Professional bamboo and natural building designers follow a process — not a single leap from idea to construction. Understanding this workflow helps you know where digital design fits and what you're actually producing at each stage.",
     },
@@ -489,6 +542,15 @@ const lesson6: Lesson = {
   title: "Setting Up SketchUp Free",
   duration: "12 min",
   content: [
+    {
+      type: "overview",
+      items: [
+        "Create a Trimble account and open SketchUp Free in your browser",
+        "Navigate the SketchUp interface: toolbars, panels, and axes",
+        "Master orbit, pan, and zoom navigation controls",
+        "Configure your modeling environment for building design",
+      ],
+    },
     {
       type: "paragraph",
       text: "SketchUp Free is a full 3D modeling application that runs entirely in your web browser — no download or installation required. You'll need a free account and a modern browser (Chrome or Edge recommended).",
@@ -596,6 +658,15 @@ const lesson7: Lesson = {
   title: "Essential SketchUp Tools",
   duration: "14 min",
   content: [
+    {
+      type: "overview",
+      items: [
+        "Master the seven core tools: Line, Rectangle, Circle, Push/Pull, Move, Rotate, Eraser",
+        "Use typed dimensions for precise modeling (e.g., '3m' Enter)",
+        "Create and manage Groups to keep geometry organized",
+        "Copy and array objects efficiently for structural grids",
+      ],
+    },
     {
       type: "paragraph",
       text: "SketchUp has dozens of tools, but you'll do 90% of your bamboo modeling with seven of them. Learn these seven well and everything else is an extension of the same concepts.",
@@ -714,6 +785,15 @@ const lesson8: Lesson = {
   title: "Your First 3D Model: A Bamboo Pole",
   duration: "15 min",
   content: [
+    {
+      type: "overview",
+      items: [
+        "Model a bamboo culm using Circle and Push/Pull to correct dimensions",
+        "Create the hollow interior for realistic cross-section",
+        "Save poles as reusable Components for efficient modeling",
+        "Build a simple column grid by arraying pole copies",
+      ],
+    },
     {
       type: "paragraph",
       text: "Time to build something real. In this lesson you'll model a bamboo culm — a single structural pole — and then copy it to make a simple column grid. By the end, you'll have the core element of any bamboo structure in 3D.",
@@ -842,6 +922,15 @@ const lesson9: Lesson = {
   duration: "6 min",
   content: [
     {
+      type: "overview",
+      items: [
+        "Access and search SketchUp's 3D Warehouse library",
+        "Find bamboo structure reference models and components",
+        "Import, position, and scale downloaded models in your project",
+        "Convert Groups to Components for efficient reuse",
+      ],
+    },
+    {
       type: "paragraph",
       text: "3D Warehouse is SketchUp's free library of user-uploaded 3D models. There are millions of models — furniture, buildings, vehicles, trees, and yes, bamboo structures. Using existing models saves time and gives you real-world reference for your own designs.",
     },
@@ -927,6 +1016,15 @@ const lesson10: Lesson = {
   title: "Module Project: Design a Simple Bamboo Frame",
   duration: "30 min",
   content: [
+    {
+      type: "overview",
+      items: [
+        "Design a complete 3×3 m bamboo post-and-beam frame in SketchUp",
+        "Model posts, beams, and diagonal bracing to correct dimensions",
+        "Apply Groups and Components for an organized model",
+        "Export your design as images and a saved SketchUp file",
+      ],
+    },
     {
       type: "paragraph",
       text: "This is your first real design project. You'll apply everything from Lessons 1–9 to create a complete 3×3 m bamboo post-and-beam frame in SketchUp. This is the foundational structure for a small garden pavilion, a workshop, or the framework of a tiny house.",
