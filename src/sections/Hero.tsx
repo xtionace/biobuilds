@@ -73,7 +73,7 @@ export function Hero() {
 
         <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center">
           <Button size="lg" asChild>
-            <a href="#contact">Contact Us</a>
+            <a href="/learn">Courses</a>
           </Button>
           <Button
             variant="outline"

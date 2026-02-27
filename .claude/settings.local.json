@@ -22,7 +22,10 @@
       "Read(//c/Users/xtion/src/biobuilds/**)",
       "Bash(node -e \"import\\(''sharp''\\).then\\(\\({default:s}\\)=>s\\(''src/assets/images/photo-01.webp''\\).resize\\(1200,630,{fit:''cover''}\\).jpeg\\({quality:85}\\).toFile\\(''public/og-image.jpg''\\).then\\(i=>console.log\\(i\\)\\)\\)\")",
       "Bash(node -e \":*)",
-      "Bash(git add index.html package.json public/.htaccess public/og-image.jpg public/robots.txt public/sitemap.xml src/App.tsx src/assets/images/photo-heic-1111.webp src/assets/images/photo-heic-1143.webp src/assets/images/photo-heic-2271.webp src/assets/images/photo-heic-2318.webp src/assets/react.svg src/components/CourseModuleCard.tsx src/components/LessonRenderer.tsx src/components/ScrollToTop.tsx src/components/ui/video-card.tsx src/hooks/usePageTitle.ts src/pages/HomePage.tsx src/pages/LearnPage.tsx src/pages/LessonPage.tsx src/pages/ModuleOverviewPage.tsx src/pages/NotFoundPage.tsx src/sections/About.tsx src/sections/Hero.tsx src/sections/Placeholder.tsx .claude/settings.local.json)"
+      "Bash(git add index.html package.json public/.htaccess public/og-image.jpg public/robots.txt public/sitemap.xml src/App.tsx src/assets/images/photo-heic-1111.webp src/assets/images/photo-heic-1143.webp src/assets/images/photo-heic-2271.webp src/assets/images/photo-heic-2318.webp src/assets/react.svg src/components/CourseModuleCard.tsx src/components/LessonRenderer.tsx src/components/ScrollToTop.tsx src/components/ui/video-card.tsx src/hooks/usePageTitle.ts src/pages/HomePage.tsx src/pages/LearnPage.tsx src/pages/LessonPage.tsx src/pages/ModuleOverviewPage.tsx src/pages/NotFoundPage.tsx src/sections/About.tsx src/sections/Hero.tsx src/sections/Placeholder.tsx .claude/settings.local.json)",
+      "WebFetch(domain:www.youtube.com)",
+      "WebFetch(domain:hempbuilding.au)",
+      "Bash(grep -n \"id=\" src/sections/*.tsx)"
     ]
   }
 }

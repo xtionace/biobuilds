@@ -12,12 +12,12 @@ import {
 } from "@/components/ui/sheet"
 
 const navLinks = [
-  { label: "Home", href: "#hero" },
-  { label: "Benefits", href: "#benefits" },
-  { label: "Product", href: "#product" },
-  { label: "Why Rice Husks", href: "#why-rice" },
-  { label: "About", href: "#about" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "Benefits", href: "/#benefits" },
+  { label: "Product", href: "/#product" },
+  { label: "Why Rice Husks", href: "/#why-rice" },
+  { label: "About", href: "/#about" },
+  { label: "Contact", href: "/#contact" },
 ] as const
 
 export function Header() {
@@ -27,7 +27,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 md:px-8">
         {/* Logo */}
-        <a href="#hero">
+        <a href="/">
           <Logo />
         </a>
 
@@ -46,7 +46,7 @@ export function Header() {
 
         {/* Desktop CTA */}
         <Button size="sm" asChild className="hidden md:inline-flex">
-          <a href="#contact">Contact Us</a>
+          <a href="/learn">Courses</a>
         </Button>
 
         {/* Mobile Menu */}
@@ -77,8 +77,8 @@ export function Header() {
               ))}
               <SheetClose asChild>
                 <Button asChild className="mt-4 w-full">
-                  <a href="#contact" onClick={() => setOpen(false)}>
-                    Contact Us
+                  <a href="/learn" onClick={() => setOpen(false)}>
+                    Courses
                   </a>
                 </Button>
               </SheetClose>
