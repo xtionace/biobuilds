@@ -27,7 +27,14 @@
       "WebFetch(domain:hempbuilding.au)",
       "Bash(grep -n \"id=\" src/sections/*.tsx)",
       "Bash(git add src/components/layout/Header.tsx src/pages/HomePage.tsx src/sections/Hero.tsx src/sections/CourseBanner.tsx .agents/plans/unhide-learn-header-nav.md)",
-      "Bash(git add src/components/layout/Header.tsx src/pages/HomePage.tsx .claude/settings.local.json)"
+      "Bash(git add src/components/layout/Header.tsx src/pages/HomePage.tsx .claude/settings.local.json)",
+      "WebFetch(domain:blender3d.fandom.com)",
+      "WebFetch(domain:www.blenderguru.com)",
+      "WebFetch(domain:www.blendernation.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:ytscribe.com)",
+      "WebFetch(domain:www.classcentral.com)",
+      "Bash(git add .claude/PRD.md .claude/settings.local.json .agents/plans/fill-youtube-video-ids-per-module.md)"
     ]
   }
 }
