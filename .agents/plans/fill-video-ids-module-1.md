@@ -19,6 +19,8 @@ None pre-confirmed for this module. All 4 require research.
 
 ## Research Rules — STRICT
 
+**All videos MUST be in English.** Verify channel language via `noembed.com/embed?url=...` before confirming any ID. Channels confirmed non-English: `@EngrSaiF`, `@TDreamHomeMakers`. Some Bamboo U videos are also non-English — always verify.
+
 **Do NOT loop endlessly trying to find a video ID.** Follow this exact protocol per placeholder:
 
 1. **One WebSearch** with the primary query from the table below
@@ -56,6 +58,7 @@ None pre-confirmed for this module. All 4 require research.
 - Bamboo U channel: `@BambooU` at `bamboou.com`
 - Hempitecture channel: `@Hempitecture`
 - Pages that failed in prior research: `hempitecture.com` (no YouTube embeds), `thesketchupessentials.com` (no iframes in fetched HTML)
+- **IMPORTANT**: Verify video is in English before confirming. Use `noembed.com/embed?url=https://www.youtube.com/watch?v=VIDEO_ID` to check author/channel name. Known non-English channels: `@EngrSaiF`, `@TDreamHomeMakers`
 
 ## Verification
 

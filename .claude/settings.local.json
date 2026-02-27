@@ -34,7 +34,9 @@
       "WebFetch(domain:github.com)",
       "WebFetch(domain:ytscribe.com)",
       "WebFetch(domain:www.classcentral.com)",
-      "Bash(git add .claude/PRD.md .claude/settings.local.json .agents/plans/fill-youtube-video-ids-per-module.md)"
+      "Bash(git add .claude/PRD.md .claude/settings.local.json .agents/plans/fill-youtube-video-ids-per-module.md)",
+      "Bash(git add .agents/plans/fill-video-ids-module-1.md .agents/plans/fill-video-ids-module-2.md .agents/plans/fill-video-ids-module-3.md .agents/plans/fill-video-ids-module-4.md .agents/plans/fill-video-ids-module-6.md .agents/plans/fill-youtube-video-ids-per-module.md .agents/plans/fill-youtube-video-ids.md .claude/PRD.md)",
+      "WebFetch(domain:www.thesketchupessentials.com)"
     ]
   }
 }

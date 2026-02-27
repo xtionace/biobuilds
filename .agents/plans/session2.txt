@@ -1,0 +1,34 @@
+## Next Session: Set Up MCP Servers + Fill Video IDs
+
+### Goal
+Install YouTube MCP + Playwright MCP so we can actually find YouTube video IDs, then re-run the fill-video-ids plans.
+
+### MCP Config Location
+- VS Code MCP config: `C:\Users\xtion\AppData\Roaming\Code\User\mcp.json` (currently empty `{"servers": {}}`)
+- Project settings: `.claude/settings.local.json` (permissions only, no mcpServers yet)
+
+### Servers to Install
+
+**1. YouTube MCP** — for searching YouTube directly
+- Repo: https://github.com/sparfenyuk/mcp-youtube
+- Install: `uv tool install git+https://github.com/sparfenyuk/mcp-youtube`
+- Config: `{ "command": "mcp-youtube" }` — no API key needed
+- NOTE: this one only does captions/transcripts, may NOT have search. Check alternatives:
+  - https://github.com/anaisbetts/mcp-youtube
+  - https://github.com/IA-Programming/Youtube-MCP (has search without API key)
+  - https://github.com/icraft2170/youtube-data-mcp-server (YouTube Data API v3)
+
+**2. Playwright MCP** — for browsing pages with JS-rendered content
+- Repo: https://github.com/microsoft/playwright-mcp
+- Install via npx (check README for exact command)
+- Can browse YouTube search results and extract video IDs from rendered pages
+
+### After Setup
+- Re-run fill-video-ids plans for modules 1, 2, 3, 4, 6
+- Plan files: `.agents/plans/fill-video-ids-module-{1,2,3,4,6}.md`
+- Module 5 already complete (6 IDs filled)
+- Module 2 has 1 ID, Module 4 has 1 ID — rest are TODO_
+
+## Research Discipline
+- Follow attempt limits strictly — see [research-discipline.md](research-discipline.md)
+- When a tool fundamentally can't do the job, say so immediately instead of retrying

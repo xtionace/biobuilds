@@ -17,9 +17,26 @@ Replacing with a real 11-char YouTube ID shows a live embedded iframe.
 
 ## Known IDs
 
-None pre-confirmed for this module. All 6 require research.
+All 6 placeholders filled. Confirmed English-language videos:
+
+| Placeholder | Video ID | Title | Channel |
+|---|---|---|---|
+| `TODO_bamboo_structural_systems` | `C_AcyGmuBag` | The Fundamentals Of Building With Bamboo | Bamboo U |
+| `TODO_sketchup_components_groups` | `A3AJb_1Hcb0` | SketchUp From Zero: Groups vs Components Explained | Bleachercraft |
+| `TODO_sketchup_roof_modeling` | `kiFmVGGHXjE` | SketchUp Roof Modeling Made Easy! | mind.sight.studios |
+| `TODO_sketchup_detail_modeling` | `WuBSbpWb1nM` | Modeling a Construction Detail In SketchUp | TheSketchUpEssentials |
+| `TODO_sketchup_generate_report` | `Lj19VqMNsMk` | The ULTIMATE GUIDE To Reports in SketchUp! | TheSketchUpEssentials |
+| `TODO_bamboo_pavilion_build` | `jeRQJ11WEjs` | Time Lapse Bamboo Construction - INBAR Bamboo Eye Pavilion | INBAROfficial |
+
+### Rejected IDs (not in English)
+
+- `nretFJeHH9M` — "Exploring Bamboo Structural Systems" by Bamboo U — not in English
+- `0-z9DVphYI0` — "SketchUp Tutorial 07 Groups and Components" by Engr. SaiF (@EngrSaiF) — non-English channel
+- `KD6fgWyr8cU` — "Building a Bamboo Pavilion Compound" by T Dream Home Makers (@TDreamHomeMakers) — non-English channel
 
 ## Research Rules — STRICT
+
+**All videos MUST be in English.** Verify channel language before confirming an ID.
 
 **Do NOT loop endlessly trying to find a video ID.** Follow this exact protocol per placeholder:
 
@@ -58,9 +75,13 @@ None pre-confirmed for this module. All 6 require research.
 - `youtube.com` is blocked for WebFetch — use WebSearch to find IDs in search result URLs
 - YouTube IDs are exactly 11 characters: `[A-Za-z0-9_-]`
 - NEVER guess an ID — if unconfirmed, leave as `TODO_`
-- Bamboo U channel: `@BambooU` at `bamboou.com`
-- SketchUp Essentials channel: `@TheSketchUpEssentials`
+- Bamboo U channel: `@BambooU` at `bamboou.com` — NOTE: some Bamboo U videos are NOT in English (e.g. `nretFJeHH9M`). Always verify language.
+- SketchUp Essentials channel: `@TheSketchUpEssentials` — English ✓
+- Bleachercraft channel: `@BleacherCraft_Designs` — English ✓
+- INBAR Official channel: `@INBARofficial` — English ✓
 - Pages that failed in prior research: `thesketchupessentials.com` (no iframes in fetched HTML)
+- Channels confirmed non-English: `@EngrSaiF`, `@TDreamHomeMakers`
+- **IMPORTANT**: Use `noembed.com/embed?url=...` to verify channel name before confirming any video ID
 
 ## Verification
 

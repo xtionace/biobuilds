@@ -12,9 +12,9 @@ export const module2Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_bamboo_structural_systems",
-        title: "How to Build with Bamboo: Structural Systems",
-        caption: "Bamboo structural systems — post-and-beam, grid shells, and hybrid structures. Look for 'How to Build with Bamboo: Structural Systems' on the Bamboo U YouTube channel.",
+        videoId: "C_AcyGmuBag",
+        title: "The Fundamentals Of Building With Bamboo",
+        caption: "Bamboo U covers the full cycle of bamboo construction — from forestry and treatment to structural design and building. Search 'The Fundamentals Of Building With Bamboo' on the Bamboo U YouTube channel.",
       },
       {
         type: "heading",
@@ -61,9 +61,9 @@ export const module2Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_sketchup_components_groups",
-        title: "SketchUp Components and Groups — The Essentials",
-        caption: "How to create, edit, and manage SketchUp components. Search 'SketchUp components and groups tutorial' on The SketchUp Essentials YouTube channel.",
+        videoId: "A3AJb_1Hcb0",
+        title: "SketchUp From Zero: Groups vs Components Explained",
+        caption: "Learn the difference between groups and components, when to use each, and how to organize your 3D models. Search 'SketchUp From Zero Groups vs Components' on the Bleachercraft YouTube channel.",
       },
       {
         type: "heading",
@@ -166,7 +166,7 @@ export const module2Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_sketchup_roof_modeling",
+        videoId: "kiFmVGGHXjE",
         title: "SketchUp Roof Modeling — Gable and Hip Roofs for Beginners",
         caption: "SketchUp techniques for modeling roof geometry. Search 'SketchUp roof modeling tutorial' on The SketchUp Essentials YouTube channel.",
       },
@@ -218,7 +218,7 @@ export const module2Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_sketchup_detail_modeling",
+        videoId: "WuBSbpWb1nM",
         title: "SketchUp Detail Modeling — Construction Details at Scale",
         caption: "How to zoom in and model construction details in SketchUp. Search 'SketchUp construction detail modeling' on The SketchUp Essentials or official SketchUp channel.",
       },
@@ -265,7 +265,7 @@ export const module2Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_sketchup_generate_report",
+        videoId: "Lj19VqMNsMk",
         title: "SketchUp Generate Report — Extracting a Bill of Materials",
         caption: "Using SketchUp's Generate Report feature to count components and calculate quantities. Search 'SketchUp generate report tutorial' on the official SketchUp channel.",
       },
@@ -311,9 +311,9 @@ export const module2Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_bamboo_pavilion_build",
-        title: "Bamboo Pavilion Build — Real Construction Example",
-        caption: "Watch a real bamboo open pavilion being constructed. This is the type of structure your model will represent.",
+        videoId: "jeRQJ11WEjs",
+        title: "Time Lapse Bamboo Construction — INBAR Bamboo Eye Pavilion",
+        caption: "Watch the construction of the INBAR Bamboo Eye Pavilion at Expo 2019 Beijing — a stunning example of bamboo structural engineering at scale.",
       },
       {
         type: "heading",
