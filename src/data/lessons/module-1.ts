@@ -89,12 +89,6 @@ const lesson2: Lesson = {
       text: "Before you design with bamboo, you need to understand what makes it special — and what makes it challenging. Bamboo is not just 'tropical wood.' It's a grass with structural properties that rival steel in tension and hardwood in compression, but it behaves very differently in a building.",
     },
     {
-      type: "youtube",
-      videoId: "w7GpxY66JXs",
-      title: "The Use of Bamboo in Architecture and Construction",
-      caption: "An overview of bamboo as a sustainable building material — covering its structural properties, architectural applications, and why it's gaining traction worldwide.",
-    },
-    {
       type: "heading",
       level: 2,
       text: "What Bamboo Actually Is",

@@ -86,3 +86,9 @@ pnpm lint
 ### Navigation
 - Use React Router (or simple anchor links for single-page sections)
 - Keep navigation simple and clear — marketing site, not an app
+
+### YouTube Videos in Training Courses
+- **NO YouTube Shorts** — only full-length standard YouTube videos
+- **ONLY English-language videos** — no non-English audio/narration
+- Verify every YouTube video before adding: watch it to confirm it is a standard video (not a Short) and is entirely in English
+- If a suitable English full-length video cannot be found for a topic, omit the video rather than using a Short or non-English video
