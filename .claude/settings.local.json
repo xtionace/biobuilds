@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm tsc:*)",
+      "Bash(pnpm dlx:*)",
+      "Bash(pnpm lint:*)",
+      "Bash(pnpm build:*)",
+      "WebFetch(domain:altersquare.medium.com)",
+      "WebFetch(domain:www.thevfxmedia.com)",
+      "WebFetch(domain:cgian.com)",
+      "WebFetch(domain:cnirbhay.wordpress.com)",
+      "WebFetch(domain:forum.freecad.org)",
+      "WebFetch(domain:bamboou.com)",
+      "WebFetch(domain:www.craftsmanspace.com)",
+      "WebFetch(domain:fancytree.hashnode.dev)",
+      "Bash(git add src/data/lessons/module-4.ts src/data/lessons/module-5.ts)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
