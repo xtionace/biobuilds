@@ -90,7 +90,7 @@ const lesson2: Lesson = {
     },
     {
       type: "youtube",
-      videoId: "TODO_bamboo_material_properties",
+      videoId: "QguGU5aup0I",
       title: "Bamboo as a Building Material — Properties and Potential",
       caption: "An introduction to bamboo as a structural building material. Search 'bamboo building material properties construction' on YouTube — look for Bamboo U or INBAR content.",
     },
@@ -293,7 +293,7 @@ const lesson4: Lesson = {
     },
     {
       type: "youtube",
-      videoId: "TODO_hempcrete_what_is_it",
+      videoId: "yIldL6QRtLo",
       title: "What Is Hempcrete? Cast-in-Place Natural Wall Building",
       caption: "Hempcrete overview — the same cast-in-place technique used for ricecrete. Search 'what is hempcrete' on YouTube for Hempitecture or Hemp Technologies content.",
     },
@@ -483,7 +483,7 @@ const lesson6: Lesson = {
     },
     {
       type: "youtube",
-      videoId: "TODO_sketchup_free_getting_started",
+      videoId: "ee0cbPgDf44",
       title: "Getting Started with SketchUp Free — Official Tutorial",
       caption: "Official SketchUp Free setup and interface orientation. Visit youtube.com/@SketchUp and search 'Getting Started' or 'SketchUp Free beginner'.",
     },
@@ -590,7 +590,7 @@ const lesson7: Lesson = {
     },
     {
       type: "youtube",
-      videoId: "TODO_sketchup_essential_tools",
+      videoId: "3KHGW2ePk0I",
       title: "SketchUp Essential Tools — Line, Rectangle, Push/Pull, Circle, Move, Rotate, Scale",
       caption: "The core SketchUp tools every beginner must master. Search 'SketchUp basic tools tutorial' on The SketchUp Essentials YouTube channel (@TheSketchUpEssentials).",
     },
