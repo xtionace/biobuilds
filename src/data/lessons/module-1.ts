@@ -152,15 +152,6 @@ const lesson2: Lesson = {
         "Internal bamboo (covered by roof, ventilated) lasts 25+ years when kept dry",
       ],
     },
-    {
-      type: "heading",
-      level: 2,
-      text: "In SketchUp: How to Think About Bamboo Geometry",
-    },
-    {
-      type: "paragraph",
-      text: "When you model bamboo in SketchUp, you'll represent culms as cylinders — typically 8–15 cm diameter for structural poles. The slight natural taper (base is thicker than tip) matters for large spans, but for learning purposes you'll model uniform cylinders. Nodes don't need to be modeled at this stage — we're designing structure, not fabrication drawings.",
-    },
   ],
 }
 

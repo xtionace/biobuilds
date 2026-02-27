@@ -108,7 +108,7 @@ export function LessonPage() {
     courseSlug && moduleId && lessonId
       ? getLessonInCourse(courseSlug, moduleId, lessonId)
       : undefined
-  usePageTitle(lesson?.title)
+  usePageTitle(lesson?.title, lesson && module ? `Lesson: ${lesson.title} — Module ${module.moduleNumber}: ${module.title}` : undefined)
   const nextLesson =
     courseSlug && moduleId && lessonId
       ? getNextLessonInCourse(courseSlug, moduleId, lessonId)

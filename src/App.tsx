@@ -29,10 +29,12 @@ function Layout() {
   return (
     <>
       <Header />
-      <main>
+      <main id="main-content" tabIndex={-1} className="outline-none">
         <Suspense
           fallback={
-            <div className="flex min-h-[50vh] items-center justify-center" />
+            <div className="flex min-h-[50vh] items-center justify-center" role="status">
+              <span className="sr-only">Loading page...</span>
+            </div>
           }
         >
           <Outlet />

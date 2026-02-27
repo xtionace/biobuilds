@@ -55,17 +55,17 @@ function ContentBlock({ block }: { block: LessonContent }) {
 
     case "tip":
       return (
-        <div className="my-6 flex gap-3 rounded-lg border border-blue-200 bg-blue-50 p-4">
-          <Info className="mt-0.5 size-5 shrink-0 text-blue-600" />
-          <p className="text-sm leading-6 text-blue-900">{block.text}</p>
+        <div className="my-6 flex gap-3 rounded-lg border border-blue-200 bg-blue-50 p-4 dark:border-blue-800 dark:bg-blue-950">
+          <Info className="mt-0.5 size-5 shrink-0 text-blue-600 dark:text-blue-400" />
+          <p className="text-sm leading-6 text-blue-900 dark:text-blue-100">{block.text}</p>
         </div>
       )
 
     case "warning":
       return (
-        <div className="my-6 flex gap-3 rounded-lg border border-amber-200 bg-amber-50 p-4">
-          <AlertTriangle className="mt-0.5 size-5 shrink-0 text-amber-600" />
-          <p className="text-sm leading-6 text-amber-900">{block.text}</p>
+        <div className="my-6 flex gap-3 rounded-lg border border-amber-200 bg-amber-50 p-4 dark:border-amber-800 dark:bg-amber-950">
+          <AlertTriangle className="mt-0.5 size-5 shrink-0 text-amber-600 dark:text-amber-400" />
+          <p className="text-sm leading-6 text-amber-900 dark:text-amber-100">{block.text}</p>
         </div>
       )
 
@@ -117,7 +117,7 @@ function ContentBlock({ block }: { block: LessonContent }) {
         <figure className="my-8">
           <img
             src={block.src}
-            alt={block.alt ?? ""}
+            alt={block.alt ?? "Lesson illustration"}
             loading="lazy"
             decoding="async"
             className="w-full rounded-xl border object-cover"

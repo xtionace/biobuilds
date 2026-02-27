@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge"
 import { courses } from "@/data/courses"
 
 export function CourseSelectionPage() {
-  usePageTitle("Courses")
+  usePageTitle("Courses", "Free self-paced courses on sustainable building with bamboo, ecocrete, and 3D design tools like SketchUp, Blender, and FreeCAD.")
 
   return (
     <>

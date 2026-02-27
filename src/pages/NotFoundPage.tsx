@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button"
 import { usePageTitle } from "@/hooks/usePageTitle"
 
 export function NotFoundPage() {
-  usePageTitle("Page Not Found")
+  usePageTitle("Page Not Found", "The page you're looking for doesn't exist.")
 
   return (
     <Section>

@@ -25,6 +25,7 @@ export function ModuleOverviewPage() {
       : undefined
   usePageTitle(
     module ? `Module ${module.moduleNumber}: ${module.title}` : undefined,
+    module?.description,
   )
 
   if (!course || !module) {

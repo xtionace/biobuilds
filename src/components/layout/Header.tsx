@@ -55,6 +55,12 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background backdrop-blur">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-20 focus:z-[60] focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground focus:outline-none"
+      >
+        Skip to main content
+      </a>
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 md:px-8">
         {/* Logo */}
         <a
@@ -72,7 +78,7 @@ export function Header() {
         </a>
 
         {/* Desktop Navigation */}
-        <nav className="hidden items-center gap-6 md:flex">
+        <nav aria-label="Main navigation" className="hidden items-center gap-6 md:flex">
           {navLinks.map((link) => (
             <a
               key={link.label}
@@ -109,7 +115,7 @@ export function Header() {
                 </Link>
               </SheetTitle>
             </SheetHeader>
-            <nav className="mt-6 flex flex-col gap-4">
+            <nav aria-label="Main navigation" className="mt-6 flex flex-col gap-4">
               {navLinks.map((link) => (
                 <SheetClose asChild key={link.label}>
                   <a

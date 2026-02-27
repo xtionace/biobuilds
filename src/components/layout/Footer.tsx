@@ -34,7 +34,7 @@ export function Footer() {
             <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-neutral-300">
               Quick Links
             </h3>
-            <nav className="flex flex-col gap-2">
+            <nav aria-label="Quick links" className="flex flex-col gap-2">
               {navLinks.map((link) => (
                 <a
                   key={link.href}
@@ -52,7 +52,7 @@ export function Footer() {
             <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-neutral-300">
               Courses
             </h3>
-            <nav className="flex flex-col gap-2">
+            <nav aria-label="Courses" className="flex flex-col gap-2">
               {courseLinks.map((link) => (
                 <Link
                   key={link.to}

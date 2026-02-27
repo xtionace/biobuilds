@@ -1,11 +1,84 @@
 import type { Lesson } from "@/types/course"
-import { module2Lessons } from "../module-2"
 
-// Course A Module 2: Bamboo Structural Systems
-// Sources: M2-L1 (Structural Systems Deep Dive) + placeholder lessons
+// Course B Module 2: Bamboo Structural Systems (Building Focus)
+// Sources: M2-L1 (Structural Systems Deep Dive — building-oriented) + placeholder lessons
 
 const existingLessons: Lesson[] = [
-  { ...module2Lessons[0], id: "b-lesson-1" }, // Bamboo Structural Systems Deep Dive
+  {
+    id: "b-lesson-1",
+    title: "Bamboo Structural Systems Deep Dive",
+    duration: "12 min",
+    content: [
+      {
+        type: "paragraph",
+        text: "Before you start building with bamboo, you need to understand how bamboo structures actually stand up. This lesson covers the main structural systems used in bamboo architecture — post-and-beam, grid-shell, and hybrid frames — and how to recognize which system suits your project.",
+      },
+      {
+        type: "youtube",
+        videoId: "pV97IVB5rbM",
+        title: "Bamboo Construction: Making Fishmouth Joints",
+        caption:
+          "Homesteadin' Hawai'i walks through the process of making fishmouth joints — one of the most important connection techniques in bamboo construction.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Post-and-Beam: The Most Common System",
+      },
+      {
+        type: "paragraph",
+        text: "A post-and-beam structure uses vertical poles (posts) to carry horizontal members (beams) which in turn support the roof. It is the most common system for residential bamboo construction and the easiest to build because everything is rectilinear — straight posts, straight beams, right-angle connections.",
+      },
+      {
+        type: "list",
+        items: [
+          "Posts: vertical bamboo poles, 80–150 mm diameter, embedded in concrete plinths",
+          "Beams: horizontal poles spanning post to post, 60–100 mm diameter",
+          "Purlins: secondary members spanning beam to beam, carrying roof panels",
+          "Diagonal bracing: 45° members in each wall bay to resist lateral (wind/earthquake) loads",
+          "Ridge beam: the topmost horizontal member at the roof peak",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Foundations: Connecting Bamboo to the Ground",
+      },
+      {
+        type: "paragraph",
+        text: "Bamboo must never sit directly on or in the ground — moisture causes rapid decay. Every bamboo post needs a concrete plinth or pier foundation that lifts the bamboo at least 200 mm above grade. The post is anchored to the plinth using a steel pin or threaded rod set into the concrete, with the bamboo pole's base internode filled with mortar to accept the pin.",
+      },
+      {
+        type: "youtube",
+        videoId: "Knf2P7wQnp8",
+        title: "Concrete Pillars for Bamboo House",
+        caption:
+          "Nova Beaver demonstrates how to build concrete pillar foundations for a bamboo house — the critical interface between structure and ground.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Connections: Where Bamboo Structures Succeed or Fail",
+      },
+      {
+        type: "paragraph",
+        text: "Unlike timber, bamboo is hollow and cannot be simply nailed or bolted at its tip without splitting. Professional bamboo connections either fill the pole ends with mortar before bolting, use external steel rings, or use traditional lashing (rattan or rope). Mastering these connection techniques is the single most important skill in bamboo construction.",
+      },
+      {
+        type: "list",
+        items: [
+          "Fishmouth joints: saddle-shaped cuts that let one pole sit snugly against another — requires practice with a grinder or chisel",
+          "Mortar-filled bolted joints: fill the internode with cement mortar, drill through, and bolt — strongest connection for structural loads",
+          "Lashed joints: rattan or rope wrapping in figure-8 or cross patterns — traditional, flexible, and effective for secondary members",
+          "Steel ring connectors: fabricated metal rings that clamp around the pole — used in engineered bamboo structures",
+        ],
+      },
+      {
+        type: "tip",
+        text: "For the Philippines: typhoon wind loads are the dominant design consideration for lateral bracing. Every wall bay should have at least one diagonal brace unless there are ricecrete infill walls providing sufficient shear resistance.",
+      },
+    ],
+  },
 ]
 
 const placeholderLessons: Lesson[] = [

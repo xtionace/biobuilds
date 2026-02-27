@@ -14,7 +14,7 @@ export function CoursePage() {
   const course = courseSlug ? getCourseBySlug(courseSlug) : undefined
   const { getModuleProgress } = useCourseProgress(courseSlug ?? "")
 
-  usePageTitle(course?.title)
+  usePageTitle(course?.title, course?.description)
 
   if (!course) {
     return (

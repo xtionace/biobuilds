@@ -1,13 +1,378 @@
 import type { Lesson } from "@/types/course"
-import { module1Lessons } from "../module-1"
-import { module3Lessons } from "../module-3"
 
-// Course A Module 3: Ricecrete & Ecocrete
-// Sources: M1-L4 (Intro to Ricecrete), M3-L1 (Ricecrete as Building System) + placeholders
+// Course B Module 3: Ricecrete & Ecocrete (Building Focus)
+// Sources: adapted from M1-L4 and M3-L1 with SketchUp/digital design content removed
 
 const existingLessons: Lesson[] = [
-  { ...module1Lessons[3], id: "b-lesson-1" }, // Introduction to Ricecrete and Limecrete
-  { ...module3Lessons[0], id: "b-lesson-2" }, // Ricecrete as a Building System
+  {
+    id: "b-lesson-1",
+    title: "Introduction to Ricecrete and Limecrete",
+    duration: "15 min",
+    content: [
+      {
+        type: "paragraph",
+        text: "BioBuilds works with rice husk — the papery outer shell of rice grains removed during milling. The Philippines produces over 19 million metric tons of rice per year, generating enormous volumes of husk that is often burned in open fields. Ricecrete turns this waste stream into a building material.",
+      },
+      {
+        type: "paragraph",
+        text: "Ricecrete is closely related to hempcrete — both are natural aggregate (rice husk or hemp hurd) mixed with a lime binder. The construction technique is identical. The video below shows hempcrete being made and used; everywhere you see hemp hurd, picture rice husks.",
+      },
+      {
+        type: "youtube",
+        videoId: "yIldL6QRtLo",
+        title: "Introduction to Natural Hempcrete Construction Methods — GreenHome Institute",
+        caption:
+          "Comprehensive hempcrete construction overview by GreenHome Institute — the same cast-in-place technique used for ricecrete. Everywhere you see hemp hurd, picture rice husks.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Two Forms: Blocks vs. Cast-in-Place",
+      },
+      {
+        type: "paragraph",
+        text: "Rice husk can be incorporated into construction in two fundamentally different ways, and understanding both is essential before you start building.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Pre-formed Eco-Blocks (BioBuilds' Current Product)",
+      },
+      {
+        type: "paragraph",
+        text: "Rice husks are mixed with lime (calcium hydroxide) and compressed or molded into rectangular blocks. These behave similarly to conventional hollow concrete blocks (CHB) in construction — stacked in courses with mortar joints. The blocks BioBuilds produces are lighter than CHB, provide better thermal insulation, and are carbon-negative (lime absorbs CO₂ as it cures).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Cast-in-Place Ricecrete (Ecocrete)",
+      },
+      {
+        type: "paragraph",
+        text: "Here, loose rice husks are mixed with a lime or cement binder and packed wet into temporary formwork (like concrete), then the formwork is removed once it sets. This is essentially the same technique as hempcrete construction — which uses hemp hurds instead of rice husks — and it's the primary construction method covered in this course.",
+      },
+      {
+        type: "tip",
+        text: "Cast-in-place ricecrete is not structural on its own — it's insulating infill. You still need a structural frame (bamboo, timber, or concrete) and the ricecrete fills the walls between frame members.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Lime-Aggregate Walls Are Carbon-Negative",
+      },
+      {
+        type: "paragraph",
+        text: "As the GreenHome Institute video explains, this building system is one of the few that is genuinely carbon-negative. The rice husks are sequestered plant carbon. The lime binder, when it cures, reabsorbs CO₂ from the atmosphere through carbonation (Ca(OH)₂ + CO₂ → CaCO₃). A typical ricecrete or hempcrete wall stores more CO₂ over its lifetime than was emitted producing and transporting all its materials combined.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Material Properties of Ricecrete",
+      },
+      {
+        type: "list",
+        items: [
+          "Compressive strength: 0.5–3 MPa (much lower than concrete's 20–40 MPa) — not structural, used as infill",
+          "Thermal conductivity: 0.10–0.15 W/m·K — roughly 10× better insulation than concrete",
+          "Density: 400–700 kg/m³ — much lighter than concrete (2,400 kg/m³)",
+          "Vapor permeable: allows water vapour to pass through — the wall 'breathes', buffering indoor humidity naturally",
+          "Carbon sequestration: both the rice husks and the lime binder absorb and store CO₂",
+          "Natural pest resistance: the silica in rice husks and the high-pH lime environment (pH ~12) repel insects, termites, and fungi",
+          "Acoustic insulation: porous aggregate structure dampens sound across a wide frequency range",
+          "Fire resistance: lime is non-combustible; the mineral matrix protects the organic aggregate",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Cast-in-Place Construction Process",
+      },
+      {
+        type: "paragraph",
+        text: "The video walks through this process in detail for hempcrete — it is identical for ricecrete:",
+      },
+      {
+        type: "step",
+        text: "Build your structural frame first (bamboo, timber, or concrete columns and beams). The frame takes all structural loads.",
+      },
+      {
+        type: "step",
+        text: "Install a stem wall or toe-up — 150–200 mm of concrete or masonry above ground level with a damp-proof course (DPC). Ricecrete must never sit directly on the ground.",
+      },
+      {
+        type: "step",
+        text: "Erect formwork on both sides of the wall bay — typically plywood panels held by ties through the wall.",
+      },
+      {
+        type: "step",
+        text: "Mix ricecrete: rice husks + lime + water. Test every batch with the squeeze test — the mix should hold its shape in your fist but your hand shouldn't be wet. Damp gravel texture, not wet concrete.",
+      },
+      {
+        type: "step",
+        text: "Pack in 100–150 mm lifts, tamping firmly with a flat wooden tamper. Press firmly and evenly — don't pound aggressively. You want to consolidate without crushing the husks (which destroys insulation value).",
+      },
+      {
+        type: "step",
+        text: "Leave formwork for 24–48 hours, then strip. Cure slowly for 4–6 weeks — protect from direct sun and rain. The wall must dry from inside out; never seal it.",
+      },
+      {
+        type: "step",
+        text: "Apply lime render (not cement render) once the wall is fully dry. Lime render is vapor-open and bonds chemically with the lime in the wall.",
+      },
+      {
+        type: "warning",
+        text: "Never use cement render, acrylic paint, or any impermeable coating on ricecrete. As the video emphasizes, the wall must breathe — trapping moisture inside causes mold, rot, and structural failure.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Planning Your Wall Build",
+      },
+      {
+        type: "paragraph",
+        text: "Before you start casting, you need to know your quantities. Calculate the total wall cavity volume (wall length × wall height × wall thickness), subtract openings and the space occupied by bamboo frame members, then apply the mix ratio to determine ingredient quantities.",
+      },
+      {
+        type: "list",
+        items: [
+          "Standard wall thickness: 200–300 mm for most climates; 300 mm recommended in the Philippines for thermal performance",
+          "Formwork panels: calculate length × height for each wall segment, less door/window openings",
+          "Material: roughly 60 kg rice husks + 20 kg lime + water per 0.1 m³ of wall (adjust for your specific mix)",
+        ],
+      },
+    ],
+  },
+  {
+    id: "b-lesson-2",
+    title: "Ricecrete as a Building System",
+    duration: "20 min",
+    content: [
+      {
+        type: "paragraph",
+        text: "Cast-in-place ricecrete is directly analogous to hempcrete — a mixture of natural aggregate (rice husks instead of hemp hurd), lime binder, and water that is packed into temporary formwork to form walls. The process, tools, and structural logic are nearly identical. The video below shows hempcrete being built; everywhere you see hemp hurd, picture rice husks.",
+      },
+      {
+        type: "youtube",
+        videoId: "yIldL6QRtLo",
+        title: "Introduction to Natural Hempcrete Construction Methods — GreenHome Institute",
+        caption:
+          "Comprehensive hempcrete construction overview by GreenHome Institute. Ricecrete uses the same cast-in-place method with rice husks as the aggregate. Pay close attention to the mix consistency, tamping technique, and vapor-open wall assembly.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Ricecrete Works",
+      },
+      {
+        type: "paragraph",
+        text: "Rice husks are the hard outer shell of the rice grain — an abundant agricultural byproduct in the Philippines. When mixed with hydrated lime and water, the lime slowly carbonates around each husk particle, binding them into a solid, lightweight, insulating wall material. The curing process actually sequesters CO₂, making ricecrete carbon-negative.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "The Carbon Story",
+      },
+      {
+        type: "paragraph",
+        text: "As the GreenHome Institute video explains, lime-based natural wall systems are carbon-negative across their lifecycle. The lime binder reabsorbs CO₂ from the atmosphere as it cures (a process called carbonation), and the rice husks themselves are sequestered plant carbon. A typical ricecrete wall stores more CO₂ than was emitted producing and transporting its materials — the opposite of concrete or fired brick.",
+      },
+      {
+        type: "list",
+        items: [
+          "Mix ratio (by volume): ~8 parts rice husks : 1 part lime binder : ~1.5 parts water",
+          "Typical wall thickness: 200–300 mm (8–12 inches)",
+          "Compressive strength: 0.3–0.5 MPa — not structural, used with a bamboo or timber frame",
+          "Thermal resistance: excellent — rice husks trap air, reducing heat transfer",
+          "Fire resistance: lime is inherently non-combustible; the mineral matrix protects the organic aggregate",
+          "Curing time: 4–6 weeks for full strength; carbonation continues for months",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Vapor Permeability — Why Breathable Walls Matter",
+      },
+      {
+        type: "paragraph",
+        text: "One of the most important properties highlighted in the video is vapor permeability — the wall's ability to allow moisture to pass through it in vapor form. Unlike concrete or plastic-wrapped stud walls, ricecrete walls 'breathe'. Moisture from inside the building migrates outward through the wall, and damp air from outside can dry inward, without ever condensing inside the wall. This is critical in the Philippines' tropical humidity.",
+      },
+      {
+        type: "paragraph",
+        text: "This breathability means you must never seal a ricecrete wall with impermeable coatings like cement render, acrylic paint, or vinyl wallpaper. The finish coat must be lime-based (lime render, lime wash) or another vapor-open system. Trapping moisture inside the wall will cause mold, rot, and structural failure.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Where Ricecrete Fits in the Building System",
+      },
+      {
+        type: "paragraph",
+        text: "Ricecrete is an infill wall material — it does not carry structural loads. The building's frame (bamboo posts and beams in our system) carries the roof and floor loads. Ricecrete fills the wall cavities between structural members, providing insulation, thermal mass, fire protection, acoustic dampening, and finished wall surfaces.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Foundation and Base Course",
+      },
+      {
+        type: "paragraph",
+        text: "As the video emphasizes, you must keep ricecrete off the ground. The base of a ricecrete wall sits on a stem wall or foundation toe-up — typically 150–200 mm of concrete or stone masonry above finished ground level. This prevents ground moisture from wicking up into the ricecrete by capillary action. A waterproof membrane or DPC (damp-proof course) layer between the foundation and the ricecrete is essential.",
+      },
+      {
+        type: "tip",
+        text: "Think of bamboo as the skeleton and ricecrete as the skin. The bamboo frame stands alone structurally; ricecrete is packed around it to form walls. But the skin must be kept dry at its feet — a stem wall and DPC are non-negotiable.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Mix and Tamping Technique",
+      },
+      {
+        type: "paragraph",
+        text: "Getting the mix right is the most important hands-on skill. The video demonstrates the 'drop test' — grab a handful of mix, squeeze it firmly, and open your hand. The mix should hold its shape and not crumble apart, but your hand shouldn't be wet. If it crumbles, add a little more water. If it's wet or sloppy, add more aggregate. The correct consistency looks like damp gravel, not wet concrete.",
+      },
+      {
+        type: "paragraph",
+        text: "Tamping is equally critical. You pack the mix into the formwork in 100–150 mm layers, pressing firmly with a flat tamper. The goal is to consolidate the mix without crushing the rice husks — you want each husk intact, trapping air inside it. Over-tamping destroys the insulation value. Under-tamping leaves voids that weaken the wall. Firm, even pressure — not aggressive pounding.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Tools and Equipment",
+      },
+      {
+        type: "list",
+        items: [
+          "Mixing: a mortar mixer, cement mixer, or large trough for hand mixing — mix in small batches to maintain consistency",
+          "Tamping: flat wooden tampers (200 × 100 mm face, 600 mm handle) — one per person",
+          "Formwork: reusable plywood panels, braces, and tie rods (see Lesson 3)",
+          "Measuring: buckets for consistent volume-based batching — do not mix by weight",
+          "Moisture testing: a simple squeeze test on every batch before placing",
+          "PPE: gloves (lime is caustic when wet), eye protection, dust masks during mixing",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Acoustic Properties",
+      },
+      {
+        type: "paragraph",
+        text: "The video notes that hempcrete and similar lime-aggregate walls provide excellent sound insulation — significantly better than hollow concrete block of comparable thickness. The porous, fibrous aggregate structure dampens sound transmission across a wide frequency range. A 250 mm ricecrete wall will noticeably reduce external noise, making it well-suited for residential comfort in the Philippines' often noisy environment.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Pest and Mold Resistance",
+      },
+      {
+        type: "paragraph",
+        text: "The high pH of the lime binder (alkaline environment, pH ~12 during curing) makes ricecrete inhospitable to mold, fungi, and insects. Termites cannot digest the lime-coated aggregate. Rice husks also contain high levels of silica, adding a further deterrent. This is a major advantage over timber-framed walls with synthetic insulation, where pests can nest in the insulation layer.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Ricecrete vs. Traditional CHB (Concrete Hollow Block)",
+      },
+      {
+        type: "list",
+        items: [
+          "Weight: Ricecrete walls are 4–6× lighter than concrete, reducing foundation loads",
+          "Insulation: Ricecrete has far superior thermal resistance (R-value ~2.5 per inch vs ~0.2 for concrete)",
+          "Carbon footprint: Ricecrete sequesters CO₂; concrete production emits ~0.9 kg CO₂ per kg",
+          "Cost: Raw materials (rice husks, lime) are locally abundant and low-cost in the Philippines",
+          "Skill: Cast-in-place requires different skills than CHB laying — but no mortar mixing experience needed",
+          "Breathability: Ricecrete regulates indoor humidity naturally; CHB traps moisture and promotes mold",
+          "Acoustics: Ricecrete significantly outperforms hollow block for sound insulation",
+          "Longevity: Lime-based walls get stronger with age (continued carbonation); CHB degrades from inside out",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Drying and Curing Science",
+      },
+      {
+        type: "paragraph",
+        text: "After the formwork is stripped, the wall must dry evenly — this is the most patient part of the process. The video explains that hempcrete walls can take 6–12 weeks to fully dry in temperate climates. In the Philippines' tropical heat and humidity, drying is faster but still cannot be rushed. The wall must dry from the inside out: moisture migrates from the core to the exterior surface and evaporates.",
+      },
+      {
+        type: "paragraph",
+        text: "During curing, the lime binder undergoes carbonation — Ca(OH)₂ reacts with atmospheric CO₂ to form CaCO₃ (calcium carbonate), the same mineral as limestone. This is what gives the wall its strength. Rushed drying, sealing, or painting stops this reaction and leaves you with a weaker wall.",
+      },
+      {
+        type: "list",
+        items: [
+          "0–48 hours: keep formwork on, protect from rain and direct sun",
+          "48 hours – 2 weeks: strip formwork, allow air circulation, shade from direct sun",
+          "2–6 weeks: wall hardens progressively, monitor moisture levels, check for even drying",
+          "6+ weeks: apply lime render once the wall is dry to touch and no cool spots remain",
+          "Never: apply cement render, acrylic paint, or any impermeable coating",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Finishing: Lime Render",
+      },
+      {
+        type: "paragraph",
+        text: "The final finish on a ricecrete wall must be vapor-open — lime render (a mix of lime putty, sand, and water) is the standard. The video shows the rendering process: a 10–15 mm lime render coat is applied in two layers (scratch coat, then finish coat). Lime render bonds chemically with the lime in the wall, creating a monolithic system that breathes, flexes slightly, and is self-healing — small cracks close themselves as lime re-carbonates.",
+      },
+      {
+        type: "warning",
+        text: "Ricecrete is not waterproof on its own. Exterior surfaces must be protected with a lime render or natural plaster, and foundations must include a stem wall and moisture barrier to prevent wicking. Never use cement render — it traps moisture and will destroy the wall.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Formwork Basics",
+      },
+      {
+        type: "paragraph",
+        text: "Formwork panels are placed on both sides of the bamboo frame to define the wall cavity. The wet ricecrete mix is packed in by hand in lifts (layers) of 200–300 mm. After each lift sets enough to hold its shape (typically 24 hours), the forms are stripped and moved up to the next lift.",
+      },
+      {
+        type: "list",
+        items: [
+          "Panel material: 12 mm plywood is standard — lightweight, reusable 4–6 times",
+          "Panel width: typically matches one lift height (200–300 mm) for easy repositioning",
+          "Panel length: match to wall bay width or use overlapping panels for longer walls",
+          "Tie rods: pass through the wall cavity to keep form faces parallel under the packing pressure",
+          "Spacers: keep the tie rods at the correct wall thickness",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Lift Sequence",
+      },
+      {
+        type: "step",
+        text: "Step 1 — Set the bottom course of formwork at slab level. Ensure it is plumb and the gap between panels equals your target wall thickness.",
+      },
+      {
+        type: "step",
+        text: "Step 2 — Mix ricecrete in small batches. The mix should hold its shape when squeezed in your fist but not feel wet. Crumbly, not soupy.",
+      },
+      {
+        type: "step",
+        text: "Step 3 — Pack the mix around the bamboo frame members in 100 mm layers, tamping firmly but not aggressively — you want density without crushing the aggregate.",
+      },
+      {
+        type: "step",
+        text: "Step 4 — After 24 hours (or when the lift holds shape), strip the forms and set them for the next lift. Work continuously up the wall.",
+      },
+      {
+        type: "step",
+        text: "Step 5 — Leave the completed wall to cure for 4–6 weeks before applying lime render. Do not paint or seal prematurely — the wall must breathe.",
+      },
+      {
+        type: "tip",
+        text: "In Philippine tropical humidity, curing is faster than in temperate climates. Check wall hardness at 2 weeks — it may be ready for render sooner.",
+      },
+    ],
+  },
 ]
 
 const placeholderLessons: Lesson[] = [
