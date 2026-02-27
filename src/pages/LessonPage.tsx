@@ -8,6 +8,7 @@ import {
   CheckCircle2,
   Circle,
   Clock,
+  ChevronsUpDown,
   List,
 } from "lucide-react"
 import type { Module } from "@/types/course"
@@ -129,7 +130,6 @@ export function LessonPage() {
 
   const isComplete = isLessonComplete(moduleId, lessonId)
   const currentIndex = module.lessons.findIndex((l) => l.id === lessonId)
-  const Icon = module.icon
 
   const handleMarkComplete = () => {
     markLessonComplete(moduleId, lessonId)
@@ -175,13 +175,30 @@ export function LessonPage() {
           {/* Desktop Sidebar */}
           <aside className="hidden w-60 shrink-0 lg:block">
             <div className="sticky top-24">
-              <div className="mb-4 flex items-center gap-2">
-                <div className="flex size-8 items-center justify-center rounded-lg bg-primary/10">
-                  <Icon className="size-4 text-primary" />
-                </div>
-                <span className="text-sm font-medium">
-                  Module {module.moduleNumber}
-                </span>
+              {/* Module quick-jump */}
+              <div className="relative mb-4">
+                <select
+                  value={moduleId}
+                  onChange={(e) => {
+                    const targetMod = course.modules.find(
+                      (m) => m.id === e.target.value,
+                    )
+                    if (targetMod && targetMod.lessons.length > 0) {
+                      navigate(
+                        `/learn/${courseSlug}/module/${targetMod.id}/lesson/${targetMod.lessons[0].id}`,
+                      )
+                    }
+                  }}
+                  className="w-full appearance-none rounded-md border bg-background py-1.5 pl-3 pr-8 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-primary"
+                  aria-label="Jump to module"
+                >
+                  {course.modules.map((m) => (
+                    <option key={m.id} value={m.id}>
+                      M{m.moduleNumber}: {m.title}
+                    </option>
+                  ))}
+                </select>
+                <ChevronsUpDown className="pointer-events-none absolute right-2 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
               </div>
               <LessonList
                 module={module}
@@ -287,7 +304,33 @@ export function LessonPage() {
           <SheetHeader>
             <SheetTitle>Module {module.moduleNumber} Lessons</SheetTitle>
           </SheetHeader>
-          <div className="mt-6">
+          {/* Mobile module quick-jump */}
+          <div className="relative mt-4">
+            <select
+              value={moduleId}
+              onChange={(e) => {
+                const targetMod = course.modules.find(
+                  (m) => m.id === e.target.value,
+                )
+                if (targetMod && targetMod.lessons.length > 0) {
+                  navigate(
+                    `/learn/${courseSlug}/module/${targetMod.id}/lesson/${targetMod.lessons[0].id}`,
+                  )
+                  setSidebarOpen(false)
+                }
+              }}
+              className="w-full appearance-none rounded-md border bg-background py-1.5 pl-3 pr-8 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-primary"
+              aria-label="Jump to module"
+            >
+              {course.modules.map((m) => (
+                <option key={m.id} value={m.id}>
+                  M{m.moduleNumber}: {m.title}
+                </option>
+              ))}
+            </select>
+            <ChevronsUpDown className="pointer-events-none absolute right-2 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
+          </div>
+          <div className="mt-4">
             <LessonList
               module={module}
               currentLessonId={lessonId}

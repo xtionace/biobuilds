@@ -1,6 +1,6 @@
 import { useParams, useNavigate, Link } from "react-router-dom"
 import { usePageTitle } from "@/hooks/usePageTitle"
-import { ArrowLeft, CheckCircle2, Circle, Clock } from "lucide-react"
+import { ArrowLeft, ArrowRight, CheckCircle2, Circle, Clock, ChevronsUpDown } from "lucide-react"
 import { getModuleInCourse, getCourseBySlug } from "@/data/courses"
 import { useCourseProgress } from "@/hooks/useCourseProgress"
 import { Section } from "@/components/Section"
@@ -43,6 +43,12 @@ export function ModuleOverviewPage() {
 
   const progress = getModuleProgress(module.id, module.lessons.length)
   const Icon = module.icon
+  const moduleIndex = course.modules.findIndex((m) => m.id === module.id)
+  const prevModule = moduleIndex > 0 ? course.modules[moduleIndex - 1] : null
+  const nextModule =
+    moduleIndex < course.modules.length - 1
+      ? course.modules[moduleIndex + 1]
+      : null
 
   return (
     <>
@@ -67,16 +73,36 @@ export function ModuleOverviewPage() {
       </div>
 
       <Section>
-        {/* Back button */}
-        <Button
-          variant="ghost"
-          size="sm"
-          onClick={() => navigate(`/learn/${courseSlug}`)}
-          className="mb-6"
-        >
-          <ArrowLeft className="mr-2 size-4" />
-          Back to {course.title}
-        </Button>
+        {/* Navigation row */}
+        <div className="mb-6 flex items-center justify-between">
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => navigate(`/learn/${courseSlug}`)}
+          >
+            <ArrowLeft className="mr-2 size-4" />
+            Back to {course.title}
+          </Button>
+
+          {/* Module quick-jump */}
+          <div className="relative">
+            <select
+              value={module.id}
+              onChange={(e) =>
+                navigate(`/learn/${courseSlug}/module/${e.target.value}`)
+              }
+              className="appearance-none rounded-md border bg-background py-1.5 pl-3 pr-8 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-primary"
+              aria-label="Jump to module"
+            >
+              {course.modules.map((m) => (
+                <option key={m.id} value={m.id}>
+                  Module {m.moduleNumber}: {m.title}
+                </option>
+              ))}
+            </select>
+            <ChevronsUpDown className="pointer-events-none absolute right-2 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
+          </div>
+        </div>
 
         {/* Module Header */}
         <div className="mb-10 flex items-start gap-4">
@@ -163,6 +189,38 @@ export function ModuleOverviewPage() {
               )
             })}
           </div>
+        </div>
+
+        {/* Prev / Next module navigation */}
+        <div className="mt-10 flex items-center justify-between border-t pt-6">
+          {prevModule ? (
+            <Button
+              variant="outline"
+              onClick={() =>
+                navigate(`/learn/${courseSlug}/module/${prevModule.id}`)
+              }
+            >
+              <ArrowLeft className="mr-2 size-4" />
+              <span className="hidden sm:inline">Module {prevModule.moduleNumber}:</span>{" "}
+              {prevModule.title}
+            </Button>
+          ) : (
+            <div />
+          )}
+          {nextModule ? (
+            <Button
+              variant="outline"
+              onClick={() =>
+                navigate(`/learn/${courseSlug}/module/${nextModule.id}`)
+              }
+            >
+              <span className="hidden sm:inline">Module {nextModule.moduleNumber}:</span>{" "}
+              {nextModule.title}
+              <ArrowRight className="ml-2 size-4" />
+            </Button>
+          ) : (
+            <div />
+          )}
         </div>
       </Section>
     </>

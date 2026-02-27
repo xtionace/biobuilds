@@ -129,7 +129,6 @@ const buildingModules: Module[] = [
     description:
       "Explore real-world bamboo and ricecrete buildings and plan your own first build.",
     topics: [
-      "Bamboo community hall case study",
       "Ricecrete family home case study",
       "Grid-shell pavilion case study",
       "Planning your first project",

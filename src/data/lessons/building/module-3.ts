@@ -113,7 +113,7 @@ const existingLessons: Lesson[] = [
       },
       {
         type: "step",
-        text: "Leave formwork for 24–48 hours, then strip. Cure slowly for 4–6 weeks — protect from direct sun and rain. The wall must dry from inside out; never seal it.",
+        text: "Remove formwork shortly after packing — if the ricecrete is mixed correctly it will hold in place on its own. Cure slowly for 4–6 weeks — protect from direct sun and rain. The wall must dry from inside out; never seal it.",
       },
       {
         type: "step",
@@ -153,10 +153,10 @@ const existingLessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "yIldL6QRtLo",
-        title: "Introduction to Natural Hempcrete Construction Methods — GreenHome Institute",
+        videoId: "fYnHnrw20WY",
+        title: "Hempcrete After Rain and Hail — Sergiy Kovalenkov, Hemp Building Workshop Lithuania 2024",
         caption:
-          "Comprehensive hempcrete construction overview by GreenHome Institute. Ricecrete uses the same cast-in-place method with rice husks as the aggregate. Pay close attention to the mix consistency, tamping technique, and vapor-open wall assembly.",
+          "Hempcrete holding up after rain and hail — demonstrating the durability and weather resistance of lime-aggregate walls. Ricecrete behaves the same way thanks to its vapor-permeable, lime-bound structure.",
       },
       {
         type: "heading",
@@ -633,27 +633,132 @@ const placeholderLessons: Lesson[] = [
     content: [
       {
         type: "paragraph",
-        text: "TODO: This project has you plan a complete ricecrete wall build — from material sourcing through mixing, casting, and finishing. Content to include: material quantity calculation, supplier identification, mix schedule, formwork plan, and quality checkpoints.",
+        text: "In this project you will plan a complete ricecrete wall build for a single wall bay — roughly 3 m long × 2.7 m high × 250 mm thick. By the end, you will have a material shopping list, a supplier plan, a day-by-day casting schedule, and a quality checklist you can take straight to the job site. This is the kind of preparation that separates a smooth build from a chaotic one.",
       },
       {
         type: "heading",
         level: 2,
-        text: "Project Deliverables",
+        text: "Step 1: Define Your Wall",
+      },
+      {
+        type: "paragraph",
+        text: "Start with the dimensions of one wall bay between two bamboo posts. For this project, assume a bay width of 3 m, a floor-to-beam height of 2.7 m, and a wall thickness of 250 mm. Subtract any door or window openings — for simplicity, assume one window opening of 1.0 m × 1.0 m.",
       },
       {
         type: "list",
         items: [
-          "Material quantity table: rice husks (bags), lime (bags), water (liters)",
-          "Supplier list with contact info and pricing",
-          "Mix batch schedule (how many batches per wall section)",
-          "Formwork panel inventory and reuse plan",
-          "Casting schedule: lifts per day, curing intervals",
-          "Quality checkpoint checklist",
+          "Gross wall volume: 3.0 m × 2.7 m × 0.25 m = 2.025 m³",
+          "Subtract window opening: 1.0 m × 1.0 m × 0.25 m = 0.25 m³",
+          "Subtract bamboo frame members (estimated): ~0.05 m³",
+          "Net ricecrete volume required: approximately 1.73 m³",
         ],
       },
       {
-        type: "warning",
-        text: "This lesson is a placeholder. Full content is under development.",
+        type: "heading",
+        level: 2,
+        text: "Step 2: Calculate Material Quantities",
+      },
+      {
+        type: "paragraph",
+        text: "Using the standard mix ratio of 8 parts rice husks : 1 part hydrated lime : 1.5 parts water (by volume), calculate quantities for 1.73 m³ of finished wall. Add 10% wastage allowance.",
+      },
+      {
+        type: "list",
+        items: [
+          "Rice husks: approximately 38 bags (50-liter sacks) — ~1,900 liters total",
+          "Hydrated lime: approximately 5 bags (25 kg bags) — ~240 liters total",
+          "Water: approximately 360 liters (adjust on site with the squeeze test)",
+          "Wastage allowance (10%): add 4 extra bags husks, 1 extra bag lime",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Step 3: Source Your Materials",
+      },
+      {
+        type: "paragraph",
+        text: "Identify at least two suppliers for each key material in your area. For rice husks, visit local rice mills directly — husks are often free or very cheap (₱5–₱20 per sack). For hydrated lime, check hardware stores and construction supply shops. Record supplier names, contact info, prices, and delivery options.",
+      },
+      {
+        type: "tip",
+        text: "Call rice mills during milling season (harvest months) when husks are most abundant. Arrange storage early — you need a dry, covered area to keep husks off the ground and out of the rain.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Step 4: Plan Your Formwork",
+      },
+      {
+        type: "list",
+        items: [
+          "Number of formwork panels needed: 4 panels (2 per side, each 1.5 m wide × 300 mm lift height)",
+          "Panel material: 12 mm marine plywood with 50×50 mm timber stiffeners",
+          "Tie rods: 6 mm threaded rod, spaced at 600 mm centres — 5 per panel pair",
+          "Release agent: cooking oil or commercial form release — apply before every pour",
+          "Reuse plan: panels can be stripped and reset for each lift — expect 9 lifts total for 2.7 m wall height",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Step 5: Create a Casting Schedule",
+      },
+      {
+        type: "step",
+        text: "Day 1 AM: Set formwork for Lift 1 (ground level to 300 mm). Mix 3–4 batches of ricecrete. Pack and tamp firmly in 100 mm layers.",
+      },
+      {
+        type: "step",
+        text: "Day 1 PM: Strip Lift 1 formwork (if mix holds shape). Reset formwork for Lift 2 (300–600 mm). Mix and pack Lift 2.",
+      },
+      {
+        type: "step",
+        text: "Days 2–5: Continue at 2 lifts per day. By end of Day 5, you should reach approximately 2.7 m (9 lifts).",
+      },
+      {
+        type: "step",
+        text: "Days 6–42: Curing period. Protect from rain and direct sun. Allow full air circulation. Do not render or paint.",
+      },
+      {
+        type: "step",
+        text: "Week 7: Apply two-coat lime render once wall is uniformly dry.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Step 6: Quality Checkpoint Checklist",
+      },
+      {
+        type: "list",
+        items: [
+          "☐ Squeeze test passed on every batch before placing",
+          "☐ Each lift tamped evenly — no voids visible after stripping",
+          "☐ Wall plumb checked with spirit level after every second lift",
+          "☐ Window buck/frame level and square before casting around it",
+          "☐ No rain contact on uncured lifts — tarps in place",
+          "☐ Moisture meter reads <5% before rendering (or palm test shows no cool spots)",
+          "☐ Lime render applied in two coats with scratch coat keyed",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Your Deliverables",
+      },
+      {
+        type: "list",
+        items: [
+          "Completed material quantity table with supplier names and costs",
+          "Formwork panel inventory and reuse schedule",
+          "Day-by-day casting schedule for the full wall height",
+          "Quality checkpoint checklist (printed for site use)",
+          "Estimated total cost in Philippine pesos (materials only)",
+        ],
+      },
+      {
+        type: "tip",
+        text: "Keep this plan as a template — you can scale it to any wall bay by adjusting dimensions in Step 1 and recalculating. A well-prepared wall plan saves hours of confusion on site.",
       },
     ],
   },

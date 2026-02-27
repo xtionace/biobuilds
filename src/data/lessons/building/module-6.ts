@@ -5,11 +5,10 @@ import { module6Lessons } from "../module-6"
 // Sources: M6-L1, M6-L2, M6-L3 (case studies) + adapted M6-L5 (What to Do Next)
 
 export const buildingModule6Lessons: Lesson[] = [
-  { ...module6Lessons[0], id: "b-lesson-1" }, // Case Study: Bamboo Community Hall
-  { ...module6Lessons[1], id: "b-lesson-2" }, // Case Study: Ricecrete Family Home
-  { ...module6Lessons[2], id: "b-lesson-3" }, // Case Study: Bamboo Grid-Shell Pavilion
+  { ...module6Lessons[1], id: "b-lesson-1" }, // Case Study: Ricecrete Family Home
+  { ...module6Lessons[2], id: "b-lesson-2" }, // Case Study: Bamboo Grid-Shell Pavilion
   {
-    id: "b-lesson-4",
+    id: "b-lesson-3",
     title: "What to Do Next: Building Knowledge",
     duration: "10 min",
     content: [
