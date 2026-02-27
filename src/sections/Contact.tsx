@@ -7,6 +7,7 @@ import {
   CardTitle,
 } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
+import { ContactForm } from "@/components/ContactForm"
 
 // ─── Component ──────────────────────────────────────────────────────────────
 
@@ -27,62 +28,64 @@ export function Contact() {
         </p>
       </div>
 
-      {/* Block 2 — Contact Info Grid */}
-      <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-3">
-        <Card className="text-center">
-          <CardHeader className="items-center">
-            <div className="mb-2 flex size-12 items-center justify-center rounded-full bg-primary/10">
-              <Phone className="size-6 text-primary" />
-            </div>
-            <CardTitle>Phone</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <a
-              href="tel:+17015817578"
-              className="text-primary hover:underline"
-            >
-              +1 (701) 581-7578
-            </a>
-          </CardContent>
-        </Card>
+      {/* Block 2 — Two-Column Layout: Form + Contact Info */}
+      <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-12">
+        {/* Left Column — Contact Form */}
+        <div className="md:col-span-7">
+          <ContactForm />
+        </div>
 
-        <Card className="text-center">
-          <CardHeader className="items-center">
-            <div className="mb-2 flex size-12 items-center justify-center rounded-full bg-primary/10">
-              <Mail className="size-6 text-primary" />
-            </div>
-            <CardTitle>Email</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <a
-              href="mailto:sales@biobuildsystems.com"
-              className="text-primary hover:underline"
-            >
-              sales@biobuildsystems.com
-            </a>
-          </CardContent>
-        </Card>
+        {/* Right Column — Contact Info Cards */}
+        <div className="flex flex-col gap-4 md:col-span-5">
+          <Card className="text-center">
+            <CardHeader className="items-center pb-2 pt-4">
+              <div className="mb-2 flex size-10 items-center justify-center rounded-full bg-primary/10">
+                <Phone className="size-5 text-primary" />
+              </div>
+              <CardTitle className="text-base">Phone</CardTitle>
+            </CardHeader>
+            <CardContent className="pb-4">
+              <a
+                href="tel:+17015817578"
+                className="text-sm text-primary hover:underline"
+              >
+                +1 (701) 581-7578
+              </a>
+            </CardContent>
+          </Card>
 
-        <Card className="text-center">
-          <CardHeader className="items-center">
-            <div className="mb-2 flex size-12 items-center justify-center rounded-full bg-primary/10">
-              <MapPin className="size-6 text-primary" />
-            </div>
-            <CardTitle>Location</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <p className="text-muted-foreground">
-              San Carlos City, Negros Occidental, Philippines
-            </p>
-          </CardContent>
-        </Card>
+          <Card className="text-center">
+            <CardHeader className="items-center pb-2 pt-4">
+              <div className="mb-2 flex size-10 items-center justify-center rounded-full bg-primary/10">
+                <Mail className="size-5 text-primary" />
+              </div>
+              <CardTitle className="text-base">Email</CardTitle>
+            </CardHeader>
+            <CardContent className="pb-4">
+              <a
+                href="mailto:sales@biobuildsystems.com"
+                className="text-sm text-primary hover:underline"
+              >
+                sales@biobuildsystems.com
+              </a>
+            </CardContent>
+          </Card>
+
+          <Card className="text-center">
+            <CardHeader className="items-center pb-2 pt-4">
+              <div className="mb-2 flex size-10 items-center justify-center rounded-full bg-primary/10">
+                <MapPin className="size-5 text-primary" />
+              </div>
+              <CardTitle className="text-base">Location</CardTitle>
+            </CardHeader>
+            <CardContent className="pb-4">
+              <p className="text-sm text-muted-foreground">
+                San Carlos City, Negros Occidental, Philippines
+              </p>
+            </CardContent>
+          </Card>
+        </div>
       </div>
-
-      {/* Block 3 — Closing Statement */}
-      <p className="mx-auto mt-12 max-w-2xl text-center text-muted-foreground">
-        We're based in San Carlos City and serve builders across the region.
-        Reach out for pricing, technical specs, or to discuss your project.
-      </p>
     </Section>
   )
 }
