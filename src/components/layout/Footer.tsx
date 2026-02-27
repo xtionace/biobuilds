@@ -3,12 +3,13 @@ import { MapPin, Phone, Mail } from "lucide-react"
 import { Logo } from "@/components/Logo"
 
 const navLinks = [
-  { label: "Home", href: "#hero" },
-  { label: "Benefits", href: "#benefits" },
-  { label: "Product", href: "#product" },
-  { label: "Why Rice Husks", href: "#why-rice" },
-  { label: "About", href: "#about" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "Benefits", href: "/#benefits" },
+  { label: "Product", href: "/#product" },
+  { label: "Why Rice Husks", href: "/#why-rice" },
+  { label: "Courses", href: "/learn" },
+  { label: "About", href: "/#about" },
+  { label: "Contact", href: "/#contact" },
 ] as const
 
 const courseLinks = [

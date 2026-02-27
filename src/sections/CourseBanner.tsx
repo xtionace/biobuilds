@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import { ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
@@ -18,10 +19,10 @@ export function CourseBanner() {
           </p>
         </div>
         <Button size="lg" asChild className="shrink-0">
-          <a href="/learn">
+          <Link to="/learn">
             Browse Courses
             <ArrowRight className="ml-2 size-4" />
-          </a>
+          </Link>
         </Button>
       </div>
     </section>

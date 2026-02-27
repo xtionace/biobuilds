@@ -1,4 +1,5 @@
 import { useCallback } from "react"
+import { Link } from "react-router-dom"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { heroFireTestPoster, videos } from "@/assets"
@@ -73,7 +74,7 @@ export function Hero() {
 
         <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center">
           <Button size="lg" asChild>
-            <a href="/learn">Courses</a>
+            <Link to="/learn">Courses</Link>
           </Button>
           <Button
             variant="outline"

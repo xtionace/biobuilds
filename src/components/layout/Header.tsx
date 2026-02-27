@@ -3,6 +3,7 @@ import { useNavigate, useLocation, Link } from "react-router-dom"
 import { Menu } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Logo } from "@/components/Logo"
+import { ThemeToggle } from "@/components/ThemeToggle"
 import {
   Sheet,
   SheetClose,
@@ -84,10 +85,13 @@ export function Header() {
           ))}
         </nav>
 
-        {/* Desktop CTA */}
-        <Button size="sm" asChild className="hidden md:inline-flex">
-          <Link to="/learn">Courses</Link>
-        </Button>
+        {/* Desktop Actions */}
+        <div className="hidden items-center gap-2 md:flex">
+          <ThemeToggle />
+          <Button size="sm" asChild>
+            <Link to="/learn">Courses</Link>
+          </Button>
+        </div>
 
         {/* Mobile Menu */}
         <Sheet open={open} onOpenChange={setOpen}>
@@ -120,6 +124,10 @@ export function Header() {
                   </a>
                 </SheetClose>
               ))}
+              <div className="mt-4 flex items-center gap-2">
+                <ThemeToggle />
+                <span className="text-sm text-muted-foreground">Theme</span>
+              </div>
               <SheetClose asChild>
                 <Button asChild className="mt-4 w-full">
                   <Link to="/learn" onClick={() => setOpen(false)}>

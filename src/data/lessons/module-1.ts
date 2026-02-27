@@ -131,7 +131,7 @@ const lesson2: Lesson = {
     },
     {
       type: "warning",
-      text: "Never use bamboo from your first year of design drawings to the last nail. Specify the species and minimum age (3–5 years, properly dried) in any design documents you create.",
+      text: "Never use unspecified bamboo. From your earliest design drawings to final construction, always specify the species and minimum age (3–5 years, properly dried) in every design document you create.",
     },
     {
       type: "heading",

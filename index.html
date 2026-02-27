@@ -54,6 +54,12 @@
     </script>
 
     <title>BioBuilds — Sustainable Building Blocks from Philippine Rice Husks</title>
+    <script>
+      (function() {
+        var t = localStorage.getItem("theme");
+        if (t === "dark") document.documentElement.classList.add("dark");
+      })()
+    </script>
   </head>
   <body>
     <div id="root"></div>
