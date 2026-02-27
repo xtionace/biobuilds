@@ -382,6 +382,84 @@ Create a comprehensive digital design course landing page at `/learn` teaching u
 
 **Future Phase** (when course content ready): Unhide by adding "Learn" link to Header navigation, converting all nav hrefs to route-based (`/` vs `#hero`, `/#benefits` vs `#benefits`)
 
+### Phase 4.5: Course Visual Assets (Images & Diagrams)
+
+Add inline images, diagrams, and annotated screenshots throughout lesson content to complement text and YouTube videos. The `image` content block type and `LessonRenderer` already support this — but **zero lessons currently use it**. This phase should be completed BEFORE Phase 5 (course split) so enriched content carries forward into both courses automatically.
+
+**Problem**: Lessons are walls of text punctuated by occasional YouTube embeds. For a design/construction course, learners need inline visuals — annotated photos, diagrams, step-by-step screenshots — to follow along without constantly pausing videos.
+
+**Image Categories by Course Domain:**
+
+For building knowledge lessons:
+- [ ] **Material photos** — Close-ups of bamboo species, cross-sections, treated vs untreated, rice husk aggregates, ricecrete samples at various cure stages
+- [ ] **Structural diagrams** — Bamboo post-and-beam frames, truss types, joinery details (lashed, bolted, mortise-and-tenon), load path diagrams
+- [ ] **Construction process photos** — Formwork assembly, ricecrete pouring sequences, curing, stripping forms, finishing
+- [ ] **Detail drawings** — Wall openings with bucks, foundation connections, roof-to-wall junctions
+- [ ] **Comparison graphics** — Eco block vs CHB side-by-side, thermal performance charts, cost comparison tables as images
+- [ ] **Case study photos** — Real builds at various stages (foundation, frame, walls, finished)
+
+For design/software lessons:
+- [ ] **Annotated UI screenshots** — SketchUp toolbar with callouts, Blender node editor, FreeCAD TechDraw workbench
+- [ ] **Step-by-step modeling sequences** — 3-5 image progressions showing a modeling operation (e.g., "draw profile → push/pull → copy → array")
+- [ ] **Before/after renders** — Clay render vs textured, different lighting setups, composition examples
+- [ ] **Export examples** — Sample PDF drawing sheets, DXF output previews
+- [ ] **Component library previews** — Visual catalog of bamboo pole components, connection components
+
+**Implementation approach:**
+- [ ] **Audit all 42 lessons** — Mark where images would most improve comprehension (aim for 2-5 images per lesson minimum)
+- [ ] **Source/create images** — Prioritize: (1) photos from BioBuilds projects, (2) screenshots from actual SketchUp/Blender/FreeCAD sessions, (3) diagrams created with draw.io or similar, (4) Creative Commons photos as fallback
+- [ ] **Optimize assets** — Run through existing `scripts/optimize-assets.mjs` pipeline, target WebP format, max 1200px width
+- [ ] **Store in `src/assets/images/lessons/`** — Organize by module: `module-1/`, `module-2/`, etc.
+- [ ] **Add to lesson data** — Insert `{ type: "image", src: "/path", alt: "description", caption: "explanation" }` blocks into lesson content arrays
+- [ ] **Add `src/assets/images/lessons/` barrel export** — Follow existing `src/assets/index.ts` pattern for Vite-optimized imports
+- [ ] **Verify lazy loading** — Existing `LessonRenderer` already uses `loading="lazy"` and `decoding="async"` on image blocks ✓
+- [ ] **Responsive check** — Existing renderer uses `w-full rounded-xl border object-cover` ✓ — verify images look good at mobile widths
+
+**Sizing targets:**
+- ~2-5 images per lesson (84-210 total across 42 lessons)
+- WebP format, 80% quality
+- Max 1200px wide, most at 800px
+- Budget: <50KB per image average, <2MB total per lesson page
+
+**Status**: Not started — depends on image sourcing from BioBuilds team
+
+### Phase 5: Split Course Into Two Separate Courses
+
+Restructure the single monolithic course into two focused, independent courses to double addressable audience, create cleaner learning objectives, and enable independent pricing.
+
+**Implementation Plan**: See [`.agents/plans/split-course-into-two.md`](.agents/plans/split-course-into-two.md) for comprehensive task breakdown.
+
+**Course A: "Building with Bamboo & Ecocrete"** (slug: `/learn/building`)
+A construction knowledge course — material science, structural systems, formwork, case studies. No software required. Appeals to builders, architects, and eco block buyers.
+- [ ] Module A1: Bamboo as a Building Material (species, treatment, structural properties, grading)
+- [ ] Module A2: Bamboo Structural Systems (post-and-beam, trusses, joinery, connections, load paths)
+- [ ] Module A3: Ricecrete / Ecocrete (mix design, curing, casting, material properties)
+- [ ] Module A4: Formwork & Wall Systems (formwork design, wall openings, doors & windows, reinforcement)
+- [ ] Module A5: Foundations & Hybrid Systems (bamboo+concrete foundations, bamboo+ecocrete combos)
+- [ ] Module A6: Case Studies & Project Planning (real builds, costs, sourcing, next steps)
+
+**Course B: "3D Design for Natural Building"** (slug: `/learn/design`)
+A digital design workflow course — SketchUp, Blender, FreeCAD for modeling and documenting natural building designs. Assumes Course A knowledge or equivalent.
+- [ ] Module B1: SketchUp Fundamentals (setup, tools, first model, 3D warehouse, bamboo frame project)
+- [ ] Module B2: Modeling Bamboo Structures (component libraries, floor plans, roofs, connections, takeoffs)
+- [ ] Module B3: Modeling Ecocrete Walls & Formwork (formwork in SketchUp, material quantities, wall project)
+- [ ] Module B4: Visualization in Blender (import, materials, lighting, camera, Cycles rendering)
+- [ ] Module B5: Technical Drawings in FreeCAD (floor plans, sections, dimensions, export, drawing set)
+- [ ] Module B6: Capstone: Full Design Package (complete design → render → drawings pipeline)
+
+**Infrastructure changes:**
+- [ ] Add `Course` type to data model (above existing Module → Lesson hierarchy)
+- [ ] Create course selection page at `/learn` showing both courses
+- [ ] Add `/learn/:courseSlug` route level throughout (course page, module overview, lesson page)
+- [ ] Scope progress tracking per course (separate localStorage keys, migration for existing users)
+- [ ] Update all internal links (header, footer, homepage banners, CTAs)
+- [ ] Handle old URL redirects (`/learn/module/:moduleId` → appropriate course)
+- [ ] Content mapping review — human must approve lesson-to-course assignments before implementation
+
+**Key decision**: Some existing lessons (especially Module 1 and Module 3) mix building knowledge with software tutorials and need to be **split** into two separate lessons. Course A Modules 2 and 5 need significant **new content** not currently in the codebase.
+
+**Status**: Planning complete, awaiting content mapping review and implementation
+
 ---
 
 ## 12. Success Criteria
