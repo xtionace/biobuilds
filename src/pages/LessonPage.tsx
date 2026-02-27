@@ -1,0 +1,274 @@
+import { useState } from "react"
+import { useParams, useNavigate, Link } from "react-router-dom"
+import {
+  ArrowLeft,
+  ArrowRight,
+  Check,
+  CheckCircle2,
+  Circle,
+  Clock,
+  List,
+} from "lucide-react"
+import type { Module } from "@/types/course"
+import { getModuleById, getLessonById, getNextLesson, getPrevLesson } from "@/data/course"
+import { useCourseProgress } from "@/hooks/useCourseProgress"
+import { LessonRenderer } from "@/components/LessonRenderer"
+import { Button } from "@/components/ui/button"
+import { Badge } from "@/components/ui/badge"
+import { Separator } from "@/components/ui/separator"
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet"
+import { cn } from "@/lib/utils"
+
+interface LessonListProps {
+  module: Module
+  currentLessonId: string
+  isLessonComplete: (moduleId: string, lessonId: string) => boolean
+  onNavigate: (lessonId: string) => void
+}
+
+function LessonList({
+  module,
+  currentLessonId,
+  isLessonComplete,
+  onNavigate,
+}: LessonListProps) {
+  return (
+    <div className="space-y-1">
+      {module.lessons.map((l, index) => {
+        const isCurrent = l.id === currentLessonId
+        const isDone = isLessonComplete(module.id, l.id)
+        return (
+          <button
+            key={l.id}
+            onClick={() => onNavigate(l.id)}
+            className={cn(
+              "flex w-full items-start gap-3 rounded-lg px-3 py-2.5 text-left transition-colors",
+              isCurrent
+                ? "bg-primary/10 text-primary"
+                : "text-foreground hover:bg-muted",
+            )}
+          >
+            {isDone ? (
+              <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-green-600" />
+            ) : (
+              <Circle
+                className={cn(
+                  "mt-0.5 size-4 shrink-0",
+                  isCurrent ? "text-primary" : "text-muted-foreground",
+                )}
+              />
+            )}
+            <div className="min-w-0 flex-1">
+              <div className="text-sm font-medium leading-snug">
+                {index + 1}. {l.title}
+              </div>
+              <div className="mt-0.5 flex items-center gap-1 text-xs text-muted-foreground">
+                <Clock className="size-3" />
+                {l.duration}
+              </div>
+            </div>
+          </button>
+        )
+      })}
+    </div>
+  )
+}
+
+export function LessonPage() {
+  const { moduleId, lessonId } = useParams<{
+    moduleId: string
+    lessonId: string
+  }>()
+  const navigate = useNavigate()
+  const { isLessonComplete, markLessonComplete } = useCourseProgress()
+  const [sidebarOpen, setSidebarOpen] = useState(false)
+
+  const module = moduleId ? getModuleById(moduleId) : undefined
+  const lesson =
+    moduleId && lessonId ? getLessonById(moduleId, lessonId) : undefined
+  const nextLesson =
+    moduleId && lessonId ? getNextLesson(moduleId, lessonId) : null
+  const prevLesson =
+    moduleId && lessonId ? getPrevLesson(moduleId, lessonId) : null
+
+  if (!module || !lesson || !moduleId || !lessonId) {
+    return (
+      <div className="flex min-h-[50vh] flex-col items-center justify-center gap-4 p-8">
+        <h1 className="text-2xl font-bold">Lesson not found</h1>
+        <Button onClick={() => navigate("/learn")}>Back to Course</Button>
+      </div>
+    )
+  }
+
+  const isComplete = isLessonComplete(moduleId, lessonId)
+  const currentIndex = module.lessons.findIndex((l) => l.id === lessonId)
+  const Icon = module.icon
+
+  const handleMarkComplete = () => {
+    markLessonComplete(moduleId, lessonId)
+    window.scrollTo({ top: 0, behavior: "smooth" })
+  }
+
+  const handleNavigateLesson = (targetLessonId: string) => {
+    navigate(`/learn/module/${moduleId}/lesson/${targetLessonId}`)
+    setSidebarOpen(false)
+  }
+
+  return (
+    <>
+      {/* Breadcrumb */}
+      <div className="border-b bg-muted/50 px-4 py-3 md:px-8">
+        <div className="mx-auto flex max-w-6xl items-center gap-2 text-sm text-muted-foreground">
+          <Link to="/learn" className="hover:text-foreground">
+            Learn
+          </Link>
+          <span>/</span>
+          <Link
+            to={`/learn/module/${moduleId}`}
+            className="hover:text-foreground"
+          >
+            Module {module.moduleNumber}
+          </Link>
+          <span>/</span>
+          <span className="font-medium text-foreground">
+            Lesson {currentIndex + 1}
+          </span>
+        </div>
+      </div>
+
+      <div className="mx-auto max-w-6xl px-4 py-8 md:px-8">
+        <div className="flex gap-10">
+          {/* Desktop Sidebar */}
+          <aside className="hidden w-60 shrink-0 lg:block">
+            <div className="sticky top-24">
+              <div className="mb-4 flex items-center gap-2">
+                <div className="flex size-8 items-center justify-center rounded-lg bg-primary/10">
+                  <Icon className="size-4 text-primary" />
+                </div>
+                <span className="text-sm font-medium">
+                  Module {module.moduleNumber}
+                </span>
+              </div>
+              <LessonList
+                module={module}
+                currentLessonId={lessonId}
+                isLessonComplete={isLessonComplete}
+                onNavigate={handleNavigateLesson}
+              />
+            </div>
+          </aside>
+
+          {/* Main Content */}
+          <main className="min-w-0 flex-1">
+            {/* Lesson header */}
+            <div className="mb-8">
+              <div className="mb-3 flex flex-wrap items-center gap-2">
+                <Badge variant="secondary">
+                  Lesson {currentIndex + 1} of {module.lessons.length}
+                </Badge>
+                <span className="flex items-center gap-1 text-sm text-muted-foreground">
+                  <Clock className="size-4" />
+                  {lesson.duration}
+                </span>
+                {isComplete && (
+                  <Badge className="bg-green-100 text-green-800">
+                    <Check className="mr-1 size-3" />
+                    Completed
+                  </Badge>
+                )}
+              </div>
+              <h1 className="text-3xl font-bold tracking-tight md:text-4xl">
+                {lesson.title}
+              </h1>
+            </div>
+
+            {/* Lesson content */}
+            <LessonRenderer content={lesson.content} />
+
+            <Separator className="my-8" />
+
+            {/* Actions */}
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex gap-2">
+                {prevLesson && (
+                  <Button
+                    variant="outline"
+                    onClick={() =>
+                      navigate(
+                        `/learn/module/${prevLesson.moduleId}/lesson/${prevLesson.lessonId}`,
+                      )
+                    }
+                  >
+                    <ArrowLeft className="mr-2 size-4" />
+                    Previous
+                  </Button>
+                )}
+                {nextLesson && (
+                  <Button
+                    variant="outline"
+                    onClick={() =>
+                      navigate(
+                        `/learn/module/${nextLesson.moduleId}/lesson/${nextLesson.lessonId}`,
+                      )
+                    }
+                  >
+                    Next
+                    <ArrowRight className="ml-2 size-4" />
+                  </Button>
+                )}
+              </div>
+
+              <Button
+                onClick={handleMarkComplete}
+                disabled={isComplete}
+                variant={isComplete ? "outline" : "default"}
+              >
+                {isComplete ? (
+                  <>
+                    <Check className="mr-2 size-4" />
+                    Completed
+                  </>
+                ) : (
+                  "Mark as Complete"
+                )}
+              </Button>
+            </div>
+          </main>
+        </div>
+      </div>
+
+      {/* Mobile lesson list button */}
+      <Sheet open={sidebarOpen} onOpenChange={setSidebarOpen}>
+        <SheetTrigger asChild>
+          <Button
+            size="sm"
+            variant="outline"
+            className="fixed bottom-6 right-4 z-40 shadow-lg lg:hidden"
+          >
+            <List className="mr-2 size-4" />
+            Lessons
+          </Button>
+        </SheetTrigger>
+        <SheetContent side="left" className="w-72">
+          <SheetHeader>
+            <SheetTitle>Module {module.moduleNumber} Lessons</SheetTitle>
+          </SheetHeader>
+          <div className="mt-6">
+            <LessonList
+              module={module}
+              currentLessonId={lessonId}
+              isLessonComplete={isLessonComplete}
+              onNavigate={handleNavigateLesson}
+            />
+          </div>
+        </SheetContent>
+      </Sheet>
+    </>
+  )
+}

@@ -352,6 +352,35 @@ Apply the BioBuilds brand identity and visual mood across the site before buildi
 - [ ] Performance: image optimization, lazy loading
 - [ ] Deploy to production hosting
 
+### Phase 4: Digital Design Course Page (Hidden)
+
+Create a comprehensive digital design course landing page at `/learn` teaching users how to design bamboo structures and cast-in-place ricecrete/ecocrete using free 3D tools (SketchUp, Blender, FreeCAD). This expands BioBuilds beyond eco-blocks into broader sustainable building education.
+
+**Implementation Plan**: See [`.agents/plans/digital-design-course-page.md`](.agents/plans/digital-design-course-page.md) for comprehensive task breakdown.
+
+- [ ] **Routing setup** — Install react-router-dom, refactor App.tsx to support multiple routes, convert single-page to multi-route architecture
+- [ ] **HomePage component** — Extract existing single-page content into HomePage route at `/` (maintains current functionality)
+- [ ] **LearnPage structure** — Create course landing page at `/learn` with 6 main sections
+- [ ] **CourseHero section** — Dark hero with course value proposition, badges, CTAs ("View Curriculum", "Contact Us")
+- [ ] **CourseCurriculum section** — 6 module cards (Introduction, SketchUp Basics, Ricecrete Forms, Blender Rendering, FreeCAD Drawings, Project Gallery) with icons, difficulty levels, durations
+- [ ] **CourseOutcomes section** — "What You'll Learn" with 6+ key outcomes (master tools, design bamboo, plan ricecrete, render visualizations, generate docs, sustainability principles)
+- [ ] **ToolsOverview section** — 3 cards for SketchUp, Blender, FreeCAD with descriptions, features, external links
+- [ ] **CourseFAQ section** — Accordion with 8+ FAQs (Is it free? Prerequisites? Software needed? Duration? Certificates? Own projects? Global access? Support?)
+- [ ] **CourseGetStarted section** — CTA noting course is in development, links back to home page contact/product sections
+- [ ] **Content writing** — Complete module descriptions, learning outcomes, tool features, comprehensive FAQ answers
+- [ ] **Responsive design** — Mobile-first layouts, test breakpoints (375px, 768px, 1440px), ensure grid stacking, no horizontal scroll
+- [ ] **Accessibility** — WCAG AA compliance, keyboard navigation, semantic HTML, Lighthouse score > 90
+- [ ] **Testing** — Route navigation (/, /learn), anchor links, cross-page links, browser back/forward, production build validation
+- [ ] **PRD update** — Add Phase 4 to Implementation Phases section (this item)
+- [ ] **Documentation** — Create unhiding instructions in `.claude/notes/` for future public launch
+
+**Course Focus**: Digital design for bamboo structures and cast-in-place ricecrete/ecocrete using free tools
+**Target Audience**: General public, DIY enthusiasts, small-scale builders
+**Model**: Free educational resource (lead generation for BioBuilds)
+**Status**: Hidden from navigation initially - page accessible via direct URL `/learn` only
+
+**Future Phase** (when course content ready): Unhide by adding "Learn" link to Header navigation, converting all nav hrefs to route-based (`/` vs `#hero`, `/#benefits` vs `#benefits`)
+
 ---
 
 ## 12. Success Criteria
