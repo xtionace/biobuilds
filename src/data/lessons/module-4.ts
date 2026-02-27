@@ -61,7 +61,7 @@ export const module4Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_blender_import_sketchup",
+        videoId: "JKCi8HJKsig",
         title: "Importing SketchUp Models into Blender — Full Workflow",
         caption: "How to export from SketchUp and import into Blender. Search 'import SketchUp into Blender' on YouTube for current workflow tutorials.",
       },
@@ -116,7 +116,7 @@ export const module4Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_blender_materials_beginner",
+        videoId: "fsLO1F5x7yM",
         title: "Blender Materials and Textures — Beginner Introduction",
         caption: "Blender material nodes and texture setup for beginners. Search 'Blender materials beginner tutorial' on Blender Guru or CG Cookie YouTube channels.",
       },
@@ -173,7 +173,7 @@ export const module4Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_blender_hdri_lighting",
+        videoId: "7HeBUYWAUhs",
         title: "Blender HDRI Lighting for Architectural Visualization",
         caption: "Setting up outdoor HDRI lighting in Blender for architectural renders. Search 'Blender HDRI outdoor lighting architecture' on YouTube.",
       },
@@ -215,7 +215,7 @@ export const module4Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_blender_camera_architectural",
+        videoId: "c1h3Fqe09es",
         title: "Blender Camera Setup for Architectural Visualization",
         caption: "Setting camera angles, focal length, and composition for architectural renders in Blender. Search 'Blender architectural camera setup' on YouTube.",
       },
@@ -263,7 +263,7 @@ export const module4Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_blender_cycles_rendering",
+        videoId: "StDQUZAyMvM",
         title: "Blender Cycles Rendering — Settings and Optimization",
         caption: "Cycles renderer settings for high-quality output with reasonable render times. Search 'Blender Cycles rendering tutorial' on Blender Guru YouTube channel.",
       },
@@ -315,7 +315,7 @@ export const module4Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_blender_architectural_viz_complete",
+        videoId: "aYQqUJIpWQM",
         title: "Blender Architectural Visualization — Complete Workflow",
         caption: "Watch a complete architectural visualization workflow in Blender — import, materials, lighting, rendering. Search 'Blender architectural visualization tutorial' on YouTube.",
       },
