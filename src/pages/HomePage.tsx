@@ -14,10 +14,10 @@ export function HomePage() {
     <>
       <Hero />
       <Benefits />
+      <CourseBanner />
       <Product />
       <WhyRice />
       <About />
-      <CourseBanner />
       <Contact />
     </>
   )

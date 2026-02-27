@@ -25,7 +25,9 @@
       "Bash(git add index.html package.json public/.htaccess public/og-image.jpg public/robots.txt public/sitemap.xml src/App.tsx src/assets/images/photo-heic-1111.webp src/assets/images/photo-heic-1143.webp src/assets/images/photo-heic-2271.webp src/assets/images/photo-heic-2318.webp src/assets/react.svg src/components/CourseModuleCard.tsx src/components/LessonRenderer.tsx src/components/ScrollToTop.tsx src/components/ui/video-card.tsx src/hooks/usePageTitle.ts src/pages/HomePage.tsx src/pages/LearnPage.tsx src/pages/LessonPage.tsx src/pages/ModuleOverviewPage.tsx src/pages/NotFoundPage.tsx src/sections/About.tsx src/sections/Hero.tsx src/sections/Placeholder.tsx .claude/settings.local.json)",
       "WebFetch(domain:www.youtube.com)",
       "WebFetch(domain:hempbuilding.au)",
-      "Bash(grep -n \"id=\" src/sections/*.tsx)"
+      "Bash(grep -n \"id=\" src/sections/*.tsx)",
+      "Bash(git add src/components/layout/Header.tsx src/pages/HomePage.tsx src/sections/Hero.tsx src/sections/CourseBanner.tsx .agents/plans/unhide-learn-header-nav.md)",
+      "Bash(git add src/components/layout/Header.tsx src/pages/HomePage.tsx .claude/settings.local.json)"
     ]
   }
 }
