@@ -1,5 +1,6 @@
 import { useState } from "react"
 import { useParams, useNavigate, Link } from "react-router-dom"
+import { usePageTitle } from "@/hooks/usePageTitle"
 import {
   ArrowLeft,
   ArrowRight,
@@ -92,6 +93,7 @@ export function LessonPage() {
   const module = moduleId ? getModuleById(moduleId) : undefined
   const lesson =
     moduleId && lessonId ? getLessonById(moduleId, lessonId) : undefined
+  usePageTitle(lesson?.title)
   const nextLesson =
     moduleId && lessonId ? getNextLesson(moduleId, lessonId) : null
   const prevLesson =
@@ -165,7 +167,7 @@ export function LessonPage() {
           </aside>
 
           {/* Main Content */}
-          <main className="min-w-0 flex-1">
+          <article className="min-w-0 flex-1">
             {/* Lesson header */}
             <div className="mb-8">
               <div className="mb-3 flex flex-wrap items-center gap-2">
@@ -239,7 +241,7 @@ export function LessonPage() {
                 )}
               </Button>
             </div>
-          </main>
+          </article>
         </div>
       </div>
 

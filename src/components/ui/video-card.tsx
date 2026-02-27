@@ -86,9 +86,11 @@ export function VideoCard({
 
   return (
     <Card className={cn("overflow-hidden p-0", className)}>
-      <div
-        className={cn("relative cursor-pointer group", aspectClass)}
+      <button
+        type="button"
+        className={cn("relative w-full cursor-pointer group", aspectClass)}
         onClick={togglePlay}
+        aria-label={isPlaying ? "Pause video" : "Play video"}
       >
         <video
           ref={videoRef}
@@ -116,7 +118,7 @@ export function VideoCard({
             <Play className="h-10 w-10 text-white drop-shadow-lg" />
           )}
         </div>
-      </div>
+      </button>
 
       {caption && (
         <CardContent className="py-3">

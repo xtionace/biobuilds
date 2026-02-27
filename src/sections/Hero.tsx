@@ -32,6 +32,7 @@ export function Hero() {
         muted
         loop
         playsInline
+        aria-hidden="true"
         poster={heroFireTestPoster}
         className="absolute inset-0 size-full scale-125 object-cover blur-[0.5px]"
       >

@@ -9,7 +9,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "optimize-assets": "node scripts/optimize-assets.mjs",
-    "deploy": "pnpm build && scp -r dist/ xtionace@iad1-shared-b8-34.dreamhost.com:/home/xtionace/biobuildsystems.com/"
+    "deploy": "pnpm build && rsync -avz --delete dist/ xtionace@iad1-shared-b8-34.dreamhost.com:/home/xtionace/biobuildsystems.com/"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.2.8",

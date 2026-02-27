@@ -1,4 +1,5 @@
 import { useParams, useNavigate, Link } from "react-router-dom"
+import { usePageTitle } from "@/hooks/usePageTitle"
 import { ArrowLeft, CheckCircle2, Circle, Clock } from "lucide-react"
 import { getModuleById } from "@/data/course"
 import { useCourseProgress } from "@/hooks/useCourseProgress"
@@ -13,6 +14,7 @@ export function ModuleOverviewPage() {
   const { isLessonComplete, getModuleProgress } = useCourseProgress()
 
   const module = moduleId ? getModuleById(moduleId) : undefined
+  usePageTitle(module ? `Module ${module.moduleNumber}: ${module.title}` : undefined)
 
   if (!module) {
     return (
@@ -109,6 +111,16 @@ export function ModuleOverviewPage() {
                       `/learn/module/${module.id}/lesson/${lesson.id}`,
                     )
                   }
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                      e.preventDefault()
+                      navigate(
+                        `/learn/module/${module.id}/lesson/${lesson.id}`,
+                      )
+                    }
+                  }}
                 >
                   <CardHeader className="py-4">
                     <div className="flex items-start gap-4">

@@ -118,6 +118,8 @@ function ContentBlock({ block }: { block: LessonContent }) {
           <img
             src={block.src}
             alt={block.alt ?? ""}
+            loading="lazy"
+            decoding="async"
             className="w-full rounded-xl border object-cover"
           />
           {block.caption && (

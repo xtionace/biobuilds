@@ -22,7 +22,7 @@ export function About() {
         <h2 className="text-3xl font-bold tracking-tight md:text-4xl">
           About BioBuilds
         </h2>
-        <p className="mx-auto mt-4 max-w-2xl text-neutral-400">
+        <p className="mx-auto mt-4 max-w-2xl text-neutral-300">
           We're turning agricultural waste into affordable, sustainable building
           materials — making green construction accessible, not premium.
         </p>
@@ -38,7 +38,7 @@ export function About() {
             <CardTitle className="text-neutral-100">Our Mission</CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-neutral-400">
+            <p className="text-neutral-300">
               To produce affordable, sustainable building blocks from rice
               husks — proving that agricultural waste can become
               high-performance construction material. We're making green
@@ -55,7 +55,7 @@ export function About() {
             <CardTitle className="text-neutral-100">Our Vision</CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-neutral-400">
+            <p className="text-neutral-300">
               A construction industry where sustainable materials are the
               standard, not the exception. Starting from San Carlos City,
               Negros Occidental, we're building toward a future where every
@@ -68,7 +68,7 @@ export function About() {
       {/* Block 3 — Company Story */}
       <div className="mx-auto mt-16 max-w-3xl text-center">
         <h3 className="text-2xl font-bold tracking-tight">Why We Exist</h3>
-        <div className="mt-6 space-y-4 text-neutral-400">
+        <div className="mt-6 space-y-4 text-neutral-300">
           <p>
             BioBuilds was founded on a simple observation: rice mills generate
             enormous quantities of husks that go to waste. Combined with lime,

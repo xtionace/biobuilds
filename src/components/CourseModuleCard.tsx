@@ -46,6 +46,18 @@ export function CourseModuleCard({
         onNavigate && "cursor-pointer hover:border-primary/50",
       )}
       onClick={onNavigate}
+      role={onNavigate ? "button" : undefined}
+      tabIndex={onNavigate ? 0 : undefined}
+      onKeyDown={
+        onNavigate
+          ? (e: React.KeyboardEvent) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault()
+                onNavigate()
+              }
+            }
+          : undefined
+      }
     >
       <CardHeader>
         <div className="mb-2 flex items-center gap-3">
