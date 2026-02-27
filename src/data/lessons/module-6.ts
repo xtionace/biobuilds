@@ -12,7 +12,7 @@ export const module6Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_bamboo_community_building_build",
+        videoId: "tT_OLq1iWt0",
         title: "Bamboo Community Building — Design and Construction Walkthrough",
         caption: "Real bamboo community structure construction walkthrough. Search 'bamboo community hall construction' or 'IBUKU bamboo building' on YouTube.",
       },
@@ -68,7 +68,7 @@ export const module6Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_hempcrete_house_build",
+        videoId: "9d_wsoZS6j0",
         title: "Hempcrete House Build — Cast-in-Place Natural Wall Construction",
         caption: "Cast-in-place hempcrete home construction — the same system as ricecrete. Watch for formwork assembly, mix preparation, wall casting, and stripping. Search 'hempcrete house build' on YouTube.",
       },
@@ -120,7 +120,7 @@ export const module6Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_bamboo_gridshell_construction",
+        videoId: "xEUNAif5394",
         title: "Bamboo Grid-Shell Pavilion — Design and Construction",
         caption: "Bamboo grid-shell structure construction. Search 'bamboo grid shell construction' or 'bamboo lattice dome' on YouTube.",
       },
@@ -204,7 +204,7 @@ export const module6Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_bamboo_u_course_overview",
+        videoId: "FlmgpmDXaSI",
         title: "Bamboo U — Learning Bamboo Construction and Design",
         caption: "Bamboo U offers online and in-person courses on bamboo construction going well beyond what this course covers. Visit bamboou.com or search 'Bamboo U' on YouTube.",
       },
