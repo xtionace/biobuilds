@@ -12,7 +12,7 @@ export const module3Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_hempcrete_overview_what_is_it",
+        videoId: "yIldL6QRtLo",
         title: "What Is Hempcrete? — Overview of Cast-in-Place Natural Wall Building",
         caption: "Hempcrete construction overview. Ricecrete uses the same cast-in-place method with rice husks as the aggregate instead of hemp hurd.",
       },
@@ -81,7 +81,7 @@ export const module3Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_hempcrete_formwork_casting",
+        videoId: "RVW8jS8whUE",
         title: "Hempcrete Formwork: Assembly, Packing, and Stripping",
         caption: "Hempcrete formwork and wall casting process. The technique is identical for ricecrete walls.",
       },
@@ -155,7 +155,7 @@ export const module3Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_sketchup_pushpull_walls",
+        videoId: "VbWiBWFdh7g",
         title: "SketchUp Push/Pull Tool — Modeling Walls and Cavities",
         caption: "Core SketchUp tools for modeling wall geometry: Push/Pull, Offset, and Follow Me.",
       },
@@ -201,7 +201,7 @@ export const module3Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_sketchup_openings_doors_windows",
+        videoId: "SIEeTHRmkqk",
         title: "SketchUp — Modeling Door and Window Openings in Walls",
         caption: "How to cut openings and model door/window bucks in SketchUp.",
       },
@@ -262,7 +262,7 @@ export const module3Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_sketchup_quantities_report",
+        videoId: "Lj19VqMNsMk",
         title: "SketchUp — Using Generate Report to Calculate Material Quantities",
         caption: "How to use SketchUp's report tools to count components and calculate volumes.",
       },
@@ -319,7 +319,7 @@ export const module3Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_hempcrete_full_build_timelapse",
+        videoId: "0bBQKmYhgmY",
         title: "Hempcrete House Build — Full Construction Timelapse",
         caption: "Watch a complete cast-in-place natural wall system built from frame to finish. This is what your model will represent.",
       },
