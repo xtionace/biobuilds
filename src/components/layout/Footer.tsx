@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import { MapPin, Phone, Mail } from "lucide-react"
 import { Logo } from "@/components/Logo"
 
@@ -10,12 +11,18 @@ const navLinks = [
   { label: "Contact", href: "#contact" },
 ] as const
 
+const courseLinks = [
+  { label: "All Courses", to: "/learn" },
+  { label: "Building with Bamboo & Ecocrete", to: "/learn/building" },
+  { label: "3D Design for Natural Building", to: "/learn/design" },
+] as const
+
 
 export function Footer() {
   return (
     <footer className="bg-neutral-900 text-neutral-200">
       <div className="mx-auto max-w-6xl px-4 py-12 md:px-8">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           {/* Brand Column */}
           <div>
             <Logo inverted showTagline />
@@ -35,6 +42,24 @@ export function Footer() {
                 >
                   {link.label}
                 </a>
+              ))}
+            </nav>
+          </div>
+
+          {/* Courses Column */}
+          <div>
+            <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-neutral-300">
+              Courses
+            </h3>
+            <nav className="flex flex-col gap-2">
+              {courseLinks.map((link) => (
+                <Link
+                  key={link.to}
+                  to={link.to}
+                  className="text-sm text-neutral-400 transition-colors hover:text-white"
+                >
+                  {link.label}
+                </Link>
               ))}
             </nav>
           </div>

@@ -11,7 +11,13 @@ import {
   List,
 } from "lucide-react"
 import type { Module } from "@/types/course"
-import { getModuleById, getLessonById, getNextLesson, getPrevLesson } from "@/data/course"
+import {
+  getCourseBySlug,
+  getModuleInCourse,
+  getLessonInCourse,
+  getNextLessonInCourse,
+  getPrevLessonInCourse,
+} from "@/data/courses"
 import { useCourseProgress } from "@/hooks/useCourseProgress"
 import { LessonRenderer } from "@/components/LessonRenderer"
 import { Button } from "@/components/ui/button"
@@ -82,28 +88,41 @@ function LessonList({
 }
 
 export function LessonPage() {
-  const { moduleId, lessonId } = useParams<{
+  const { courseSlug, moduleId, lessonId } = useParams<{
+    courseSlug: string
     moduleId: string
     lessonId: string
   }>()
   const navigate = useNavigate()
-  const { isLessonComplete, markLessonComplete } = useCourseProgress()
+  const { isLessonComplete, markLessonComplete } = useCourseProgress(
+    courseSlug ?? "",
+  )
   const [sidebarOpen, setSidebarOpen] = useState(false)
 
-  const module = moduleId ? getModuleById(moduleId) : undefined
+  const course = courseSlug ? getCourseBySlug(courseSlug) : undefined
+  const module =
+    courseSlug && moduleId
+      ? getModuleInCourse(courseSlug, moduleId)
+      : undefined
   const lesson =
-    moduleId && lessonId ? getLessonById(moduleId, lessonId) : undefined
+    courseSlug && moduleId && lessonId
+      ? getLessonInCourse(courseSlug, moduleId, lessonId)
+      : undefined
   usePageTitle(lesson?.title)
   const nextLesson =
-    moduleId && lessonId ? getNextLesson(moduleId, lessonId) : null
+    courseSlug && moduleId && lessonId
+      ? getNextLessonInCourse(courseSlug, moduleId, lessonId)
+      : null
   const prevLesson =
-    moduleId && lessonId ? getPrevLesson(moduleId, lessonId) : null
+    courseSlug && moduleId && lessonId
+      ? getPrevLessonInCourse(courseSlug, moduleId, lessonId)
+      : null
 
-  if (!module || !lesson || !moduleId || !lessonId) {
+  if (!course || !module || !lesson || !courseSlug || !moduleId || !lessonId) {
     return (
       <div className="flex min-h-[50vh] flex-col items-center justify-center gap-4 p-8">
         <h1 className="text-2xl font-bold">Lesson not found</h1>
-        <Button onClick={() => navigate("/learn")}>Back to Course</Button>
+        <Button onClick={() => navigate("/learn")}>Back to Courses</Button>
       </div>
     )
   }
@@ -118,7 +137,7 @@ export function LessonPage() {
   }
 
   const handleNavigateLesson = (targetLessonId: string) => {
-    navigate(`/learn/module/${moduleId}/lesson/${targetLessonId}`)
+    navigate(`/learn/${courseSlug}/module/${moduleId}/lesson/${targetLessonId}`)
     setSidebarOpen(false)
   }
 
@@ -128,11 +147,18 @@ export function LessonPage() {
       <div className="border-b bg-muted/50 px-4 py-3 md:px-8">
         <div className="mx-auto flex max-w-6xl items-center gap-2 text-sm text-muted-foreground">
           <Link to="/learn" className="hover:text-foreground">
-            Learn
+            Courses
           </Link>
           <span>/</span>
           <Link
-            to={`/learn/module/${moduleId}`}
+            to={`/learn/${courseSlug}`}
+            className="hover:text-foreground"
+          >
+            {course.title}
+          </Link>
+          <span>/</span>
+          <Link
+            to={`/learn/${courseSlug}/module/${moduleId}`}
             className="hover:text-foreground"
           >
             Module {module.moduleNumber}
@@ -203,7 +229,7 @@ export function LessonPage() {
                     variant="outline"
                     onClick={() =>
                       navigate(
-                        `/learn/module/${prevLesson.moduleId}/lesson/${prevLesson.lessonId}`,
+                        `/learn/${courseSlug}/module/${prevLesson.moduleId}/lesson/${prevLesson.lessonId}`,
                       )
                     }
                   >
@@ -216,7 +242,7 @@ export function LessonPage() {
                     variant="outline"
                     onClick={() =>
                       navigate(
-                        `/learn/module/${nextLesson.moduleId}/lesson/${nextLesson.lessonId}`,
+                        `/learn/${courseSlug}/module/${nextLesson.moduleId}/lesson/${nextLesson.lessonId}`,
                       )
                     }
                   >

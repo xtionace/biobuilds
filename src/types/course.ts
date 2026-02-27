@@ -1,5 +1,18 @@
 import type { LucideIcon } from "lucide-react"
 
+export interface Course {
+  id: string
+  slug: string
+  title: string
+  subtitle: string
+  description: string
+  icon: LucideIcon
+  modules: Module[]
+  estimatedHours: number
+  level: "Beginner" | "Intermediate" | "Advanced" | "All Levels"
+  prerequisites: string[]
+}
+
 export interface LessonContent {
   type: "paragraph" | "heading" | "list" | "tip" | "warning" | "step" | "youtube" | "image"
   // text-based

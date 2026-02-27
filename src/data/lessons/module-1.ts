@@ -90,9 +90,9 @@ const lesson2: Lesson = {
     },
     {
       type: "youtube",
-      videoId: "QguGU5aup0I",
-      title: "Bamboo as a Building Material — Properties and Potential",
-      caption: "An introduction to bamboo as a structural building material. Search 'bamboo building material properties construction' on YouTube — look for Bamboo U or INBAR content.",
+      videoId: "w7GpxY66JXs",
+      title: "The Use of Bamboo in Architecture and Construction",
+      caption: "An overview of bamboo as a sustainable building material — covering its structural properties, architectural applications, and why it's gaining traction worldwide.",
     },
     {
       type: "heading",
@@ -281,7 +281,7 @@ const lesson3: Lesson = {
 const lesson4: Lesson = {
   id: "lesson-4",
   title: "Introduction to Ricecrete and Limecrete",
-  duration: "8 min",
+  duration: "15 min",
   content: [
     {
       type: "paragraph",
@@ -294,8 +294,8 @@ const lesson4: Lesson = {
     {
       type: "youtube",
       videoId: "yIldL6QRtLo",
-      title: "What Is Hempcrete? Cast-in-Place Natural Wall Building",
-      caption: "Hempcrete overview — the same cast-in-place technique used for ricecrete. Search 'what is hempcrete' on YouTube for Hempitecture or Hemp Technologies content.",
+      title: "Introduction to Natural Hempcrete Construction Methods — GreenHome Institute",
+      caption: "Comprehensive hempcrete construction overview by GreenHome Institute — the same cast-in-place technique used for ricecrete. This is an excellent reference; everywhere you see hemp hurd, picture rice husks.",
     },
     {
       type: "heading",
@@ -331,6 +331,15 @@ const lesson4: Lesson = {
     {
       type: "heading",
       level: 2,
+      text: "Why Lime-Aggregate Walls Are Carbon-Negative",
+    },
+    {
+      type: "paragraph",
+      text: "As the GreenHome Institute video explains, this building system is one of the few that is genuinely carbon-negative. The rice husks are sequestered plant carbon. The lime binder, when it cures, reabsorbs CO₂ from the atmosphere through carbonation (Ca(OH)₂ + CO₂ → CaCO₃). A typical ricecrete or hempcrete wall stores more CO₂ over its lifetime than was emitted producing and transporting all its materials combined.",
+    },
+    {
+      type: "heading",
+      level: 2,
       text: "Material Properties of Ricecrete",
     },
     {
@@ -339,9 +348,11 @@ const lesson4: Lesson = {
         "Compressive strength: 0.5–3 MPa (much lower than concrete's 20–40 MPa) — not structural, used as infill",
         "Thermal conductivity: 0.10–0.15 W/m·K — roughly 10× better insulation than concrete",
         "Density: 400–700 kg/m³ — much lighter than concrete (2,400 kg/m³)",
-        "Breathable: allows water vapour to pass through — important in humid tropical climates",
+        "Vapor permeable: allows water vapour to pass through — the wall 'breathes', buffering indoor humidity naturally",
         "Carbon sequestration: both the rice husks and the lime binder absorb and store CO₂",
-        "Natural pest resistance: the silica content of rice husk ash and the alkalinity of lime repel insects and fungi",
+        "Natural pest resistance: the silica in rice husks and the high-pH lime environment (pH ~12) repel insects, termites, and fungi",
+        "Acoustic insulation: porous aggregate structure dampens sound across a wide frequency range",
+        "Fire resistance: lime is non-combustible; the mineral matrix protects the organic aggregate",
       ],
     },
     {
@@ -350,8 +361,16 @@ const lesson4: Lesson = {
       text: "The Cast-in-Place Construction Process",
     },
     {
+      type: "paragraph",
+      text: "The video walks through this process in detail for hempcrete — it is identical for ricecrete:",
+    },
+    {
       type: "step",
       text: "Build your structural frame first (bamboo, timber, or concrete columns and beams). The frame takes all structural loads.",
+    },
+    {
+      type: "step",
+      text: "Install a stem wall or toe-up — 150–200 mm of concrete or masonry above ground level with a damp-proof course (DPC). Ricecrete must never sit directly on the ground.",
     },
     {
       type: "step",
@@ -359,15 +378,23 @@ const lesson4: Lesson = {
     },
     {
       type: "step",
-      text: "Mix ricecrete: rice husks + lime + water. The mix should hold its shape when squeezed but not be soupy.",
+      text: "Mix ricecrete: rice husks + lime + water. Test every batch with the squeeze test — the mix should hold its shape in your fist but your hand shouldn't be wet. Damp gravel texture, not wet concrete.",
     },
     {
       type: "step",
-      text: "Pour in 150–200 mm lifts, tamping each lift before adding the next. Do not vibrate like concrete — tamp gently.",
+      text: "Pack in 100–150 mm lifts, tamping firmly with a flat wooden tamper. Press firmly and evenly — don't pound aggressively. You want to consolidate without crushing the husks (which destroys insulation value).",
     },
     {
       type: "step",
-      text: "Leave formwork in place for 24–48 hours, then strip. The wall needs to cure slowly — avoid direct sun and rain during the first 2 weeks.",
+      text: "Leave formwork for 24–48 hours, then strip. Cure slowly for 4–6 weeks — protect from direct sun and rain. The wall must dry from inside out; never seal it.",
+    },
+    {
+      type: "step",
+      text: "Apply lime render (not cement render) once the wall is fully dry. Lime render is vapor-open and bonds chemically with the lime in the wall.",
+    },
+    {
+      type: "warning",
+      text: "Never use cement render, acrylic paint, or any impermeable coating on ricecrete. As the video emphasizes, the wall must breathe — trapping moisture inside causes mold, rot, and structural failure.",
     },
     {
       type: "heading",

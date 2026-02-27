@@ -1,7 +1,7 @@
 import { useParams, useNavigate, Link } from "react-router-dom"
 import { usePageTitle } from "@/hooks/usePageTitle"
 import { ArrowLeft, CheckCircle2, Circle, Clock } from "lucide-react"
-import { getModuleById } from "@/data/course"
+import { getModuleInCourse, getCourseBySlug } from "@/data/courses"
 import { useCourseProgress } from "@/hooks/useCourseProgress"
 import { Section } from "@/components/Section"
 import { Button } from "@/components/ui/button"
@@ -9,20 +9,31 @@ import { Badge } from "@/components/ui/badge"
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
 
 export function ModuleOverviewPage() {
-  const { moduleId } = useParams<{ moduleId: string }>()
+  const { courseSlug, moduleId } = useParams<{
+    courseSlug: string
+    moduleId: string
+  }>()
   const navigate = useNavigate()
-  const { isLessonComplete, getModuleProgress } = useCourseProgress()
+  const { isLessonComplete, getModuleProgress } = useCourseProgress(
+    courseSlug ?? "",
+  )
 
-  const module = moduleId ? getModuleById(moduleId) : undefined
-  usePageTitle(module ? `Module ${module.moduleNumber}: ${module.title}` : undefined)
+  const course = courseSlug ? getCourseBySlug(courseSlug) : undefined
+  const module =
+    courseSlug && moduleId
+      ? getModuleInCourse(courseSlug, moduleId)
+      : undefined
+  usePageTitle(
+    module ? `Module ${module.moduleNumber}: ${module.title}` : undefined,
+  )
 
-  if (!module) {
+  if (!course || !module) {
     return (
       <Section>
         <div className="py-16 text-center">
           <h1 className="text-2xl font-bold">Module not found</h1>
           <Button onClick={() => navigate("/learn")} className="mt-4">
-            Back to Course
+            Back to Courses
           </Button>
         </div>
       </Section>
@@ -38,7 +49,14 @@ export function ModuleOverviewPage() {
       <div className="border-b bg-muted/50 px-4 py-3 md:px-8">
         <div className="mx-auto flex max-w-4xl items-center gap-2 text-sm text-muted-foreground">
           <Link to="/learn" className="hover:text-foreground">
-            Learn
+            Courses
+          </Link>
+          <span>/</span>
+          <Link
+            to={`/learn/${courseSlug}`}
+            className="hover:text-foreground"
+          >
+            {course.title}
           </Link>
           <span>/</span>
           <span className="font-medium text-foreground">
@@ -52,11 +70,11 @@ export function ModuleOverviewPage() {
         <Button
           variant="ghost"
           size="sm"
-          onClick={() => navigate("/learn")}
+          onClick={() => navigate(`/learn/${courseSlug}`)}
           className="mb-6"
         >
           <ArrowLeft className="mr-2 size-4" />
-          Back to Course
+          Back to {course.title}
         </Button>
 
         {/* Module Header */}
@@ -108,7 +126,7 @@ export function ModuleOverviewPage() {
                   className="cursor-pointer transition-colors hover:border-primary/50"
                   onClick={() =>
                     navigate(
-                      `/learn/module/${module.id}/lesson/${lesson.id}`,
+                      `/learn/${courseSlug}/module/${module.id}/lesson/${lesson.id}`,
                     )
                   }
                   role="button"
@@ -117,7 +135,7 @@ export function ModuleOverviewPage() {
                     if (e.key === "Enter" || e.key === " ") {
                       e.preventDefault()
                       navigate(
-                        `/learn/module/${module.id}/lesson/${lesson.id}`,
+                        `/learn/${courseSlug}/module/${module.id}/lesson/${lesson.id}`,
                       )
                     }
                   }}
