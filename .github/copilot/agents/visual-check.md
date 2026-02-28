@@ -29,4 +29,4 @@ Perform a quick visual validation of the most recent front-end changes to the Bi
 
 5. **Report** — Brief summary of pass/fail with any issues found
 
-This is a lightweight check — for comprehensive review, use the `design-review` prompt instead.
+This is a lightweight check — for comprehensive review, use `@design-reviewer` instead.

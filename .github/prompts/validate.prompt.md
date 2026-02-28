@@ -1,6 +1,8 @@
-Run validation of the BioBuilds marketing site.
+---
+description: "Run full validation of the BioBuilds site (lint, types, build, visual)"
+---
 
-Execute the following commands in sequence and report results:
+Run validation of the BioBuilds marketing site. Execute the following in sequence and report results:
 
 ## 1. Lint
 
@@ -32,12 +34,12 @@ pnpm build
 pnpm preview
 ```
 
-Using the Playwright MCP (`mcp__playwright__browser_navigate`), navigate to http://localhost:4173 and perform:
+Using Playwright MCP, navigate to http://localhost:4173 and perform:
 
 ### 4a. Desktop Check (1440px viewport)
 - Navigate to each page that was changed
-- Verify layout, spacing, and visual hierarchy against `context/design-principles.md`
-- Confirm colors match `context/style-guide.md` tokens (warm amber primary, warm-tinted neutrals)
+- Verify layout, spacing, and visual hierarchy against `.ai/docs/design-principles.md`
+- Confirm colors match `.ai/docs/style-guide.md` tokens (warm amber primary, warm-tinted neutrals)
 - Take a screenshot as evidence
 
 ### 4b. Mobile Check (375px viewport)
