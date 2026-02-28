@@ -56,4 +56,4 @@ This ensures direct URL access to `/learn` and page refreshes work correctly.
 
 ## 5. Update PRD
 
-Mark Phase 4 items as complete in `.claude/PRD.md`.
+Mark Phase 4 items as complete in `.ai/PRD.md`.

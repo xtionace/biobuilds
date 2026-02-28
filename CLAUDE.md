@@ -58,6 +58,27 @@ pnpm lint
 |----------|--------------|
 | `.claude/PRD.md` | Understanding site goals, pages, content strategy |
 | `.claude/reference/react-frontend-best-practices.md` | Components, styling, project organization |
+| `context/design-principles.md` | Design checklist — visual hierarchy, accessibility, responsive, interactions |
+| `context/style-guide.md` | Brand tokens — colors, typography, spacing, border radii, components |
+
+## Visual Development
+
+### Design Principles
+- Comprehensive design checklist in `context/design-principles.md`
+- Brand style guide in `context/style-guide.md`
+- When making visual (front-end, UI/UX) changes, always refer to these files for guidance
+
+### Quick Visual Check
+IMMEDIATELY after implementing any front-end change:
+1. **Identify what changed** — Review the modified components/pages
+2. **Navigate to affected pages** — Use Playwright MCP to visit each changed view
+3. **Verify design compliance** — Compare against `context/design-principles.md` and `context/style-guide.md`
+4. **Validate feature implementation** — Ensure the change fulfills the user's specific request
+5. **Check acceptance criteria** — Review any provided context files or requirements
+6. **Capture evidence** — Take full page screenshot at desktop viewport (1440px) of each changed view
+7. **Check for errors** — Verify no console errors or warnings
+
+This verification ensures changes meet design standards and user requirements.
 
 ## Code Conventions
 

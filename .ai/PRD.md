@@ -305,9 +305,11 @@ biobuilds/
 ├── package.json
 ├── vite.config.ts
 ├── tsconfig.json
-└── .claude/
+└── .ai/
     ├── PRD.md                # This file
     ├── notes.txt             # Quick project notes
+    ├── docs/                 # Design principles & style guide
+    ├── plans/                # Feature implementation plans
     └── reference/            # Best practices docs
 ```
 
@@ -356,7 +358,7 @@ Apply the BioBuilds brand identity and visual mood across the site before buildi
 
 Create a comprehensive digital design course landing page at `/learn` teaching users how to design bamboo structures and cast-in-place ricecrete/ecocrete using free 3D tools (SketchUp, Blender, FreeCAD). This expands BioBuilds beyond eco-blocks into broader sustainable building education.
 
-**Implementation Plan**: See [`.agents/plans/digital-design-course-page.md`](.agents/plans/digital-design-course-page.md) for comprehensive task breakdown.
+**Implementation Plan**: See [`.ai/plans/digital-design-course-page.md`](.ai/plans/digital-design-course-page.md) for comprehensive task breakdown.
 
 - [ ] **Routing setup** — Install react-router-dom, refactor App.tsx to support multiple routes, convert single-page to multi-route architecture
 - [ ] **HomePage component** — Extract existing single-page content into HomePage route at `/` (maintains current functionality)
@@ -372,8 +374,8 @@ Create a comprehensive digital design course landing page at `/learn` teaching u
 - [ ] **Accessibility** — WCAG AA compliance, keyboard navigation, semantic HTML, Lighthouse score > 90
 - [ ] **Testing** — Route navigation (/, /learn), anchor links, cross-page links, browser back/forward, production build validation
 - [ ] **PRD update** — Add Phase 4 to Implementation Phases section (this item)
-- [ ] **Documentation** — Create unhiding instructions in `.claude/notes/` for future public launch
-- [ ] **Fill YouTube video IDs** — Replace TODO_ placeholder video IDs with real YouTube embeds across all 6 modules (Module 5 already complete). One module per pass — see individual plans in `.agents/plans/fill-video-ids-module-{1,2,3,4,6}.md`. **All videos MUST be in English** — verify channel language via `noembed.com` before confirming. Module 2 complete.
+- [ ] **Documentation** — Create unhiding instructions in `.ai/notes/` for future public launch
+- [ ] **Fill YouTube video IDs** — Replace TODO_ placeholder video IDs with real YouTube embeds across all 6 modules (Module 5 already complete). One module per pass — see individual plans in `.ai/plans/fill-video-ids-module-{1,2,3,4,6}.md`. **All videos MUST be in English** — verify channel language via `noembed.com` before confirming. Module 2 complete.
 
 **Course Focus**: Digital design for bamboo structures and cast-in-place ricecrete/ecocrete using free tools
 **Target Audience**: General public, DIY enthusiasts, small-scale builders
@@ -446,7 +448,7 @@ For design/software lessons (Playwright-automated):
 
 Restructure the single monolithic course into two focused, independent courses to double addressable audience, create cleaner learning objectives, and enable independent pricing.
 
-**Implementation Plan**: See [`.agents/plans/split-course-into-two.md`](.agents/plans/split-course-into-two.md) for comprehensive task breakdown.
+**Implementation Plan**: See [`.ai/plans/split-course-into-two.md`](.ai/plans/split-course-into-two.md) for comprehensive task breakdown.
 
 **Course A: "Building with Bamboo & Ecocrete"** (slug: `/learn/building`)
 A construction knowledge course — material science, structural systems, formwork, case studies. No software required. Appeals to builders, architects, and eco block buyers.
