@@ -175,9 +175,9 @@ export const buildingModule5Lessons: Lesson[] = [
       },
       {
         type: "image",
-        src: "/images/lessons/building/b-m5/steel-pipe-sleeve-connection.svg",
-        alt: "Cutaway diagram of a steel pipe sleeve foundation connection showing: concrete pad footing at the base, raised concrete plinth with galvanized steel pipe cast vertically into it, bamboo post sliding over the pipe, mortar fill in the gap between pipe and bamboo, and an air gap preventing moisture transfer",
-        caption: "Steel pipe sleeve connection — the recommended method for connecting bamboo posts to concrete foundations",
+        src: "/images/lessons/building/b-m5/steel-pipe-sleeve-connection.jpg",
+        alt: "Four photographs of steel pipe sleeve bamboo connections: (a) steel clamp bands securing bamboo to steel pipes under load testing, (b) steel base plate foundation connection with bamboo posts and diagonal braces, (c) assembled bamboo space frame using steel sleeve connectors, (d) close-up of a steel sleeve clamp joining two bamboo culms",
+        caption: "Steel pipe sleeve connections — steel pipes and clamp bands create strong, reliable joints between bamboo members and foundations (source: MDPI Buildings)",
       },
       {
         type: "step",
@@ -300,9 +300,9 @@ export const buildingModule5Lessons: Lesson[] = [
       },
       {
         type: "image",
-        src: "/images/lessons/building/b-m5/hybrid-wall-section.svg",
-        alt: "Complete vertical section through a hybrid bamboo-ricecrete wall showing all layers from bottom to top: concrete pad footing, raised plinth with steel pipe sleeve, DPC membrane, bamboo post with ricecrete infill on both sides, bamboo lath ties connecting frame to infill, lime render on exterior and interior surfaces, wall plate beam at the top, and roof overhang above",
-        caption: "Complete hybrid wall section — plinth to eave, showing every layer in the bamboo-ricecrete building system",
+        src: "/images/lessons/building/b-m5/hybrid-bamboo-wall.jpg",
+        alt: "Technical diagram showing two views: left — bamboo-to-timber connection design with threaded rods, nuts, washers, and mortar-filled internodes; right — complete cement-bamboo frame wall section with top rail, bamboo studs, flat bar bracing, metal mesh riblath, mortar plaster cladding, foundation, and bottom rail anchorage bolt",
+        caption: "Cement-bamboo frame wall system — connection detail (left) and complete wall section (right) showing bamboo studs, bracing, mesh, and mortar plaster cladding from foundation to top rail (source: MDPI Sustainability)",
       },
       {
         type: "heading",

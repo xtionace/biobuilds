@@ -134,9 +134,9 @@ const placeholderLessons: Lesson[] = [
       },
       {
         type: "image",
-        src: "/images/lessons/building/b-m4/formwork-panel-exploded.svg",
-        alt: "Exploded isometric view of a ricecrete formwork panel showing plywood face, timber stiffener battens screwed to the back, tie rods with spacer tubes passing through the wall cavity, and large washers with nuts on each side",
-        caption: "Formwork panel assembly — plywood face, stiffener battens, and tie rod system hold the wall cavity at the correct thickness",
+        src: "/images/lessons/building/b-m4/formwork-panel.jpg",
+        alt: "Hempcrete being hand-placed into formwork around a central softwood timber frame, showing the bio-aggregate packed between plywood form panels with the structural posts visible",
+        caption: "Hand-placed hempcrete cast around a structural frame — ricecrete uses the same technique: pack the mix into formwork in layers around the bamboo frame, then tamp firm (image: The Last Straw)",
       },
       {
         type: "paragraph",

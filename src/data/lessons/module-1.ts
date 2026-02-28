@@ -122,9 +122,9 @@ const lesson2: Lesson = {
     },
     {
       type: "image",
-      src: "/images/lessons/building/b-m1/bamboo-culm-cross-section.svg",
-      alt: "Annotated cross-section of a bamboo culm showing the hollow cavity, thick culm wall, outer skin (epidermis), inner lining, and vascular bundles that give bamboo its strength",
-      caption: "Bamboo culm anatomy — the hollow cylinder with periodic nodes gives bamboo its remarkable strength-to-weight ratio",
+      src: "/images/lessons/building/b-m1/bamboo-culm-anatomy.png",
+      alt: "Bamboo culm anatomy photograph showing three views: a whole green culm with labeled nodes and internodes, a transverse cut section revealing lacuna and septa, and a cross-section showing the ring of vascular bundles with a magnified microscopy inset",
+      caption: "Bamboo culm anatomy — whole culm with nodes and internodes, transverse section showing lacuna and septa, and cross-section with magnified vascular bundle detail",
     },
     {
       type: "heading",
@@ -575,6 +575,12 @@ const lesson6: Lesson = {
       text: "Once logged in, you'll see the SketchUp for Web home screen. Click the '+' button or 'New' to create a new model.",
     },
     {
+      type: "image",
+      src: "/images/lessons/design/d-m1/sketchup-home-screen.png",
+      alt: "SketchUp for Web home screen showing model thumbnails and the option to create a new model",
+      caption: "The SketchUp for Web home screen. Click the '+' button or 'Create New' to start a new model. Your saved models appear as thumbnails below.",
+    },
+    {
       type: "step",
       text: "When prompted to choose a template, select 'Simple' under the Architecture/Interior category. Set units to Meters (important for building design — you're working at human scale).",
     },
@@ -596,6 +602,12 @@ const lesson6: Lesson = {
         "Top bar: undo/redo, camera controls, view options",
         "3 colored axes: Red = X axis (left-right), Green = Y axis (front-back), Blue = Z axis (up-down)",
       ],
+    },
+    {
+      type: "image",
+      src: "/images/lessons/design/d-m1/sketchup-interface-overview.png",
+      alt: "SketchUp Free interface showing left toolbar with drawing tools, right panel with properties, bottom measurement bar, and the three colored axes with default person figure for scale",
+      caption: "The SketchUp Free interface. The left toolbar has your drawing and editing tools, the right panel shows properties and components, and the three colored axes (red, green, blue) define your 3D workspace.",
     },
     {
       type: "tip",
@@ -632,6 +644,12 @@ const lesson6: Lesson = {
     {
       type: "step",
       text: "Turn on Length Snapping: In the right panel, look for the 'Length Snapping' toggle. Set it to 10 mm. This makes your cursor snap to 10 mm increments — helpful for keeping dimensions clean.",
+    },
+    {
+      type: "image",
+      src: "/images/lessons/design/d-m1/length-snapping-panel.png",
+      alt: "SketchUp Model Info panel showing Length Snapping enabled with 10mm snap interval in the Units section",
+      caption: "The Model Info panel with Length Snapping enabled. Set the snap interval to 10 mm so your dimensions stay clean and consistent.",
     },
     {
       type: "step",
@@ -720,6 +738,12 @@ const lesson7: Lesson = {
     {
       type: "step",
       text: "Try it: Draw a rectangle on the ground. Press P. Click the rectangle face. Move your cursor upward. Type '2.5m' and press Enter. You've made a 2.5 m tall wall.",
+    },
+    {
+      type: "image",
+      src: "/images/lessons/design/d-m1/push-pull-wall.png",
+      alt: "A rectangle extruded into a 3D wall using the Push/Pull tool in SketchUp, showing the extrusion height in the measurements box",
+      caption: "The Push/Pull tool in action. Click a flat face and pull it upward — type a dimension like '2.5m' to set an exact height. This is how you turn any 2D shape into a 3D object.",
     },
     {
       type: "step",
@@ -846,6 +870,12 @@ const lesson8: Lesson = {
       text: "Orbit around the pole using your middle mouse button. Look at it from the side, from above, from below. Get comfortable with the orbit navigation.",
     },
     {
+      type: "image",
+      src: "/images/lessons/design/d-m1/bamboo-pole-at-origin.png",
+      alt: "A single bamboo pole modeled in SketchUp — a vertical cylinder at the origin with the three colored axes visible",
+      caption: "Your first bamboo pole: a 100 mm diameter × 3 m tall cylinder created with Circle and Push/Pull. Orbit around it to practice 3D navigation.",
+    },
+    {
       type: "heading",
       level: 2,
       text: "Step 4: Make It a Group",
@@ -878,6 +908,12 @@ const lesson8: Lesson = {
     {
       type: "step",
       text: "Select all 4 poles (drag a selection box around them). Copy them along the Green axis: hold Ctrl, click, move along Green, type '3m', Enter. Then '×2' Enter. You now have a 4×3 grid of 12 poles — the skeleton of a small building.",
+    },
+    {
+      type: "image",
+      src: "/images/lessons/design/d-m1/pole-grid-12.png",
+      alt: "A grid of bamboo poles in SketchUp arranged in rows, viewed from a perspective angle showing the column layout",
+      caption: "Bamboo poles arrayed into a structural column grid using Move + Copy. This grid forms the skeleton of a post-and-beam building.",
     },
     {
       type: "heading",
@@ -964,6 +1000,12 @@ const lesson9: Lesson = {
     {
       type: "warning",
       text: "3D Warehouse models vary wildly in quality and polygon count. Avoid models marked 'Heavy' or with huge file sizes — they slow down SketchUp. Look for models under 5 MB.",
+    },
+    {
+      type: "image",
+      src: "/images/lessons/design/d-m1/3d-warehouse-search.png",
+      alt: "3D Warehouse search results for 'bamboo structure' showing thumbnail previews of bamboo building models with download counts and file sizes",
+      caption: "Searching the 3D Warehouse for 'bamboo structure'. You can find pavilions, houses, and structural components uploaded by the community. Check file sizes before downloading — smaller models load faster.",
     },
     {
       type: "heading",
@@ -1069,6 +1111,12 @@ const lesson10: Lesson = {
       text: "Copy the post 3 m along the Red axis (hold Ctrl + Move, type '3m' Enter). Copy both posts 3 m along the Green axis. You now have 4 corner posts.",
     },
     {
+      type: "image",
+      src: "/images/lessons/design/d-m1/frame-4-corner-posts.png",
+      alt: "Four bamboo corner posts standing at the corners of a 3×3 meter square in SketchUp, viewed from a perspective angle",
+      caption: "Four corner posts placed at 3 m spacing in both directions. These posts form the structural skeleton of your bamboo frame.",
+    },
+    {
       type: "heading",
       level: 2,
       text: "Step 3: Add the Top Beams",
@@ -1122,8 +1170,20 @@ const lesson10: Lesson = {
       text: "Orbit to a good perspective view showing the whole frame. Use File > Export Image to save a PNG screenshot of your model.",
     },
     {
+      type: "image",
+      src: "/images/lessons/design/d-m1/frame-perspective-view.png",
+      alt: "Completed bamboo frame viewed from a perspective angle in SketchUp showing four vertical posts connected at the top",
+      caption: "Your completed bamboo frame from a perspective view. Check that all posts are vertical, beams are level, and the structure looks solid from all angles.",
+    },
+    {
       type: "step",
       text: "Orbit to a top-down view (press numpad 9 or use Camera > Standard Views > Top). Export another image — this is your floor plan view.",
+    },
+    {
+      type: "image",
+      src: "/images/lessons/design/d-m1/frame-top-view.png",
+      alt: "Top-down plan view of the bamboo frame in SketchUp showing four circular pole cross-sections at the corners of a square grid",
+      caption: "The top-down (plan) view shows your column layout clearly. This view is essential for checking spacing and alignment. Use Camera > Standard Views > Top.",
     },
     {
       type: "heading",

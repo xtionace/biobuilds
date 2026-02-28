@@ -125,9 +125,9 @@ const placeholderLessons: Lesson[] = [
       },
       {
         type: "image",
-        src: "/images/lessons/building/b-m2/bamboo-joint-types.svg",
-        alt: "Four bamboo joint types illustrated side by side: fish-mouth joint showing saddle cut, lashed joint with figure-8 rope wrapping, through-bolt connection with mortar-filled internode and steel washers, and steel ring connector clamped around pole",
-        caption: "The four essential bamboo joints — from left: fish-mouth, lashed, through-bolt, and steel ring connector",
+        src: "/images/lessons/building/b-m2/bamboo-joint-types.jpg",
+        alt: "Bolted bamboo building joint showing through-bolt connections securing bamboo culms together with steel hardware",
+        caption: "Bolted bamboo joint — through-bolts with steel washers create strong, reliable connections between bamboo members (image: Building Renewable)",
       },
       {
         type: "step",
@@ -269,9 +269,9 @@ const placeholderLessons: Lesson[] = [
       },
       {
         type: "image",
-        src: "/images/lessons/building/b-m2/load-paths-diagram.svg",
-        alt: "Annotated diagram of a bamboo post-and-beam frame showing gravity load path arrows flowing downward from roof through purlins, rafters, beams, and posts to foundations, and lateral load path arrows showing wind force transferred through diagonal bracing to ground",
-        caption: "Load paths through a bamboo frame — gravity loads (blue arrows) flow downward; lateral loads (red arrows) transfer through bracing to the foundations",
+        src: "/images/lessons/building/b-m2/bamboo-frame-structure.jpg",
+        alt: "Prefabricated bamboo post-and-beam frame structure under construction, showing the complete structural skeleton with posts, beams, rafters, and diagonal bracing visible before wall infill",
+        caption: "Bamboo post-and-beam frame — loads flow from roof through rafters, beams, and posts to the foundations. Diagonal bracing transfers lateral loads. (photo: Laurent Gilet / Bambou Habitat, CC BY-SA 3.0)",
       },
       {
         type: "heading",
@@ -433,9 +433,9 @@ const placeholderLessons: Lesson[] = [
       },
       {
         type: "image",
-        src: "/images/lessons/building/b-m2/gable-vs-hip-roof.svg",
-        alt: "Side-by-side 3D isometric diagrams of gable and hip roof framing on bamboo structures, with labeled members: ridge beam, common rafters, hip rafters, jack rafters, purlins, wall plate, and collar ties",
-        caption: "Gable roof (left) vs hip roof (right) — hip roofs perform significantly better in typhoons by eliminating flat gable ends",
+        src: "/images/lessons/building/b-m2/gable-vs-hip-roof.webp",
+        alt: "Side-by-side diagram comparing hip roof and gable roof shapes, showing how a hip roof has slopes on all four sides while a gable roof has two sloped sides with flat vertical gable ends",
+        caption: "Hip roof (left) vs gable roof (right) — hip roofs perform significantly better in typhoons by eliminating flat gable ends that catch wind (image: Roof Medic)",
       },
       {
         type: "tip",

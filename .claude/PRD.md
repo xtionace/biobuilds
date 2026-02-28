@@ -388,6 +388,24 @@ Add inline images, diagrams, and annotated screenshots throughout lesson content
 
 **Problem**: Lessons are walls of text punctuated by occasional YouTube embeds. For a design/construction course, learners need inline visuals — annotated photos, diagrams, step-by-step screenshots — to follow along without constantly pausing videos.
 
+**Screenshot Automation: Playwright MCP**
+
+SketchUp screenshots are generated automatically using Playwright MCP connected to **SketchUp for Web** (app.sketchup.com). This eliminates the need for manual screenshotting and enables reproducible, consistent lesson visuals.
+
+- **Setup**: `.vscode/mcp.json` configures the Playwright MCP server (`@playwright/mcp@latest`)
+- **How it works**: Playwright navigates to SketchUp for Web in a real browser, performs tool interactions (select, draw, orbit, etc.), and captures viewport screenshots at each step
+- **Authentication**: SketchUp for Web requires Trimble ID login via Google OAuth — must authenticate manually once per session, then Playwright operates freely
+- **Best for**: SketchUp UI walkthroughs, toolbar orientation, step-by-step modeling sequences, before/after comparisons
+- **Priority**: Module 1 & 2 screenshots first (SketchUp basics for design course), then Module 3 (ricecrete formwork)
+
+**Workflow per lesson:**
+1. Open SketchUp for Web via Playwright (`browser_navigate`)
+2. Perform the modeling steps described in the lesson text
+3. Capture screenshots at key moments (`browser_take_screenshot`)
+4. Save to `public/images/lessons/{course}/{module}/` with descriptive names
+5. Optimize via `scripts/optimize-assets.mjs`
+6. Insert `{ type: "image" }` blocks into lesson data files
+
 **Image Categories by Course Domain:**
 
 For building knowledge lessons:
@@ -398,19 +416,20 @@ For building knowledge lessons:
 - [ ] **Comparison graphics** — Eco block vs CHB side-by-side, thermal performance charts, cost comparison tables as images
 - [ ] **Case study photos** — Real builds at various stages (foundation, frame, walls, finished)
 
-For design/software lessons:
-- [ ] **Annotated UI screenshots** — SketchUp toolbar with callouts, Blender node editor, FreeCAD TechDraw workbench
-- [ ] **Step-by-step modeling sequences** — 3-5 image progressions showing a modeling operation (e.g., "draw profile → push/pull → copy → array")
+For design/software lessons (Playwright-automated):
+- [ ] **Annotated UI screenshots** — SketchUp toolbar with callouts, Blender node editor, FreeCAD TechDraw workbench. Captured via Playwright MCP interacting with SketchUp for Web.
+- [ ] **Step-by-step modeling sequences** — 3-5 image progressions showing a modeling operation (e.g., "draw profile → push/pull → copy → array"). Each step captured as a separate Playwright screenshot.
 - [ ] **Before/after renders** — Clay render vs textured, different lighting setups, composition examples
 - [ ] **Export examples** — Sample PDF drawing sheets, DXF output previews
 - [ ] **Component library previews** — Visual catalog of bamboo pole components, connection components
 
 **Implementation approach:**
 - [ ] **Audit all 42 lessons** — Mark where images would most improve comprehension (aim for 2-5 images per lesson minimum)
-- [ ] **Source/create images** — Prioritize: (1) photos from BioBuilds projects, (2) screenshots from actual SketchUp/Blender/FreeCAD sessions, (3) diagrams created with draw.io or similar, (4) Creative Commons photos as fallback
+- [ ] **SketchUp screenshots via Playwright** — Use Playwright MCP to navigate SketchUp for Web, perform modeling actions, and capture screenshots at each step. Priority: Modules 1 & 2 (design course) first.
+- [ ] **Source/create remaining images** — Prioritize: (1) photos from BioBuilds projects, (2) Playwright-captured SketchUp screenshots, (3) diagrams created with draw.io or similar, (4) Creative Commons photos as fallback
 - [ ] **Optimize assets** — Run through existing `scripts/optimize-assets.mjs` pipeline, target WebP format, max 1200px width
-- [ ] **Store in `src/assets/images/lessons/`** — Organize by module: `module-1/`, `module-2/`, etc.
-- [ ] **Add to lesson data** — Insert `{ type: "image", src: "/path", alt: "description", caption: "explanation" }` blocks into lesson content arrays
+- [ ] **Store in `public/images/lessons/`** — Organize by course and module: `building/b-m1/`, `design/d-m1/`, etc.
+- [ ] **Add to lesson data** — Insert `{ type: "image", src: "/images/lessons/...", alt: "description", caption: "explanation" }` blocks into lesson content arrays
 - [ ] **Add `src/assets/images/lessons/` barrel export** — Follow existing `src/assets/index.ts` pattern for Vite-optimized imports
 - [ ] **Verify lazy loading** — Existing `LessonRenderer` already uses `loading="lazy"` and `decoding="async"` on image blocks ✓
 - [ ] **Responsive check** — Existing renderer uses `w-full rounded-xl border object-cover` ✓ — verify images look good at mobile widths
@@ -421,7 +440,7 @@ For design/software lessons:
 - Max 1200px wide, most at 800px
 - Budget: <50KB per image average, <2MB total per lesson page
 
-**Status**: Not started — depends on image sourcing from BioBuilds team
+**Status**: In progress — Playwright MCP configured, SketchUp for Web accessible. Starting with Module 1 & 2 SketchUp screenshots.
 
 ### Phase 5: Split Course Into Two Separate Courses
 

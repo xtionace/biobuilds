@@ -118,6 +118,12 @@ export const module2Lessons: Lesson[] = [
         text: "Step 4 — Open the Components panel. Right-click your new component → Save As. Save to a 'Bamboo Library' folder. Repeat for each pole size.",
       },
       {
+        type: "image",
+        src: "/images/lessons/design/d-m2/component-library-panel.png",
+        alt: "SketchUp Components panel open on the right side showing the component browser with options to edit component details and open 3D Warehouse",
+        caption: "The Components panel in SketchUp. Your saved bamboo components appear here for quick access. You can also search 3D Warehouse directly from this panel.",
+      },
+      {
         type: "tip",
         text: "In SketchUp Free (web), save your library components in your SketchUp account's 3D Warehouse under a private collection called 'Bamboo Library'. They'll be available in every future model.",
       },
@@ -179,6 +185,12 @@ export const module2Lessons: Lesson[] = [
       {
         type: "tip",
         text: "Use Camera → Standard Views → Top to work in plan view. Switch to Perspective to check 3D progress. Toggle with Numpad 2 for Top view.",
+      },
+      {
+        type: "image",
+        src: "/images/lessons/design/d-m2/floor-plan-top-view.png",
+        alt: "Top-down plan view in SketchUp showing bamboo post positions at grid intersections with the colored axes visible",
+        caption: "The plan (top-down) view of your column layout. Switching to Top view lets you verify post positions and grid spacing. Use Camera → Standard Views → Top.",
       },
     ],
   },
@@ -339,6 +351,12 @@ export const module2Lessons: Lesson[] = [
       {
         type: "step",
         text: "Step 2 — In SketchUp Free, select all instances of one component type and note the count in Entity Info. In SketchUp Pro, use Window → Generate Report.",
+      },
+      {
+        type: "image",
+        src: "/images/lessons/design/d-m2/entity-info-panel.png",
+        alt: "SketchUp Entity Info panel showing details for selected solid groups including volume, material, tags, and shadow settings",
+        caption: "The Entity Info panel displays component details including count, volume, material, and tags. Select components to see their properties and use this data for your material takeoff.",
       },
       {
         type: "step",

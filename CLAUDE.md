@@ -92,3 +92,11 @@ pnpm lint
 - **ONLY English-language videos** — no non-English audio/narration
 - Verify every YouTube video before adding: watch it to confirm it is a standard video (not a Short) and is entirely in English
 - If a suitable English full-length video cannot be found for a topic, omit the video rather than using a Short or non-English video
+
+### Playwright MCP (Screenshot Automation)
+- **Config**: `.vscode/mcp.json` — launches `@playwright/mcp@latest`
+- **Purpose**: Automate SketchUp for Web screenshots for course lesson images
+- **Auth**: SketchUp for Web requires Trimble ID login (Google OAuth) — manual auth once per session
+- **Screenshot storage**: `public/images/lessons/{course}/{module}/` (e.g., `design/d-m1/`)
+- **Workflow**: Navigate → interact with tools → capture screenshot → optimize → add to lesson data
+- **Priority**: Module 1 & 2 screenshots first (SketchUp basics)

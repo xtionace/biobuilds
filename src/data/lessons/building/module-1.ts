@@ -36,9 +36,9 @@ const placeholderLessons: Lesson[] = [
       },
       {
         type: "image",
-        src: "/images/lessons/building/b-m1/bamboo-species-comparison.svg",
-        alt: "Side-by-side comparison of four Philippine bamboo species showing relative culm diameter, wall thickness, and typical height: Kawayan Tinik, Giant Bamboo, Guadua, and Kawayan Kiling",
-        caption: "Philippine structural bamboo species compared — diameter and wall thickness determine load capacity",
+        src: "/images/lessons/building/b-m1/bamboo-species-comparison.jpg",
+        alt: "Bamboo species directory showing a variety of bamboo species with different culm diameters, colors, and growth habits for comparison",
+        caption: "Bamboo species directory — selecting the right species is the first step in any bamboo building project (image: Bambubatu)",
       },
       {
         type: "paragraph",
@@ -206,9 +206,9 @@ const placeholderLessons: Lesson[] = [
       },
       {
         type: "image",
-        src: "/images/lessons/building/b-m1/borax-soaking-trough.svg",
-        alt: "Diagram of a bamboo soaking trough setup showing a long rectangular trough with bamboo culms fully submerged in borax-boric acid solution, weighted down with concrete blocks, and covered with a tarp",
-        caption: "Borax-boric acid soaking trough — submerge culms completely and weight down to prevent floating",
+        src: "/images/lessons/building/b-m1/borax-soaking-trough.jpg",
+        alt: "Bamboo culms submerged in a borax-boric acid treatment solution, showing the soaking process used to preserve bamboo against insects and fungi",
+        caption: "Borax-boric acid soaking treatment — submerge culms completely and weight down to prevent floating",
       },
       {
         type: "step",

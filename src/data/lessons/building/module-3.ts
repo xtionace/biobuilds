@@ -242,9 +242,9 @@ const existingLessons: Lesson[] = [
       },
       {
         type: "image",
-        src: "/images/lessons/building/b-m3/wall-cross-section.svg",
-        alt: "Annotated vertical cross-section of a ricecrete wall showing layers from bottom to top: concrete stem wall, DPC membrane, bamboo frame post, ricecrete infill packed around the frame, and lime render finish coat on both sides",
-        caption: "Ricecrete wall cross-section — stem wall and DPC keep moisture out; lime render protects the surface",
+        src: "/images/lessons/building/b-m3/wall-cross-section.jpg",
+        alt: "Annotated hempcrete wall assembly diagram showing the structural timber frame with bio-aggregate infill packed between formwork panels, illustrating the same construction principle used in ricecrete walls",
+        caption: "Hempcrete wall assembly — ricecrete uses the same principle: a structural frame with bio-aggregate infill packed in formwork. Stem wall and DPC keep moisture out; lime render protects the surface.",
       },
       {
         type: "heading",
@@ -479,9 +479,9 @@ const placeholderLessons: Lesson[] = [
       },
       {
         type: "image",
-        src: "/images/lessons/building/b-m3/squeeze-test-comparison.svg",
-        alt: "Three-panel diagram showing the ricecrete squeeze test: left panel shows a hand opening to reveal a crumbling mix labeled 'Too Dry — add water', center panel shows a solid clump with a dry hand labeled 'Correct — holds shape, hand is dry', right panel shows a wet hand with sloppy mix labeled 'Too Wet — add more husks'",
-        caption: "The squeeze test — the single most important quality check for every batch of ricecrete mix",
+        src: "/images/lessons/building/b-m3/squeeze-test-natural-building.jpg",
+        alt: "Hempcrete being mixed by hand, showing the loose bio-aggregate texture and consistency that should be achieved before packing into formwork",
+        caption: "Mixing bio-aggregate by hand — the squeeze test for ricecrete is the same: grab a handful, squeeze firmly, and check that it holds its shape with a dry hand (image: Building Renewable)",
       },
       {
         type: "heading",
