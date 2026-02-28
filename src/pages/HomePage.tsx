@@ -5,6 +5,7 @@ import { Product } from "@/sections/Product"
 import { WhyRice } from "@/sections/WhyRice"
 import { About } from "@/sections/About"
 import { CourseBanner } from "@/sections/CourseBanner"
+import { Contact } from "@/sections/Contact"
 
 export function HomePage() {
   usePageTitle()
@@ -17,6 +18,7 @@ export function HomePage() {
       <Product />
       <WhyRice />
       <About />
+      <Contact />
     </>
   )
 }

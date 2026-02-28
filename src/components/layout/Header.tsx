@@ -19,6 +19,7 @@ const navLinks = [
   { label: "Product", href: "/", hash: "product" },
   { label: "Why Rice Husks", href: "/", hash: "why-rice" },
   { label: "About", href: "/", hash: "about" },
+  { label: "Contact", href: "/", hash: "contact" },
 ] as const
 
 function scrollToHash(hash: string) {

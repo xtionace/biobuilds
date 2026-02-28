@@ -9,6 +9,7 @@ const navLinks = [
   { label: "Why Rice Husks", href: "/#why-rice" },
   { label: "Courses", href: "/learn" },
   { label: "About", href: "/#about" },
+  { label: "Contact", href: "/#contact" },
 ] as const
 
 const courseLinks = [

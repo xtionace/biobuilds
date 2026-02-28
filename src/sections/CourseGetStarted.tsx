@@ -15,7 +15,7 @@ export function CourseGetStarted() {
         </p>
         <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center">
           <Button size="lg" asChild>
-            <a href="mailto:sales@biobuildsystems.com">Contact Us for Updates</a>
+            <a href="/#contact">Contact Us for Updates</a>
           </Button>
           <Button
             variant="outline"

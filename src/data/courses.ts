@@ -41,13 +41,22 @@ const buildingModules: Module[] = [
     id: "b-module-1",
     moduleNumber: 1,
     title: "Bamboo as a Building Material",
+    title_ceb: "Kawayan isip Materyales sa Pagtukod",
     description:
       "Understand bamboo's structural properties, species selection, treatment, and quality grading for construction use.",
+    description_ceb:
+      "Sabta ang mga structural properties sa kawayan, pagpili og species, pagtambal, ug quality grading para sa konstruksyon.",
     topics: [
       "Bamboo structural properties and strengths",
       "Key design principles for bamboo structures",
       "Species selection for builders",
       "Treatment and preservation techniques",
+    ],
+    topics_ceb: [
+      "Structural properties ug kusog sa kawayan",
+      "Mga importanteng prinsipyo sa disenyo alang sa kawayan nga istruktura",
+      "Pagpili og species alang sa mga magtutukod",
+      "Mga teknik sa pagtambal ug pagpreserba",
     ],
     duration: "~1.5 hours",
     difficulty: "Beginner",
@@ -58,13 +67,22 @@ const buildingModules: Module[] = [
     id: "b-module-2",
     moduleNumber: 2,
     title: "Bamboo Structural Systems",
+    title_ceb: "Mga Structural System sa Kawayan",
     description:
       "Master post-and-beam construction, joinery techniques, load paths, and roof framing for bamboo buildings.",
+    description_ceb:
+      "Kabisado ang post-and-beam construction, mga teknik sa joinery, load paths, ug roof framing alang sa mga gambalay nga kawayan.",
     topics: [
       "Post-and-beam structural systems",
       "Bamboo joinery techniques",
       "Load paths and bracing",
       "Roof framing for typhoon zones",
+    ],
+    topics_ceb: [
+      "Post-and-beam structural systems",
+      "Mga teknik sa joinery sa kawayan",
+      "Load paths ug bracing",
+      "Roof framing para sa mga lugar nga may bagyo",
     ],
     duration: "~2 hours",
     difficulty: "Intermediate",
@@ -75,13 +93,22 @@ const buildingModules: Module[] = [
     id: "b-module-3",
     moduleNumber: 3,
     title: "Ricecrete & Ecocrete",
+    title_ceb: "Ricecrete ug Ecocrete",
     description:
       "Learn the science of rice husk concrete — mix design, material properties, curing, and performance testing.",
+    description_ceb:
+      "Tun-i ang siyensiya sa rice husk concrete — mix design, mga properties sa materyales, curing, ug performance testing.",
     topics: [
       "Ricecrete and limecrete fundamentals",
       "Cast-in-place building system",
       "Mix design and testing",
       "Curing and finishing techniques",
+    ],
+    topics_ceb: [
+      "Mga pundasyon sa ricecrete ug limecrete",
+      "Cast-in-place nga sistema sa pagtukod",
+      "Mix design ug pagsulti",
+      "Mga teknik sa curing ug finishing",
     ],
     duration: "~2 hours",
     difficulty: "Intermediate",
@@ -92,13 +119,22 @@ const buildingModules: Module[] = [
     id: "b-module-4",
     moduleNumber: 4,
     title: "Formwork & Wall Systems",
+    title_ceb: "Formwork ug mga Sistema sa Bungbong",
     description:
       "Design and build formwork for ricecrete walls including door and window openings and reinforcement.",
+    description_ceb:
+      "Mag-disenyo ug magtukod og formwork alang sa ricecrete walls lakip ang mga agianan sa pultahan ug bintana ug reinforcement.",
     topics: [
       "Formwork design principles",
       "Wall openings, bucks, and lintels",
       "Reinforcement techniques",
       "Cast-in-place construction sequence",
+    ],
+    topics_ceb: [
+      "Mga prinsipyo sa disenyo sa formwork",
+      "Mga agianan sa bungbong, bucks, ug lintels",
+      "Mga teknik sa reinforcement",
+      "Sunod-sunod nga paagi sa cast-in-place construction",
     ],
     duration: "~2.5 hours",
     difficulty: "Intermediate",
@@ -109,13 +145,22 @@ const buildingModules: Module[] = [
     id: "b-module-5",
     moduleNumber: 5,
     title: "Foundations & Hybrid Systems",
+    title_ceb: "Mga Pundasyon ug Hybrid Systems",
     description:
       "Foundation options for bamboo structures and how bamboo frames integrate with ricecrete infill walls.",
+    description_ceb:
+      "Mga kapilian sa pundasyon alang sa kawayan nga istruktura ug kung unsaon pag-integrate sa kawayan frames sa ricecrete infill walls.",
     topics: [
       "Foundation systems for bamboo buildings",
       "Bamboo-to-concrete connections",
       "Hybrid bamboo-ricecrete wall systems",
       "Floor systems and utilities integration",
+    ],
+    topics_ceb: [
+      "Mga sistema sa pundasyon alang sa kawayan nga gambalay",
+      "Mga koneksyon sa kawayan-ngadto-sa-konkreto",
+      "Hybrid nga kawayan-ricecrete wall systems",
+      "Mga sistema sa salog ug utilities integration",
     ],
     duration: "~2 hours",
     difficulty: "Intermediate",
@@ -126,12 +171,20 @@ const buildingModules: Module[] = [
     id: "b-module-6",
     moduleNumber: 6,
     title: "Case Studies & Project Planning",
+    title_ceb: "Mga Case Study ug Pagplano sa Proyekto",
     description:
       "Explore real-world bamboo and ricecrete buildings and plan your own first build.",
+    description_ceb:
+      "Susiha ang tinuod nga mga gambalay nga kawayan ug ricecrete ug planoha ang imong unang pagtukod.",
     topics: [
       "Ricecrete family home case study",
       "Grid-shell pavilion case study",
       "Planning your first project",
+    ],
+    topics_ceb: [
+      "Case study sa ricecrete family home",
+      "Case study sa grid-shell pavilion",
+      "Pagplano sa imong unang proyekto",
     ],
     duration: "~1 hour",
     difficulty: "All Levels",
@@ -144,9 +197,13 @@ export const buildingCourse: Course = {
   id: "course-building",
   slug: "building",
   title: "Building with Bamboo & Ecocrete",
+  title_ceb: "Pagtukod gamit ang Kawayan ug Ecocrete",
   subtitle: "Material science, structural systems & construction techniques",
+  subtitle_ceb: "Material science, structural systems ug mga teknik sa konstruksyon",
   description:
     "Learn the fundamentals of bamboo and ricecrete construction — from material properties and treatment to structural systems, formwork, and real-world case studies. No software required. Designed for builders, architects, and anyone interested in sustainable construction.",
+  description_ceb:
+    "Tun-i ang mga pundasyon sa konstruksyon gamit ang kawayan ug ricecrete — gikan sa mga properties sa materyales ug pagtambal hangtod sa structural systems, formwork, ug tinuod nga mga case study. Walay software nga gikinahanglan. Gidisenyo alang sa mga magtutukod, arkitekto, ug bisan kinsa nga interesado sa sustainable construction.",
   icon: Hammer,
   modules: buildingModules,
   estimatedHours: 11,

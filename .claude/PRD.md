@@ -127,14 +127,21 @@ Key patterns from HempBlockUSA that BioBuilds should adopt:
 - Vision for sustainable Philippine construction
 - "Why we use rice, not hemp" — brief explanation (hemp is illegal in PH; rice husks are abundant, local, and equally effective as a natural fiber aggregate)
 
-#### 6. Navigation
+#### 6. Contact Section
+- Phone number(s)
+- Email: sales@biobuildsystems.com
+- Social media links (Facebook, Instagram)
+- Office/factory location
+- Simple CTA: "Get in touch for pricing and availability"
+- No form in MVP — just direct contact info
+
+#### 7. Navigation
 - **Header**: Logo + nav links (sticky on scroll)
-  - Links: Home, Benefits, Product, Why Rice Husks, About
-- **Footer**: Full nav links, social media, contact info (phone, email, location), copyright
-  - Contact info lives in the footer — no dedicated Contact section in MVP
+  - Links: Home, Benefits, Product, Why Rice Husks, About, Contact
+- **Footer**: Full nav links, social media, contact info, copyright
 
 ### Out of Scope (Future Enhancements)
-- Dedicated Contact section with contact form
+- Contact form with file uploads
 - Materials estimator / pricing calculator
 - Technical data sheet PDF downloads
 - Blog / news section
@@ -171,9 +178,10 @@ Key patterns from HempBlockUSA that BioBuilds should adopt:
 |---------|----------------|-----|
 | Hero | Headline + value prop + fire test video background | Contact Us / Learn More |
 | Benefits | 6-8 icon cards with brief descriptions | See Our Product |
-| Product | Specs, materials, use cases, photos | Contact for Pricing (mailto) |
+| Product | Specs, materials, use cases, photos | Contact for Pricing |
 | Why Rice Husks | PH rice stats, comparison table, environmental impact | Learn More |
-| About | Company story, team, mission | Get In Touch (mailto) |
+| About | Company story, team, mission | Contact Us |
+| Contact | Phone, email, social, location | Direct contact info |
 
 ---
 
@@ -260,9 +268,10 @@ biobuildsystems.com (Single Page)
 ├── #benefits      — Benefits Grid
 ├── #product       — The Product (Eco Blocks)
 ├── #why-rice      — Why Rice Husks?
-└── #about         — About BioBuilds
+├── #about         — About BioBuilds
+└── #contact       — Contact / Get in Touch
 
-Fixed Header: Logo + Nav (Home | Benefits | Product | Why Rice Husks | About)
+Fixed Header: Logo + Nav (Home | Benefits | Product | Why Rice Husks | About | Contact)
 Footer: Full nav + social + contact info + copyright
 ```
 
@@ -283,7 +292,8 @@ biobuilds/
 │   │   ├── Benefits.tsx
 │   │   ├── Product.tsx
 │   │   ├── WhyRice.tsx
-│   │   └── About.tsx
+│   │   ├── About.tsx
+│   │   └── Contact.tsx
 │   ├── assets/               # Images, icons, static files
 │   ├── lib/                  # Utility functions (cn helper, etc.)
 │   ├── hooks/                # Custom React hooks (if needed)
@@ -332,7 +342,7 @@ Apply the BioBuilds brand identity and visual mood across the site before buildi
 - [ ] Product section with specs and placeholder images
 - [ ] Why Rice Husks section with comparison table
 - [ ] About section with company story
-- ~~Contact section with info~~ — Removed; contact info lives in footer. Contact form deferred to post-MVP.
+- [x] Contact section with info (contact info cards only — form deferred to post-MVP)
 
 ### Phase 3: Polish & Launch
 - [ ] Replace placeholder images with real product photos
@@ -479,27 +489,40 @@ Add Cebuano (Bisaya) language support to the **Building with Bamboo & Ecocrete**
 3. A **language switcher** is always visible in the course UI (e.g., a toggle or dropdown in the course header/sidebar area) so the user can change their preference at any time without re-triggering the popup
 4. Switching language re-renders all lesson content in the selected language immediately (client-side, no reload needed)
 
-**Data Architecture:**
-- [ ] **Define bilingual content model** — Extend `LessonContent` to support localized text. Options: (a) parallel `text_ceb` / `items_ceb` fields alongside existing English fields, or (b) a `translations` map keyed by locale (`{ en: "...", ceb: "..." }`). Choose the approach that keeps lesson data files readable and easy to author.
-- [ ] **Add `CourseLanguage` type** — `"en" | "ceb"` union type in `src/types/course.ts`
-- [ ] **Create language context** — `useCourseLanguage` hook + React Context that provides the current language and a setter, scoped per course. Reads/writes `localStorage` key like `biobuilds-lang-building`.
-- [ ] **Update `LessonRenderer`** — Consume language context and render the correct localized text for each content block. Fall back to English if a Cebuano translation is missing for a given block.
+**Data Architecture:** ✅ COMPLETE
+- [x] **Define bilingual content model** — Extended `LessonContent` with parallel `_ceb` suffix fields: `text_ceb`, `items_ceb`, `title_ceb`, `caption_ceb`, `alt_ceb`. Every Cebuano field is optional so the Design course needs zero changes.
+- [x] **Add `CourseLanguage` type** — `"en" | "ceb"` union type in `src/types/course.ts`
+- [x] **Create language context** — `LanguageContext` in `src/lib/language-context.ts`, `LanguageProvider` in `src/components/LanguageProvider.tsx`, `useCourseLanguage` hook in `src/hooks/useCourseLanguage.ts`. Reads/writes `localStorage` keys `biobuilds-lang-{courseSlug}` and `biobuilds-lang-{courseSlug}-chosen`.
+- [x] **Update `LessonRenderer`** — Consumes `LanguageContext` directly (with `?? "en"` fallback so it works outside a provider). `getText()` and `getItems()` helpers resolve `_ceb` fields when language is Cebuano.
+- [x] **Create UI string translation system** — `src/data/i18n/en/ui-strings.ts`, `src/data/i18n/ceb/ui-strings.ts`, `src/data/i18n/index.ts` with `t(key, lang)` helper function.
 
-**UI Components:**
-- [ ] **Language selection dialog** — Modal/dialog shown on first visit to the Building course. Two large buttons with flag/icon identifiers: "English" and "Cebuano (Bisaya)". Dismissible only by choosing a language (no close button). Accessible: focus trap, keyboard navigable, screen reader labels.
-- [ ] **Language switcher** — Compact toggle or dropdown visible on all Building course pages (course landing, module overview, lesson pages). Placement: near the course header or breadcrumb area. Shows current language and allows instant switch. Does NOT appear on the Design course or marketing pages (English-only for now).
+**UI Components:** ✅ COMPLETE
+- [x] **Language selection dialog** — `src/components/LanguageDialog.tsx`. Modal shown on first visit to Building course via `CoursePage`. Two large buttons with flag emojis: "English 🇺🇸" and "Cebuano (Bisaya) 🇵🇭". Cannot be dismissed without choosing (no close button, `onPointerDownOutside` and `onEscapeKeyDown` prevented). Uses shadcn `Dialog` primitive.
+- [x] **Language switcher** — `src/components/LanguageSwitcher.tsx`. Compact `EN | CEB` toggle with globe icon. Visible in breadcrumb area on all building course pages (CoursePage, ModuleOverviewPage, LessonPage). Does NOT appear on Design course or marketing pages.
 
-**Content Translation:**
-- [ ] **Translate Building course lesson content to Cebuano** — All 6 modules, all lessons. This includes: headings, paragraphs, list items, tips, warnings, step instructions, image captions, and overview text. YouTube video titles/captions remain in English (videos themselves are English).
-- [ ] **Translate course-level UI strings** — Module titles, descriptions, difficulty labels, duration labels, topic lists, and any static UI text within the course experience (e.g., "Next Lesson", "Previous Lesson", "Mark Complete", "Module Overview").
-- [ ] **Quality review** — Cebuano translations should be natural and conversational, not machine-translated. Use construction terminology familiar to Visayan builders. Technical terms (e.g., "ricecrete", "formwork") can remain in English where no common Cebuano equivalent exists.
+**Page Integration:** ✅ COMPLETE
+- [x] **CoursePage** — Wrapped with `LanguageProvider` when `courseSlug === "building"`. Shows `LanguageDialog` and `LanguageSwitcher`. Course title, description, module cards, badges, and cross-promotion all translated.
+- [x] **ModuleOverviewPage** — Wrapped with `LanguageProvider`. Shows `LanguageSwitcher`. Module title, description, lesson titles, difficulty labels, navigation all translated.
+- [x] **LessonPage** — Wrapped with `LanguageProvider`. Shows `LanguageSwitcher`. Lesson title, sidebar, breadcrumbs, buttons, badges all translated.
+- [x] **Course metadata** — `src/data/courses.ts` building modules and course object have `title_ceb`, `description_ceb`, `topics_ceb`, `subtitle_ceb`.
+
+**Content Translation:** 🔲 IN PROGRESS
+- [ ] **Translate Building course lesson content to Cebuano** — All 6 modules, ~684 content blocks. Split into 6 separate plans (one per module):
+  - [ ] Module 1: Bamboo as a Building Material (6 lessons, ~127 blocks) — `.agents/plans/cebuano-module-1.md`
+  - [ ] Module 2: Bamboo Structural Systems (6 lessons, ~136 blocks) — `.agents/plans/cebuano-module-2.md`
+  - [ ] Module 3: Ricecrete & Ecocrete (6 lessons, ~143 blocks) — `.agents/plans/cebuano-module-3.md`
+  - [ ] Module 4: Formwork & Wall Systems (6 lessons, ~118 blocks) — `.agents/plans/cebuano-module-4.md`
+  - [ ] Module 5: Foundations & Hybrid Systems (6 lessons, ~129 blocks) — `.agents/plans/cebuano-module-5.md`
+  - [ ] Module 6: Case Studies & Project Planning (3 lessons, ~27 blocks) — `.agents/plans/cebuano-module-6.md`
+- [x] **Translate course-level UI strings** — Complete. `src/data/i18n/ceb/ui-strings.ts` covers all buttons, badges, labels, breadcrumbs.
+- [ ] **Quality review** — AI-generated Cebuano translations will need native speaker review before launch.
 
 **Scope Boundaries:**
 - **Building course only** — The Design course remains English-only (software tool UIs are in English, so teaching in Cebuano would create confusion)
 - **Marketing/home page NOT translated** — Only course lesson content and course UI strings
-- **No server-side i18n framework** — Keep it simple with React context + localized data fields. This is a two-language, one-course feature, not a full i18n system.
+- **No server-side i18n framework** — Uses React context + `_ceb` data fields. Two-language, one-course feature.
 
-**Status**: Not started
+**Status**: Infrastructure complete. Content translation plans created, awaiting execution (6 separate plans, one per module).
 
 ---
 
@@ -521,7 +544,7 @@ Add Cebuano (Bisaya) language support to the **Building with Bamboo & Ecocrete**
 ## 13. Future Considerations
 
 ### Post-MVP Enhancements
-- **Contact section & form** — Dedicated Contact section with lead capture form, project details, and file upload (like HempBlockUSA)
+- **Contact form** — Lead capture form with project details and file upload (like HempBlockUSA). Contact section already exists with info cards; form to be added later.
 - **Pricing page** — Indicative pricing table with "contact for exact quote"
 - **Services page** — As BioBuilds expands to offer construction support
 - **Gallery page** — Dedicated photo gallery of projects, production, materials

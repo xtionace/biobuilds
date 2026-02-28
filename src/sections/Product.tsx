@@ -259,7 +259,7 @@ export function Product() {
       {/* Block 6 — CTA */}
       <div className="mt-12 text-center">
         <Button size="lg" asChild>
-          <a href="mailto:sales@biobuildsystems.com">Contact for Pricing</a>
+          <a href="#contact">Contact for Pricing</a>
         </Button>
       </div>
     </Section>

@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useState, useContext } from "react"
 import { useParams, useNavigate, Link } from "react-router-dom"
 import { usePageTitle } from "@/hooks/usePageTitle"
 import {
@@ -11,7 +11,7 @@ import {
   ChevronsUpDown,
   List,
 } from "lucide-react"
-import type { Module } from "@/types/course"
+import type { Module, CourseLanguage } from "@/types/course"
 import {
   getCourseBySlug,
   getModuleInCourse,
@@ -32,12 +32,17 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet"
 import { cn } from "@/lib/utils"
+import { LanguageProvider } from "@/components/LanguageProvider"
+import { LanguageSwitcher } from "@/components/LanguageSwitcher"
+import { LanguageContext } from "@/lib/language-context"
+import { t } from "@/data/i18n"
 
 interface LessonListProps {
   module: Module
   currentLessonId: string
   isLessonComplete: (moduleId: string, lessonId: string) => boolean
   onNavigate: (lessonId: string) => void
+  lang: CourseLanguage
 }
 
 function LessonList({
@@ -45,12 +50,14 @@ function LessonList({
   currentLessonId,
   isLessonComplete,
   onNavigate,
+  lang,
 }: LessonListProps) {
   return (
     <div className="space-y-1">
       {module.lessons.map((l, index) => {
         const isCurrent = l.id === currentLessonId
         const isDone = isLessonComplete(module.id, l.id)
+        const title = lang === "ceb" && l.title_ceb ? l.title_ceb : l.title
         return (
           <button
             key={l.id}
@@ -74,7 +81,7 @@ function LessonList({
             )}
             <div className="min-w-0 flex-1">
               <div className="text-sm font-medium leading-snug">
-                {index + 1}. {l.title}
+                {index + 1}. {title}
               </div>
               <div className="mt-0.5 flex items-center gap-1 text-xs text-muted-foreground">
                 <Clock className="size-3" />
@@ -88,7 +95,7 @@ function LessonList({
   )
 }
 
-export function LessonPage() {
+function LessonPageContent() {
   const { courseSlug, moduleId, lessonId } = useParams<{
     courseSlug: string
     moduleId: string
@@ -99,6 +106,9 @@ export function LessonPage() {
     courseSlug ?? "",
   )
   const [sidebarOpen, setSidebarOpen] = useState(false)
+  const isBuilding = courseSlug === "building"
+  const langCtx = useContext(LanguageContext)
+  const lang: CourseLanguage = langCtx?.language ?? "en"
 
   const course = courseSlug ? getCourseBySlug(courseSlug) : undefined
   const module =
@@ -122,8 +132,8 @@ export function LessonPage() {
   if (!course || !module || !lesson || !courseSlug || !moduleId || !lessonId) {
     return (
       <div className="flex min-h-[50vh] flex-col items-center justify-center gap-4 p-8">
-        <h1 className="text-2xl font-bold">Lesson not found</h1>
-        <Button onClick={() => navigate("/learn")}>Back to Courses</Button>
+        <h1 className="text-2xl font-bold">{t("lessonNotFound", lang)}</h1>
+        <Button onClick={() => navigate("/learn")}>{t("backToCourses", lang)}</Button>
       </div>
     )
   }
@@ -141,32 +151,36 @@ export function LessonPage() {
     setSidebarOpen(false)
   }
 
+  const courseTitle = lang === "ceb" && course.title_ceb ? course.title_ceb : course.title
+  const lessonTitle = lang === "ceb" && lesson.title_ceb ? lesson.title_ceb : lesson.title
+
   return (
     <>
       {/* Breadcrumb */}
       <div className="border-b bg-muted/50 px-4 py-3 md:px-8">
         <div className="mx-auto flex max-w-6xl items-center gap-2 text-sm text-muted-foreground">
           <Link to="/learn" className="hover:text-foreground">
-            Courses
+            {t("courses", lang)}
           </Link>
           <span>/</span>
           <Link
             to={`/learn/${courseSlug}`}
             className="hover:text-foreground"
           >
-            {course.title}
+            {courseTitle}
           </Link>
           <span>/</span>
           <Link
             to={`/learn/${courseSlug}/module/${moduleId}`}
             className="hover:text-foreground"
           >
-            Module {module.moduleNumber}
+            {t("moduleLabel", lang)} {module.moduleNumber}
           </Link>
           <span>/</span>
           <span className="font-medium text-foreground">
-            Lesson {currentIndex + 1}
+            {t("lessonLabel", lang)} {currentIndex + 1}
           </span>
+          {isBuilding && <LanguageSwitcher className="ml-auto" />}
         </div>
       </div>
 
@@ -192,11 +206,14 @@ export function LessonPage() {
                   className="w-full appearance-none rounded-md border bg-background py-1.5 pl-3 pr-8 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-primary"
                   aria-label="Jump to module"
                 >
-                  {course.modules.map((m) => (
-                    <option key={m.id} value={m.id}>
-                      M{m.moduleNumber}: {m.title}
-                    </option>
-                  ))}
+                  {course.modules.map((m) => {
+                    const mTitle = lang === "ceb" && m.title_ceb ? m.title_ceb : m.title
+                    return (
+                      <option key={m.id} value={m.id}>
+                        M{m.moduleNumber}: {mTitle}
+                      </option>
+                    )
+                  })}
                 </select>
                 <ChevronsUpDown className="pointer-events-none absolute right-2 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
               </div>
@@ -205,6 +222,7 @@ export function LessonPage() {
                 currentLessonId={lessonId}
                 isLessonComplete={isLessonComplete}
                 onNavigate={handleNavigateLesson}
+                lang={lang}
               />
             </div>
           </aside>
@@ -215,7 +233,7 @@ export function LessonPage() {
             <div className="mb-8">
               <div className="mb-3 flex flex-wrap items-center gap-2">
                 <Badge variant="secondary">
-                  Lesson {currentIndex + 1} of {module.lessons.length}
+                  {t("lessonLabel", lang)} {currentIndex + 1} {t("of", lang)} {module.lessons.length}
                 </Badge>
                 <span className="flex items-center gap-1 text-sm text-muted-foreground">
                   <Clock className="size-4" />
@@ -224,12 +242,12 @@ export function LessonPage() {
                 {isComplete && (
                   <Badge className="bg-green-100 text-green-800">
                     <Check className="mr-1 size-3" />
-                    Completed
+                    {t("completed", lang)}
                   </Badge>
                 )}
               </div>
               <h1 className="text-3xl font-bold tracking-tight md:text-4xl">
-                {lesson.title}
+                {lessonTitle}
               </h1>
             </div>
 
@@ -251,7 +269,7 @@ export function LessonPage() {
                     }
                   >
                     <ArrowLeft className="mr-2 size-4" />
-                    Previous
+                    {t("previous", lang)}
                   </Button>
                 )}
                 {nextLesson && (
@@ -263,7 +281,7 @@ export function LessonPage() {
                       )
                     }
                   >
-                    Next
+                    {t("next", lang)}
                     <ArrowRight className="ml-2 size-4" />
                   </Button>
                 )}
@@ -277,10 +295,10 @@ export function LessonPage() {
                 {isComplete ? (
                   <>
                     <Check className="mr-2 size-4" />
-                    Completed
+                    {t("completed", lang)}
                   </>
                 ) : (
-                  "Mark as Complete"
+                  t("markAsComplete", lang)
                 )}
               </Button>
             </div>
@@ -297,12 +315,12 @@ export function LessonPage() {
             className="fixed bottom-6 right-4 z-40 shadow-lg lg:hidden"
           >
             <List className="mr-2 size-4" />
-            Lessons
+            {t("lessonsLabel", lang)}
           </Button>
         </SheetTrigger>
         <SheetContent side="left" className="w-72">
           <SheetHeader>
-            <SheetTitle>Module {module.moduleNumber} Lessons</SheetTitle>
+            <SheetTitle>{t("moduleLabel", lang)} {module.moduleNumber} {t("lessonsLabel", lang)}</SheetTitle>
           </SheetHeader>
           {/* Mobile module quick-jump */}
           <div className="relative mt-4">
@@ -322,11 +340,14 @@ export function LessonPage() {
               className="w-full appearance-none rounded-md border bg-background py-1.5 pl-3 pr-8 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-primary"
               aria-label="Jump to module"
             >
-              {course.modules.map((m) => (
-                <option key={m.id} value={m.id}>
-                  M{m.moduleNumber}: {m.title}
-                </option>
-              ))}
+              {course.modules.map((m) => {
+                const mTitle = lang === "ceb" && m.title_ceb ? m.title_ceb : m.title
+                return (
+                  <option key={m.id} value={m.id}>
+                    M{m.moduleNumber}: {mTitle}
+                  </option>
+                )
+              })}
             </select>
             <ChevronsUpDown className="pointer-events-none absolute right-2 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
           </div>
@@ -336,10 +357,25 @@ export function LessonPage() {
               currentLessonId={lessonId}
               isLessonComplete={isLessonComplete}
               onNavigate={handleNavigateLesson}
+              lang={lang}
             />
           </div>
         </SheetContent>
       </Sheet>
     </>
   )
+}
+
+export function LessonPage() {
+  const { courseSlug } = useParams<{ courseSlug: string }>()
+
+  if (courseSlug === "building") {
+    return (
+      <LanguageProvider courseSlug="building">
+        <LessonPageContent />
+      </LanguageProvider>
+    )
+  }
+
+  return <LessonPageContent />
 }
