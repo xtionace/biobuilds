@@ -86,7 +86,7 @@ export function About() {
       {/* Block 4 — CTA */}
       <div className="mt-12 text-center">
         <Button size="lg" asChild>
-          <a href="#contact">Get In Touch</a>
+          <a href="mailto:sales@biobuildsystems.com">Get In Touch</a>
         </Button>
       </div>
     </Section>

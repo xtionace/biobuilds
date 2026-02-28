@@ -127,21 +127,14 @@ Key patterns from HempBlockUSA that BioBuilds should adopt:
 - Vision for sustainable Philippine construction
 - "Why we use rice, not hemp" — brief explanation (hemp is illegal in PH; rice husks are abundant, local, and equally effective as a natural fiber aggregate)
 
-#### 6. Contact Section
-- Phone number(s)
-- Email: sales@biobuildsystems.com
-- Social media links (Facebook, Instagram)
-- Office/factory location
-- Simple CTA: "Get in touch for pricing and availability"
-- No form in MVP — just direct contact info
-
-#### 7. Navigation
+#### 6. Navigation
 - **Header**: Logo + nav links (sticky on scroll)
-  - Links: Home, Benefits, Product, Why Rice Husks, About, Contact
-- **Footer**: Full nav links, social media, contact info, copyright
+  - Links: Home, Benefits, Product, Why Rice Husks, About
+- **Footer**: Full nav links, social media, contact info (phone, email, location), copyright
+  - Contact info lives in the footer — no dedicated Contact section in MVP
 
 ### Out of Scope (Future Enhancements)
-- Contact form with file uploads
+- Dedicated Contact section with contact form
 - Materials estimator / pricing calculator
 - Technical data sheet PDF downloads
 - Blog / news section
@@ -178,10 +171,9 @@ Key patterns from HempBlockUSA that BioBuilds should adopt:
 |---------|----------------|-----|
 | Hero | Headline + value prop + fire test video background | Contact Us / Learn More |
 | Benefits | 6-8 icon cards with brief descriptions | See Our Product |
-| Product | Specs, materials, use cases, photos | Contact for Pricing |
+| Product | Specs, materials, use cases, photos | Contact for Pricing (mailto) |
 | Why Rice Husks | PH rice stats, comparison table, environmental impact | Learn More |
-| About | Company story, team, mission | Contact Us |
-| Contact | Phone, email, social, location | Direct contact info |
+| About | Company story, team, mission | Get In Touch (mailto) |
 
 ---
 
@@ -268,10 +260,9 @@ biobuildsystems.com (Single Page)
 ├── #benefits      — Benefits Grid
 ├── #product       — The Product (Eco Blocks)
 ├── #why-rice      — Why Rice Husks?
-├── #about         — About BioBuilds
-└── #contact       — Contact / Get in Touch
+└── #about         — About BioBuilds
 
-Fixed Header: Logo + Nav (Home | Benefits | Product | Why Rice Husks | About | Contact)
+Fixed Header: Logo + Nav (Home | Benefits | Product | Why Rice Husks | About)
 Footer: Full nav + social + contact info + copyright
 ```
 
@@ -292,8 +283,7 @@ biobuilds/
 │   │   ├── Benefits.tsx
 │   │   ├── Product.tsx
 │   │   ├── WhyRice.tsx
-│   │   ├── About.tsx
-│   │   └── Contact.tsx
+│   │   └── About.tsx
 │   ├── assets/               # Images, icons, static files
 │   ├── lib/                  # Utility functions (cn helper, etc.)
 │   ├── hooks/                # Custom React hooks (if needed)
@@ -342,7 +332,7 @@ Apply the BioBuilds brand identity and visual mood across the site before buildi
 - [ ] Product section with specs and placeholder images
 - [ ] Why Rice Husks section with comparison table
 - [ ] About section with company story
-- [ ] Contact section with info
+- ~~Contact section with info~~ — Removed; contact info lives in footer. Contact form deferred to post-MVP.
 
 ### Phase 3: Polish & Launch
 - [ ] Replace placeholder images with real product photos
@@ -479,6 +469,38 @@ A digital design workflow course — SketchUp, Blender, FreeCAD for modeling and
 
 **Status**: Planning complete, awaiting content mapping review and implementation
 
+### Phase 6: Cebuano Language Support for Building Course
+
+Add Cebuano (Bisaya) language support to the **Building with Bamboo & Ecocrete** course. The Philippines' second-most-spoken native language, Cebuano is the primary dialect for much of the Visayas and Mindanao — key regions for rice farming and sustainable construction adoption. Offering lessons in Cebuano removes a major accessibility barrier for builders and tradespeople who are more comfortable in their native dialect than in English.
+
+**User Flow:**
+1. When a user first enters the Building course (any page under `/learn/building`), a **language selection dialog** appears: "Choose your language / Pilia ang imong pinulongan" with two options: **English** and **Cebuano (Bisaya)**
+2. The selection is persisted to `localStorage` (per course) so the dialog only appears once
+3. A **language switcher** is always visible in the course UI (e.g., a toggle or dropdown in the course header/sidebar area) so the user can change their preference at any time without re-triggering the popup
+4. Switching language re-renders all lesson content in the selected language immediately (client-side, no reload needed)
+
+**Data Architecture:**
+- [ ] **Define bilingual content model** — Extend `LessonContent` to support localized text. Options: (a) parallel `text_ceb` / `items_ceb` fields alongside existing English fields, or (b) a `translations` map keyed by locale (`{ en: "...", ceb: "..." }`). Choose the approach that keeps lesson data files readable and easy to author.
+- [ ] **Add `CourseLanguage` type** — `"en" | "ceb"` union type in `src/types/course.ts`
+- [ ] **Create language context** — `useCourseLanguage` hook + React Context that provides the current language and a setter, scoped per course. Reads/writes `localStorage` key like `biobuilds-lang-building`.
+- [ ] **Update `LessonRenderer`** — Consume language context and render the correct localized text for each content block. Fall back to English if a Cebuano translation is missing for a given block.
+
+**UI Components:**
+- [ ] **Language selection dialog** — Modal/dialog shown on first visit to the Building course. Two large buttons with flag/icon identifiers: "English" and "Cebuano (Bisaya)". Dismissible only by choosing a language (no close button). Accessible: focus trap, keyboard navigable, screen reader labels.
+- [ ] **Language switcher** — Compact toggle or dropdown visible on all Building course pages (course landing, module overview, lesson pages). Placement: near the course header or breadcrumb area. Shows current language and allows instant switch. Does NOT appear on the Design course or marketing pages (English-only for now).
+
+**Content Translation:**
+- [ ] **Translate Building course lesson content to Cebuano** — All 6 modules, all lessons. This includes: headings, paragraphs, list items, tips, warnings, step instructions, image captions, and overview text. YouTube video titles/captions remain in English (videos themselves are English).
+- [ ] **Translate course-level UI strings** — Module titles, descriptions, difficulty labels, duration labels, topic lists, and any static UI text within the course experience (e.g., "Next Lesson", "Previous Lesson", "Mark Complete", "Module Overview").
+- [ ] **Quality review** — Cebuano translations should be natural and conversational, not machine-translated. Use construction terminology familiar to Visayan builders. Technical terms (e.g., "ricecrete", "formwork") can remain in English where no common Cebuano equivalent exists.
+
+**Scope Boundaries:**
+- **Building course only** — The Design course remains English-only (software tool UIs are in English, so teaching in Cebuano would create confusion)
+- **Marketing/home page NOT translated** — Only course lesson content and course UI strings
+- **No server-side i18n framework** — Keep it simple with React context + localized data fields. This is a two-language, one-course feature, not a full i18n system.
+
+**Status**: Not started
+
 ---
 
 ## 12. Success Criteria
@@ -499,7 +521,7 @@ A digital design workflow course — SketchUp, Blender, FreeCAD for modeling and
 ## 13. Future Considerations
 
 ### Post-MVP Enhancements
-- **Contact form** — Lead capture with project details and file upload (like HempBlockUSA)
+- **Contact section & form** — Dedicated Contact section with lead capture form, project details, and file upload (like HempBlockUSA)
 - **Pricing page** — Indicative pricing table with "contact for exact quote"
 - **Services page** — As BioBuilds expands to offer construction support
 - **Gallery page** — Dedicated photo gallery of projects, production, materials
