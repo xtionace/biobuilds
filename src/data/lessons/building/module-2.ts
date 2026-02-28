@@ -7,6 +7,7 @@ const existingLessons: Lesson[] = [
   {
     id: "b-lesson-1",
     title: "Bamboo Structural Systems Deep Dive",
+    title_ceb: "Lawom nga Pagtuon sa mga Structural System sa Kawayan",
     duration: "12 min",
     content: [
       {
@@ -17,19 +18,28 @@ const existingLessons: Lesson[] = [
           "Learn the four main connection types for bamboo construction",
           "Apply bracing principles for typhoon-resistant frames",
         ],
+        items_ceb: [
+          "Itandi ang post-and-beam, grid-shell, ug hybrid nga structural systems",
+          "Sabta ang mga kinahanglanon sa pundasyon para sa mga bilding nga kawayan",
+          "Tun-i ang upat ka nag-unang tipo sa connection para sa konstruksyon sa kawayan",
+          "Gamita ang mga prinsipyo sa bracing para sa mga frame nga makasukol sa bagyo",
+        ],
       },
       {
         type: "paragraph",
         text: "Before you start building with bamboo, you need to understand how bamboo structures actually stand up. This lesson covers the main structural systems used in bamboo architecture — post-and-beam, grid-shell, and hybrid frames — and how to recognize which system suits your project.",
+        text_ceb: "Sa dili pa ka magsugod og tukod gamit ang kawayan, kinahanglan nimong masabtan kung giunsa pagbarog ang mga istruktura sa kawayan. Kini nga leksyon naglakip sa mga nag-unang structural system nga gigamit sa arkitektura sa kawayan — post-and-beam, grid-shell, ug hybrid nga mga frame — ug kung unsaon pag-ila kung asa nga sistema ang angay sa imong proyekto.",
       },
       {
         type: "heading",
         level: 2,
         text: "Post-and-Beam: The Most Common System",
+        text_ceb: "Post-and-Beam: Ang Pinakatypical nga Sistema",
       },
       {
         type: "paragraph",
         text: "A post-and-beam structure uses vertical poles (posts) to carry horizontal members (beams) which in turn support the roof. It is the most common system for residential bamboo construction and the easiest to build because everything is rectilinear — straight posts, straight beams, right-angle connections.",
+        text_ceb: "Ang post-and-beam nga istruktura naggamit og vertical nga mga poste (posts) aron magdala og horizontal nga mga miyembro (beams) nga maoy mosuporta sa atop. Kini ang pinakakomun nga sistema para sa residensyal nga konstruksyon sa kawayan ug ang pinakasayon tukoron tungod kay tanan tul-id — tul-id nga mga poste, tul-id nga mga beam, ug right-angle nga mga connections.",
       },
       {
         type: "list",
@@ -40,24 +50,35 @@ const existingLessons: Lesson[] = [
           "Diagonal bracing: 45° members in each wall bay to resist lateral (wind/earthquake) loads",
           "Ridge beam: the topmost horizontal member at the roof peak",
         ],
+        items_ceb: [
+          "Posts: vertical nga mga poste sa kawayan, 80–150 mm ang diametro, gibutang sa concrete plinths",
+          "Beams: horizontal nga mga poste gikan poste ngadto sa poste, 60–100 mm ang diametro",
+          "Purlins: sekundaryo nga mga miyembro gikan beam ngadto sa beam, nagdala sa mga panel sa atop",
+          "Diagonal bracing: 45° nga mga miyembro sa matag wall bay aron mosukol sa lateral (hangin/linog) nga mga load",
+          "Ridge beam: ang pinakataas nga horizontal nga miyembro sa tumoy sa atop",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Foundations: Connecting Bamboo to the Ground",
+        text_ceb: "Mga Pundasyon: Pagkonektar sa Kawayan ngadto sa Yuta",
       },
       {
         type: "paragraph",
         text: "Bamboo must never sit directly on or in the ground — moisture causes rapid decay. Every bamboo post needs a concrete plinth or pier foundation that lifts the bamboo at least 200 mm above grade. The post is anchored to the plinth using a steel pin or threaded rod set into the concrete, with the bamboo pole's base internode filled with mortar to accept the pin.",
+        text_ceb: "Ang kawayan dili gyud angay ibutang direkta sa ibabaw o sulod sa yuta — ang basa maoy hinungdan sa paspas nga pagkadunot. Ang matag poste sa kawayan nagkinahanglan og concrete plinth o pier foundation nga mopataas sa kawayan labing menos 200 mm ibabaw sa gradeline. Ang poste gi-angkla sa plinth gamit ang steel pin o threaded rod nga gibutang sa concrete, ug ang base internode sa kawayan gipuno og mortar aron modawat sa pin.",
       },
       {
         type: "heading",
         level: 2,
         text: "Connections: Where Bamboo Structures Succeed or Fail",
+        text_ceb: "Mga Connection: Kung Asa Molampos o Mapakyas ang mga Istruktura sa Kawayan",
       },
       {
         type: "paragraph",
         text: "Unlike timber, bamboo is hollow and cannot be simply nailed or bolted at its tip without splitting. Professional bamboo connections either fill the pole ends with mortar before bolting, use external steel rings, or use traditional lashing (rattan or rope). Mastering these connection techniques is the single most important skill in bamboo construction.",
+        text_ceb: "Lahi sa kahoy, ang kawayan hollow ug dili mahimong i-lansang o i-bolt lang sa tumoy niini kay mabuak. Ang propesyonal nga mga connection sa kawayan mag-puno sa mga tumoy sa poste og mortar sa dili pa i-bolt, mogamit og external steel rings, o mogamit og tradisyonal nga lashing (uway o pisi). Ang pagkamao niining mga teknik sa connection mao ang pinakahinungdanon nga abilidad sa konstruksyon sa kawayan.",
       },
       {
         type: "list",
@@ -67,10 +88,17 @@ const existingLessons: Lesson[] = [
           "Lashed joints: rattan or rope wrapping in figure-8 or cross patterns — traditional, flexible, and effective for secondary members",
           "Steel ring connectors: fabricated metal rings that clamp around the pole — used in engineered bamboo structures",
         ],
+        items_ceb: [
+          "Fishmouth joints: saddle-shaped nga mga putol nga makapalingkod sa usa ka poste nga haom batok sa lain — nagkinahanglan og praktis gamit ang grinder o chisel",
+          "Mortar-filled bolted joints: pun-a ang internode og cement mortar, buslota, ug i-bolt — pinakalig-on nga connection para sa structural loads",
+          "Lashed joints: uway o pisi nga giputos sa figure-8 o cross patterns — tradisyonal, flexible, ug epektibo para sa sekundaryo nga mga miyembro",
+          "Steel ring connectors: pabrika nga metal nga mga singsing nga nagkumpit sa poste — gigamit sa engineered nga mga istruktura sa kawayan",
+        ],
       },
       {
         type: "tip",
         text: "For the Philippines: typhoon wind loads are the dominant design consideration for lateral bracing. Every wall bay should have at least one diagonal brace unless there are ricecrete infill walls providing sufficient shear resistance.",
+        text_ceb: "Para sa Pilipinas: ang wind loads sa bagyo mao ang nag-unang konsiderasyon sa disenyo para sa lateral bracing. Ang matag wall bay kinahanglan adunay labing menos usa ka diagonal brace gawas kung adunay ricecrete infill walls nga naghatag sa igo nga shear resistance.",
       },
     ],
   },
@@ -80,6 +108,7 @@ const placeholderLessons: Lesson[] = [
   {
     id: "b-lesson-2",
     title: "Bamboo Joinery Techniques",
+    title_ceb: "Mga Teknik sa Joinery sa Kawayan",
     duration: "18 min",
     content: [
       {
@@ -90,61 +119,82 @@ const placeholderLessons: Lesson[] = [
           "Choose the right joint type for each structural situation",
           "Understand why mortar-filled internodes are critical for bolted connections",
         ],
+        items_ceb: [
+          "Kamao sa upat ka esensyal nga tipo sa joint sa kawayan: fish-mouth, lashed, through-bolt, ug steel ring",
+          "Sundon ang step-by-step nga mga instruksyon sa paghimo sa matag joint",
+          "Pagpili sa husto nga tipo sa joint para sa matag structural nga sitwasyon",
+          "Sabta ngano kritikal ang mortar-filled nga mga internode para sa bolted connections",
+        ],
       },
       {
         type: "paragraph",
         text: "Joinery is where bamboo construction succeeds or fails. Unlike timber, you cannot simply drive a nail into bamboo — it will split instantly. Every joint must be designed to work with bamboo's hollow, cylindrical, tapered geometry. In this lesson you will learn the four essential joint types used in Philippine bamboo building: fish-mouth joints, lashed joints, through-bolt connections, and steel ring connectors.",
+        text_ceb: "Ang joinery mao ang punto kung asa molampos o mapakyas ang konstruksyon sa kawayan. Lahi sa kahoy, dili nimo mahimo nga i-lansang lang ang kawayan — mabuak dayon kini. Ang matag joint kinahanglang gidisenyo aron motrabaho sa hollow, cylindrical, ug tapered nga porma sa kawayan. Niini nga leksyon matun-an nimo ang upat ka esensyal nga tipo sa joint nga gigamit sa konstruksyon sa kawayan sa Pilipinas: fish-mouth joints, lashed joints, through-bolt connections, ug steel ring connectors.",
       },
       {
         type: "youtube",
         videoId: "pV97IVB5rbM",
         title: "Bamboo Construction: Making Fishmouth Joints",
+        title_ceb: "Konstruksyon sa Kawayan: Paghimo og Fishmouth Joints",
         caption:
           "Homesteadin' Hawai'i walks through the process of making fishmouth joints — one of the most important connection techniques in bamboo construction.",
+        caption_ceb:
+          "Gipakita ni Homesteadin' Hawai'i ang proseso sa paghimo og fishmouth joints — usa sa pinakahinungdanon nga teknik sa connection sa konstruksyon sa kawayan.",
       },
       {
         type: "heading",
         level: 2,
         text: "Fish-Mouth Joint",
+        text_ceb: "Fish-Mouth Joint",
       },
       {
         type: "paragraph",
         text: "A fish-mouth is a saddle-shaped cut at the end of one bamboo pole that allows it to sit snugly against the curved surface of another. It is the most common joint in bamboo construction — used wherever a rafter meets a beam, a brace meets a post, or any pole-to-pole connection is needed. A well-cut fish-mouth distributes load over a large contact area, reducing stress concentration.",
+        text_ceb: "Ang fish-mouth usa ka saddle-shaped nga putol sa tumoy sa usa ka poste sa kawayan nga makapalingkod niini nga haom batok sa curved nga ibabaw sa lain. Kini ang pinakakomun nga joint sa konstruksyon sa kawayan — gigamit kung asa magsugat ang rafter ug beam, ang brace ug poste, o bisan unsang pole-to-pole nga connection. Ang maayong pagkaputol nga fish-mouth nag-apod-apod sa load sa dako nga contact area, nagpamenos sa stress concentration.",
       },
       {
         type: "step",
         text: "Mark the joint: hold the incoming pole against the receiving pole and trace the curve of the receiving pole onto the end of the incoming pole using a marker or pencil.",
+        text_ceb: "Markahi ang joint: ikupot ang umaabot nga poste batok sa dawat nga poste ug i-trace ang kurba sa dawat nga poste sa tumoy sa umaabot nga poste gamit ang marker o lapis.",
       },
       {
         type: "step",
         text: "Rough-cut with an angle grinder fitted with a flap disc or a cutting disc. Remove material in passes, checking the fit frequently. Alternatively, use a wood chisel and mallet if power tools are not available — slower but gives more control.",
+        text_ceb: "Rough-cut gamit ang angle grinder nga may flap disc o cutting disc. Kuhaa ang materyal sa mga pasada, kanunay i-check ang haom. Alternatibo, gamita ang wood chisel ug mallet kung walay power tools — hinay pero mas kontrolado.",
       },
       {
         type: "step",
         text: "Fine-fit by test-fitting repeatedly and trimming high spots. The goal is full contact across at least 60% of the saddle surface. Use coarse sandpaper wrapped around a scrap pole of the same diameter for final shaping.",
+        text_ceb: "Fine-fit pinaagi sa balik-balik nga pag-test-fit ug pag-trim sa taas nga mga punto. Ang tumong mao ang tibuok contact sa labing menos 60% sa saddle surface. Gamita ang baga nga sandpaper nga giputos sa scrap pole nga pareho og diametro para sa katapusang pag-porma.",
       },
       {
         type: "image",
         src: "/images/lessons/building/b-m2/bamboo-joint-types.jpg",
         alt: "Bolted bamboo building joint showing through-bolt connections securing bamboo culms together with steel hardware",
+        alt_ceb: "Bolted nga joint sa bilding nga kawayan nga nagpakita sa through-bolt connections nga nagkumpit sa mga kulmo sa kawayan gamit ang steel hardware",
         caption: "Bolted bamboo joint — through-bolts with steel washers create strong, reliable connections between bamboo members (image: Building Renewable)",
+        caption_ceb: "Bolted nga joint sa kawayan — ang through-bolts nga may steel washers naghimo og lig-on ug kasaligan nga mga connection tali sa mga miyembro sa kawayan (imahe: Building Renewable)",
       },
       {
         type: "step",
         text: "Secure the joint with lashing, a through-bolt, or both. A fish-mouth alone has zero tensile resistance — it will pull apart under uplift or lateral loads unless mechanically fastened.",
+        text_ceb: "Seguruha ang joint gamit ang lashing, through-bolt, o pareho. Ang fish-mouth lang walay tensile resistance — mabungkag kini ubos sa uplift o lateral loads gawas kung gibutangan og mechanical fastener.",
       },
       {
         type: "tip",
         text: "Practice fish-mouth cuts on scrap bamboo before working on structural members. Cutting a good fish-mouth takes 10–15 minutes even for experienced builders. Budget this time into your construction schedule.",
+        text_ceb: "Praktisa og fish-mouth cuts sa scrap nga kawayan sa dili pa motrabaho sa structural members. Ang pagputol og maayong fish-mouth nagkinahanglan og 10–15 minutos bisan para sa eksperyensyado nga mga magtutukod. Ilakip kini nga oras sa imong construction schedule.",
       },
       {
         type: "heading",
         level: 2,
         text: "Lashed Joints (Not Recommended)",
+        text_ceb: "Lashed Joints (Dili Girekomenda)",
       },
       {
         type: "paragraph",
         text: "Lashing is the oldest and simplest bamboo joining method — wrapping rope, rattan, or wire tightly around two overlapping poles. Lashed joints are flexible, forgiving, and quick to execute. They are ideal for secondary connections (purlin-to-rafter, temporary bracing) and remain widely used in traditional Philippine bamboo houses.",
+        text_ceb: "Ang lashing mao ang pinakakaraan ug pinakasimple nga pamaagi sa pagsumpay sa kawayan — pagputos og pisi, uway, o alambre nga hugot sa duha ka nagtapak nga mga poste. Ang lashed joints flexible, mapasayloon, ug paspas himuon. Angay kini para sa sekundaryo nga mga connection (purlin-to-rafter, temporary bracing) ug padayon nga gigamit sa tradisyonal nga mga balay nga kawayan sa Pilipinas.",
       },
       {
         type: "list",
@@ -154,48 +204,64 @@ const placeholderLessons: Lesson[] = [
           "Cross lashing: wraps go alternately over and under each pole — simpler than figure-8 but lower clamping force. Use for non-structural connections",
           "Square lashing: used when poles cross at right angles — starts and ends with a clove hitch, with diagonal wraps pulled tight",
         ],
+        items_ceb: [
+          "Mga materyales: nylon rope (6–8 mm), uway nga mga piraso, o galvanized binding wire (1.5–2 mm)",
+          "Figure-8 lashing: ang pinakalig-on nga pattern — ang pisi nagkrus tali sa mga poste sa figure-8, nagbira kanila nga hugot. Paghimo og 8–12 ka putos, dayon tapusa og 3–4 ka frapping turns (mga putos tali sa mga poste perpendicular sa lashing) aron hugton ang joint",
+          "Cross lashing: ang mga putos mag-uli-uli og ibabaw ug ilawom sa matag poste — mas simple kay sa figure-8 pero mas gamay ang clamping force. Gamita para sa dili structural nga mga connection",
+          "Square lashing: gigamit kung ang mga poste nagkrus sa right angles — magsugod ug matapos sa clove hitch, nga may diagonal nga mga putos nga gihugot",
+        ],
       },
       {
         type: "warning",
         text: "Rope and rattan lashing loosens over time as materials stretch and bamboo shrinks. Lashed joints should be inspected annually and re-tightened or re-lashed. For critical structural connections (beam-to-post, main bracing), use bolted connections instead of or in addition to lashing.",
+        text_ceb: "Ang pisi ug uway nga lashing mahubag sa paglabay sa panahon tungod kay ang mga materyales mo-stretch ug ang kawayan mokulo. Ang lashed joints kinahanglan i-inspeksyon matag tuig ug hugton pag-usab o i-lash pag-usab. Para sa kritikal nga structural connections (beam-to-post, main bracing), gamita ang bolted connections imbes o dugang sa lashing.",
       },
       {
         type: "heading",
         level: 2,
         text: "Through-Bolt Connections (Recommended)",
+        text_ceb: "Through-Bolt Connections (Girekomenda)",
       },
       {
         type: "paragraph",
         text: "Through-bolting is the strongest field-buildable bamboo joint. A bolt passes through pre-drilled holes in overlapping bamboo poles, clamped with nuts and large washers. The key to preventing splitting is filling the bamboo internode with mortar before drilling, which reinforces the thin bamboo walls from the inside.",
+        text_ceb: "Ang through-bolting mao ang pinakalig-on nga joint sa kawayan nga mahimo sa field. Ang bolt moagi sa pre-drilled nga mga lungag sa nagtapak nga mga poste sa kawayan, gikumpit og mga nuts ug dagko nga washers. Ang yawe sa pagpugong sa pagkabuak mao ang pagpuno sa internode sa kawayan og mortar sa dili pa mag-drill, nga nagpalig-on sa nipis nga mga bungbong sa kawayan gikan sa sulod.",
       },
       {
         type: "step",
         text: "Fill the internode: at each connection point, drill a small hole (10 mm) through the bamboo wall, inject a sand-cement mortar (3:1) mixed to a flowable consistency, and let it cure for at least 3 days.",
+        text_ceb: "Pun-a ang internode: sa matag connection point, mag-drill og gamay nga lungag (10 mm) sa bungbong sa kawayan, i-inject ang sand-cement mortar (3:1) nga gisagol hangtod sa flowable consistency, ug pasagdi nga mag-cure sa labing menos 3 ka adlaw.",
       },
       {
         type: "step",
         text: "Drill the bolt hole: use a sharp HSS drill bit sized to your bolt (typically 10–12 mm). Drill slowly with light pressure — high speed generates heat that cracks the bamboo. Drill through the mortar fill, not through empty internodes.",
+        text_ceb: "Drill-a ang bolt hole: gamita ang hait nga HSS drill bit nga gisukod sa imong bolt (kasagaran 10–12 mm). Mag-drill og hinay nga may gamay nga pressure — ang taas nga tulin makahimo og init nga makabuak sa kawayan. Drill-a pinaagi sa mortar fill, dili sa walay sulod nga mga internode.",
       },
       {
         type: "step",
         text: "Assemble: insert the bolt, place a large steel washer (minimum 50 mm diameter) on each side, and tighten the nut firmly. The large washers distribute clamping force and prevent the bolt head from pulling through the bamboo wall.",
+        text_ceb: "I-assemble: isulod ang bolt, ibutang ang dako nga steel washer (minimum 50 mm ang diametro) sa matag kilid, ug hugta ang nut. Ang dagko nga washers nag-apod-apod sa clamping force ug nagpugong sa ulo sa bolt nga molusot sa bungbong sa kawayan.",
       },
       {
         type: "step",
         text: "Two-bolt minimum: use at least two bolts per connection to prevent rotation. Space bolts at least 100 mm apart and at least 100 mm from the pole end.",
+        text_ceb: "Duha ka bolt nga minimum: gamita ang labing menos duha ka bolt matag connection aron mapugngan ang pag-rotate. Ipalayo ang mga bolt og labing menos 100 mm ang gilay-on sa usag-usa ug labing menos 100 mm gikan sa tumoy sa poste.",
       },
       {
         type: "tip",
         text: "For critical structural joints (beam-to-column, main bracing), combine a fish-mouth cut with through-bolts. The fish-mouth provides bearing area for compression loads; the bolts handle tension and prevent pullout.",
+        text_ceb: "Para sa kritikal nga structural joints (beam-to-column, main bracing), isagol ang fish-mouth cut ug through-bolts. Ang fish-mouth naghatag og bearing area para sa compression loads; ang mga bolt mao ang modala sa tension ug magpugong sa pullout.",
       },
       {
         type: "heading",
         level: 2,
         text: "Steel Ring Connectors",
+        text_ceb: "Steel Ring Connectors",
       },
       {
         type: "paragraph",
         text: "Steel ring connectors are fabricated metal bands that clamp around bamboo poles, providing a strong anchor point for bolted connections. They are used in engineered bamboo structures where connections must meet specific load ratings. While more expensive than field-built joints, they provide the highest strength and most predictable performance.",
+        text_ceb: "Ang steel ring connectors mga pabrika nga metal bands nga nagkumpit sa mga poste sa kawayan, naghatag og lig-on nga anchor point para sa bolted connections. Gigamit kini sa engineered nga mga istruktura sa kawayan kung asa ang mga connection kinahanglan motuman sa piho nga load ratings. Bisan mas mahal kay sa field-built joints, naghatag kini sa pinakalig-on nga kusog ug pinakapredictable nga performance.",
       },
       {
         type: "list",
@@ -205,11 +271,18 @@ const placeholderLessons: Lesson[] = [
           "Installation: slide the ring over the pole end, position at the desired connection point, and tighten the clamping bolts to grip the pole. Fill the internode inside the ring zone with mortar to prevent crushing",
           "Connection: bolt through the ring tabs to connect beams, braces, or gusset plates",
         ],
+        items_ceb: [
+          "Fabrication: putla gikan sa 3–5 mm steel plate, pormahon nga singsing nga motakdo sa diametro sa poste sa kawayan, nga may mga bolt tabs nga gi-weld",
+          "Sizing: ang sulod nga diametro sa singsing kinahanglan motakdo sa diametro sa poste sa kawayan — ang hubag nga singsing dili patas ang pagbalhin sa load",
+          "Installation: islid ang singsing sa tumoy sa poste, iposisyon sa gusto nga connection point, ug hugta ang clamping bolts aron mokumpit sa poste. Pun-a ang internode sulod sa ring zone og mortar aron mapugngan ang pagkapisa",
+          "Connection: i-bolt pinaagi sa ring tabs aron ikonektar ang mga beam, braces, o gusset plates",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Choosing the Right Joint for the Situation",
+        text_ceb: "Pagpili sa Hustong Joint para sa Sitwasyon",
       },
       {
         type: "list",
@@ -221,12 +294,21 @@ const placeholderLessons: Lesson[] = [
           "Temporary bracing: lashing only — easy to remove when permanent bracing is installed",
           "Foundation connection: steel pipe sleeve or anchor bolt (covered in Module 5)",
         ],
+        items_ceb: [
+          "Beam-to-column (taas nga load, permanente): fish-mouth + through-bolts (o steel ring connector para sa engineered structures)",
+          "Rafter-to-beam: fish-mouth + lashing o single through-bolt",
+          "Purlin-to-rafter: lashing (figure-8) — igo para sa mas gaan nga mga load",
+          "Diagonal bracing: through-bolt sa matag tumoy (ang bracing nagdala sa tension ug compression nga nagpuli-puli ubos sa wind loading)",
+          "Temporary bracing: lashing lang — sayon tangtangon kung nabutang na ang permanente nga bracing",
+          "Foundation connection: steel pipe sleeve o anchor bolt (gihisgutan sa Module 5)",
+        ],
       },
     ],
   },
   {
     id: "b-lesson-3",
     title: "Load Paths in Bamboo Frames",
+    title_ceb: "Mga Dalan sa Load sa mga Frame sa Kawayan",
     duration: "15 min",
     content: [
       {
@@ -238,19 +320,29 @@ const placeholderLessons: Lesson[] = [
           "Identify the five most common failure modes and how to prevent them",
           "Design for Philippine typhoon conditions using NSCP wind zones",
         ],
+        items_ceb: [
+          "Sundon ang mga dalan sa gravity load gikan sa atop ngadto sa pundasyon pinaagi sa bamboo frame",
+          "Sabta ang mga lateral load path para sa kusog sa bagyo ug linog",
+          "Gamita ang mga bracing pattern para sa kompleto nga lateral resistance",
+          "Ilhi ang lima ka pinakakomun nga failure modes ug unsaon pagpugong kanila",
+          "Mag-design para sa kondisyon sa bagyo sa Pilipinas gamit ang NSCP wind zones",
+        ],
       },
       {
         type: "paragraph",
         text: "Understanding how loads travel through your structure is essential for designing safe bamboo buildings. Every force applied to the building — gravity, wind, earthquake — must find a continuous path from the point of application down to the foundations. If any link in that chain is missing or weak, that is where the structure will fail. This lesson maps the critical load paths in a typical bamboo post-and-beam building.",
+        text_ceb: "Ang pagsabot kung giunsa pagbiyahe sa mga load pinaagi sa imong istruktura kinahanglanon para sa pagdisenyo og luwas nga mga bilding sa kawayan. Ang matag kusog nga gipahamtang sa bilding — gravity, hangin, linog — kinahanglan mangita og padayon nga dalan gikan sa punto sa aplikasyon paubos ngadto sa mga pundasyon. Kung adunay bisan usa ka link niini nga kadena nga nawala o huyang, didto mapakyas ang istruktura. Kini nga leksyon nagmapa sa mga kritikal nga load path sa tipikal nga bamboo post-and-beam building.",
       },
       {
         type: "heading",
         level: 2,
         text: "Gravity Load Path",
+        text_ceb: "Dalan sa Gravity Load",
       },
       {
         type: "paragraph",
         text: "Gravity loads include the weight of the roof, walls, furniture, and people. They act vertically downward and follow a clear path through the structure:",
+        text_ceb: "Ang gravity loads naglakip sa gibug-aton sa atop, mga bungbong, mga muwebles, ug mga tawo. Kini molihok vertically paubos ug nagsunod og klaro nga dalan pinaagi sa istruktura:",
       },
       {
         type: "list",
@@ -262,25 +354,38 @@ const placeholderLessons: Lesson[] = [
           "Columns (posts) → carry everything above down to the foundations",
           "Foundations (plinths, pads, or strips) → spread loads into the soil",
         ],
+        items_ceb: [
+          "Tabon sa atop (CGI sheets, thatch, o nipa) → nagbalhin sa gibug-aton ngadto sa mga purlin",
+          "Mga purlin → nagdala sa load ngadto sa mga rafter sa matag support point",
+          "Mga rafter → nagbalhin sa mga load ngadto sa mga beam sa eave ug ridge connections",
+          "Mga beam → naglapas tali sa mga kolum, nagdala sa kombinasyon sa load sa atop ug bungbong",
+          "Mga kolum (posts) → nagdala sa tanan nga ibabaw paubos ngadto sa mga pundasyon",
+          "Mga pundasyon (plinths, pads, o strips) → nagkatag sa mga load ngadto sa yuta",
+        ],
       },
       {
         type: "paragraph",
         text: "The critical principle is continuity: there must be a solid, connected member at every stage. A rafter that is simply resting on a beam without a fastener can lift off in a storm. A post sitting on soil without a concrete plinth will rot and settle. Check every link.",
+        text_ceb: "Ang kritikal nga prinsipyo mao ang pagkapadayon: kinahanglan adunay solid, konektado nga miyembro sa matag yugto. Ang rafter nga nagpahulay lang sa beam nga walay fastener mahimo mobuhi sa bagyo. Ang poste nga naglingkod sa yuta nga walay concrete plinth madunot ug malumod. I-check ang matag link.",
       },
       {
         type: "image",
         src: "/images/lessons/building/b-m2/bamboo-frame-structure.jpg",
         alt: "Prefabricated bamboo post-and-beam frame structure under construction, showing the complete structural skeleton with posts, beams, rafters, and diagonal bracing visible before wall infill",
+        alt_ceb: "Prefabricated nga bamboo post-and-beam frame structure nga gitukod, nagpakita sa kompletong structural skeleton nga may mga poste, beam, rafter, ug diagonal bracing nga makita sa wala pa ang wall infill",
         caption: "Bamboo post-and-beam frame — loads flow from roof through rafters, beams, and posts to the foundations. Diagonal bracing transfers lateral loads. (photo: Laurent Gilet / Bambou Habitat, CC BY-SA 3.0)",
+        caption_ceb: "Bamboo post-and-beam frame — ang mga load modagayday gikan sa atop pinaagi sa mga rafter, beam, ug poste ngadto sa mga pundasyon. Ang diagonal bracing nagbalhin sa lateral loads. (litrato: Laurent Gilet / Bambou Habitat, CC BY-SA 3.0)",
       },
       {
         type: "heading",
         level: 2,
         text: "Lateral Load Path — Wind",
+        text_ceb: "Lateral Load Path — Hangin",
       },
       {
         type: "paragraph",
         text: "In the Philippines, typhoon wind loads are often the dominant design case. Wind pushes horizontally against the building walls and roof, and this horizontal force must be transferred down to the foundations through a lateral load path.",
+        text_ceb: "Sa Pilipinas, ang wind loads sa bagyo kasagaran ang nag-unang design case. Ang hangin nagduso og horizontal batok sa mga bungbong ug atop sa bilding, ug kini nga horizontal force kinahanglan ibalhin paubos ngadto sa mga pundasyon pinaagi sa lateral load path.",
       },
       {
         type: "list",
@@ -290,19 +395,28 @@ const placeholderLessons: Lesson[] = [
           "Braces/shear walls → transfer force to the base of the posts and into the foundations",
           "Foundations → resist horizontal sliding and overturning through friction and embedment in soil",
         ],
+        items_ceb: [
+          "Wind pressure sa mga bungbong → ang cladding nagbalhin sa kusog ngadto sa frame (mga poste ug beam)",
+          "Frame → nagbalhin sa horizontal force ngadto sa diagonal braces o shear walls (ricecrete infill panels)",
+          "Braces/shear walls → nagbalhin sa kusog ngadto sa base sa mga poste ug ngadto sa mga pundasyon",
+          "Mga pundasyon → nagsukol sa horizontal sliding ug overturning pinaagi sa friction ug pagkabaon sa yuta",
+        ],
       },
       {
         type: "warning",
         text: "A bamboo frame without diagonal bracing or ricecrete infill panels has almost zero lateral resistance. Under typhoon winds it will rack (lean sideways) and collapse. Every wall bay must have at least one diagonal brace or a continuous ricecrete infill panel acting as a shear wall.",
+        text_ceb: "Ang bamboo frame nga walay diagonal bracing o ricecrete infill panels halos zero ang lateral resistance. Ubos sa hangin sa bagyo mo-rack kini (motakilid) ug mahugno. Ang matag wall bay kinahanglan adunay labing menos usa ka diagonal brace o padayon nga ricecrete infill panel nga nagsilbing shear wall.",
       },
       {
         type: "heading",
         level: 2,
         text: "Lateral Load Path — Earthquake",
+        text_ceb: "Lateral Load Path — Linog",
       },
       {
         type: "paragraph",
         text: "Earthquakes shake the building sideways at its base while the mass of the roof and walls tries to stay still (inertia). The resulting forces follow a similar lateral path to wind loads but originate from ground movement rather than air pressure.",
+        text_ceb: "Ang linog mouyog sa bilding pakilid sa base samtang ang masa sa atop ug mga bungbong mosulay nga magpabilin (inertia). Ang resulta nga mga kusog nagsunod og susama nga lateral path sa wind loads pero naggikan sa kalihukan sa yuta imbes nga air pressure.",
       },
       {
         type: "list",
@@ -312,19 +426,28 @@ const placeholderLessons: Lesson[] = [
           "Key difference: earthquake forces are proportional to building weight — lighter buildings (bamboo + ricecrete) experience much lower earthquake forces than heavy concrete structures",
           "Bamboo's natural flexibility is an advantage — it absorbs and dissipates seismic energy rather than fracturing like rigid concrete or masonry",
         ],
+        items_ceb: [
+          "Masa sa atop × ground acceleration → naghimo og horizontal force sa lebel sa atop",
+          "Kini nga kusog mobiyahe paubos pinaagi sa frame ug bracing ngadto sa mga pundasyon, sama sa hangin",
+          "Yawe nga kalainan: ang kusog sa linog proporsyonal sa gibug-aton sa bilding — ang mas gaan nga mga bilding (kawayan + ricecrete) mas gamay ang masinati nga kusog sa linog kay sa bug-at nga mga istruktura sa concrete",
+          "Ang natural nga pagka-flexible sa kawayan usa ka bentaha — mosuyop ug modisipate kini sa seismic energy imbes nga mabali sama sa rigid concrete o masonry",
+        ],
       },
       {
         type: "tip",
         text: "Bamboo-ricecrete buildings are inherently earthquake-resistant because they are lightweight and flexible. A well-braced bamboo frame with ricecrete infill will perform far better than an unreinforced concrete hollow block (CHB) building in a typical Philippine earthquake.",
+        text_ceb: "Ang mga bilding nga kawayan-ricecrete natural nga earthquake-resistant tungod kay gaan ug flexible kini. Ang maayong na-brace nga bamboo frame nga may ricecrete infill layo nga mas maayo ang performance kay sa unreinforced concrete hollow block (CHB) nga bilding sa tipikal nga linog sa Pilipinas.",
       },
       {
         type: "heading",
         level: 2,
         text: "Bracing Patterns",
+        text_ceb: "Mga Pattern sa Bracing",
       },
       {
         type: "paragraph",
         text: "Diagonal bracing is the most common way to provide lateral resistance in a bamboo frame. The brace converts horizontal forces into axial (push-pull) forces that travel down the posts to the foundations.",
+        text_ceb: "Ang diagonal bracing mao ang pinakakomun nga paagi sa paghatag og lateral resistance sa bamboo frame. Ang brace nagkonvert sa horizontal forces ngadto sa axial (push-pull) forces nga mobiyahe paubos sa mga poste ngadto sa mga pundasyon.",
       },
       {
         type: "list",
@@ -334,15 +457,23 @@ const placeholderLessons: Lesson[] = [
           "K-bracing: two shorter diagonals meeting at mid-height of the post. Uses shorter members but creates a more complex connection",
           "Ricecrete infill as shear wall: a continuous ricecrete panel in a wall bay acts as a rigid shear wall, eliminating the need for diagonal braces in that bay",
         ],
+        items_ceb: [
+          "Single diagonal: usa ka brace matag bay, moguyod gikan eskina ngadto sa eskina sa mga 45°. Nagsukol sa lateral force sa usa lang ka direksyon — igo para sa interior bays",
+          "Cross-bracing (X-brace): duha ka diagonal nga nagkrus sa X. Nagsukol sa kusog sa duha ka direksyon — gipili para sa exterior bays ug mga eskina sa bilding",
+          "K-bracing: duha ka mas mubo nga diagonal nga nagtagbo sa tunga sa gitas-on sa poste. Naggamit og mas mubo nga mga miyembro pero mas komplikado ang connection",
+          "Ricecrete infill isip shear wall: ang padayon nga ricecrete panel sa wall bay nagsilbi nga rigid shear wall, nagwagtang sa panginahanglan sa diagonal braces niana nga bay",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Common Failure Modes",
+        text_ceb: "Mga Komun nga Failure Mode",
       },
       {
         type: "paragraph",
         text: "Most bamboo building failures occur not in the members themselves but at connections and foundations. Understanding failure modes helps you design them out:",
+        text_ceb: "Kadaghanan sa mga failure sa bilding nga kawayan dili mahitabo sa mga miyembro mismo kondili sa mga connection ug pundasyon. Ang pagsabot sa mga failure mode makatabang kanimo nga malikay kini sa disenyo:",
       },
       {
         type: "list",
@@ -353,15 +484,24 @@ const placeholderLessons: Lesson[] = [
           "Racking: the frame leans sideways under lateral load because bracing is missing or inadequate. Fix: ensure every wall line has bracing or ricecrete shear panels",
           "Progressive collapse: failure of one connection or member triggers a chain of failures. Fix: redundancy — multiple load paths so that losing one does not collapse the frame",
         ],
+        items_ceb: [
+          "Connection failure: ang lashed o under-bolted nga joint nabungkag ubos sa wind uplift — ang pinakakomun nga failure. Solusyon: gamita ang through-bolts nga may mortar-filled internodes sa tanan nga kritikal nga joints",
+          "Column buckling: ang nipis nga poste ubos sa bug-at nga compressive load mo-bow pakilid ug mahugno. Solusyon: gamita ang saktong diametro sa mga poste ug siguruha nga ang lateral bracing nagpugong sa tunga sa gitas-on sa kolum",
+          "Foundation uplift: ang wind suction sa atop mopataas sa tibuok bilding gikan sa mga pundasyon. Solusyon: positibo nga hold-down connections (anchor bolts, dili gravity lang) sa matag base sa poste",
+          "Racking: ang frame motakilid ubos sa lateral load tungod kay wala o kulang ang bracing. Solusyon: siguruha nga ang matag linya sa bungbong adunay bracing o ricecrete shear panels",
+          "Progressive collapse: ang failure sa usa ka connection o miyembro magsugod og kadena sa mga failure. Solusyon: redundancy — daghang load paths aron ang pagkawala sa usa dili mohugno sa frame",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Designing for Philippine Typhoons",
+        text_ceb: "Pagdisenyo para sa mga Bagyo sa Pilipinas",
       },
       {
         type: "paragraph",
         text: "The Philippines lies in the most active typhoon belt in the world. Your bamboo building must be designed for the wind speeds specified in the National Structural Code of the Philippines (NSCP) for your location. Key design rules for typhoon resilience:",
+        text_ceb: "Ang Pilipinas anaa sa pinakaaktibo nga typhoon belt sa kalibutan. Ang imong bilding nga kawayan kinahanglan gidisenyo para sa gipiho nga tulin sa hangin sa National Structural Code of the Philippines (NSCP) para sa imong lokasyon. Mga yawe nga design rules para sa pagsukol sa bagyo:",
       },
       {
         type: "list",
@@ -372,12 +512,20 @@ const placeholderLessons: Lesson[] = [
           "Hip roofs perform better than gable roofs in high winds — no flat gable end to catch wind",
           "Generous eave overhangs (600–900 mm) for rain protection, but add fascia boards to prevent wind entry under the eaves",
         ],
+        items_ceb: [
+          "Roof pitch nga 30–35° — igo ka-tarik aron mamenosan ang uplift, dili sobra ka-tarik nga modakop sa hangin sama sa layag",
+          "Padayon nga tie-down gikan atop ngadto sa pundasyon — roof clips, bolted rafter-to-beam connections, post-to-plinth anchor bolts",
+          "Cross-bracing sa labing menos duha ka perpendicular nga mga plano sa bungbong — nagpugong sa racking sa bisan unsang direksyon sa hangin",
+          "Ang hip roofs mas maayo ang performance kay sa gable roofs sa kusog nga hangin — walay patag nga gable end nga modakop sa hangin",
+          "Dako nga eave overhangs (600–900 mm) para sa proteksyon sa ulan, pero pagdugang og fascia boards aron mapugngan ang pagsulod sa hangin ilawom sa eaves",
+        ],
       },
     ],
   },
   {
     id: "b-lesson-4",
     title: "Roof Framing for Bamboo Structures",
+    title_ceb: "Pag-frame sa Atop para sa mga Istruktura sa Kawayan",
     duration: "18 min",
     content: [
       {
@@ -389,19 +537,29 @@ const placeholderLessons: Lesson[] = [
           "Design continuous tie-down connections from roof to foundation",
           "Choose roof covering materials appropriate for bamboo frames",
         ],
+        items_ceb: [
+          "Itandi ang gable ug hip roof framing para sa mga istruktura sa kawayan",
+          "Pagpili sa pinakamaayo nga roof pitch para sa klima ug kondisyon sa bagyo sa Pilipinas",
+          "Sukda ang eave overhangs para sa proteksyon sa ulan ug pagdumala sa hangin",
+          "Mag-design og padayon nga tie-down connections gikan sa atop ngadto sa pundasyon",
+          "Pagpili og mga materyales sa tabon sa atop nga angay para sa mga frame sa kawayan",
+        ],
       },
       {
         type: "paragraph",
         text: "The roof is the most complex structural assembly in a bamboo building — and also the most critical for typhoon survival. In this lesson you will learn the framing principles and construction details for the two most common roof forms (gable and hip), proper pitch selection for the Philippines, eave overhang sizing, and how to tie the roof down to resist wind uplift.",
+        text_ceb: "Ang atop mao ang pinakacomplex nga structural assembly sa bilding nga kawayan — ug ang pinakakritical usab para sa pagsukol sa bagyo. Niini nga leksyon matun-an nimo ang mga prinsipyo sa framing ug mga detalye sa konstruksyon para sa duha ka pinakakomun nga porma sa atop (gable ug hip), hustong pagpili sa pitch para sa Pilipinas, pagsukat sa eave overhang, ug unsaon pag-tie-down sa atop aron mosukol sa wind uplift.",
       },
       {
         type: "heading",
         level: 2,
         text: "Gable Roof Framing",
+        text_ceb: "Gable Roof Framing",
       },
       {
         type: "paragraph",
         text: "A gable roof has two sloping planes meeting at a central ridge. It is the simplest roof to frame and the most common form for small bamboo buildings. The key structural members are:",
+        text_ceb: "Ang gable roof adunay duha ka nag-daplin nga mga plano nga nagkita sa sentro nga ridge. Kini ang pinakasimple nga atop nga i-frame ug ang pinakakomun nga porma para sa gagmay nga mga bilding sa kawayan. Ang mga yawe nga structural members mao:",
       },
       {
         type: "list",
@@ -412,15 +570,24 @@ const placeholderLessons: Lesson[] = [
           "Purlins: horizontal members spanning rafter to rafter, carrying the roof covering. Spaced at 600–900 mm depending on roofing material",
           "Collar ties: horizontal members connecting opposing rafters at mid-height to prevent the walls from spreading outward under roof load",
         ],
+        items_ceb: [
+          "Ridge beam: ang horizontal nga miyembro sa tumoy, nagdagan sa tibuok gitas-on sa bilding. Gamita ang pinakadako og diametro nga kawayan (100–150 mm) — kini nga miyembro nagdala sa katunga sa gibug-aton sa atop",
+          "Mga rafter: mga inclined nga miyembro gikan sa ridge beam paubos ngadto sa wall plate (top beam) sa matag kilid. Gibutang og 600–900 mm ang gilay-on",
+          "Wall plate (top beam): ang horizontal nga beam sa ibabaw sa matag bungbong nga modawat sa tiil sa mga rafter. Kinahanglan padayon ug maayong nakonektar sa mga poste",
+          "Mga purlin: horizontal nga mga miyembro gikan rafter ngadto sa rafter, nagdala sa tabon sa atop. Gibutang og 600–900 mm ang gilay-on depende sa materyales sa atop",
+          "Mga collar tie: horizontal nga mga miyembro nga nagkonektar sa magkaatbang nga mga rafter sa tunga sa gitas-on aron mapugngan ang mga bungbong sa pagbuklad palapad ubos sa load sa atop",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Hip Roof Framing",
+        text_ceb: "Hip Roof Framing",
       },
       {
         type: "paragraph",
         text: "A hip roof slopes inward from all four walls, eliminating the flat gable-end walls. Hip roofs perform significantly better in typhoons because wind flows smoothly over all surfaces — there is no flat gable face to catch wind pressure. The trade-off is more complex framing.",
+        text_ceb: "Ang hip roof nagdaplin pasulod gikan sa upat ka mga bungbong, nagwagtang sa patag nga gable-end walls. Ang hip roofs layo nga mas maayo ang performance sa mga bagyo tungod kay ang hangin moagay-ay sa tanang mga ibabaw — walay patag nga gable face nga modakop sa wind pressure. Ang kabalhin mao ang mas complex nga framing.",
       },
       {
         type: "list",
@@ -430,25 +597,36 @@ const placeholderLessons: Lesson[] = [
           "Common rafters: full-length rafters between the ridge beam and wall plate, same as in a gable roof (used in the central rectangular section only)",
           "Ridge beam: shorter than the building length — it extends only between the two hip rafters",
         ],
+        items_ceb: [
+          "Hip rafters: nagdagan og diagonal gikan sa mga tumoy sa ridge beam paubos ngadto sa mga eskina sa bilding. Kini ang nagdala sa pinakataas nga mga load sa hip roof",
+          "Jack rafters: mas mubo nga mga rafter gikan sa hip rafter ngadto sa wall plate, nagpuno sa triangular nga hip sections",
+          "Common rafters: tibuok gitas-on nga mga rafter tali sa ridge beam ug wall plate, sama sa gable roof (gigamit sa sentral nga rectangular section lang)",
+          "Ridge beam: mas mubo kay sa gitas-on sa bilding — kini nag-extend lang tali sa duha ka hip rafters",
+        ],
       },
       {
         type: "image",
         src: "/images/lessons/building/b-m2/gable-vs-hip-roof.webp",
         alt: "Side-by-side diagram comparing hip roof and gable roof shapes, showing how a hip roof has slopes on all four sides while a gable roof has two sloped sides with flat vertical gable ends",
+        alt_ceb: "Diagram nga nagtapad nga nagtandi sa porma sa hip roof ug gable roof, nagpakita kung giunsa ang hip roof adunay daplin sa upat ka kilid samtang ang gable roof adunay duha ka daplin nga kilid nga may patag nga vertical gable ends",
         caption: "Hip roof (left) vs gable roof (right) — hip roofs perform significantly better in typhoons by eliminating flat gable ends that catch wind (image: Roof Medic)",
+        caption_ceb: "Hip roof (wala) vs gable roof (tuo) — ang hip roofs layo nga mas maayo ang performance sa mga bagyo pinaagi sa pagwagtang sa patag nga gable ends nga modakop sa hangin (imahe: Roof Medic)",
       },
       {
         type: "tip",
         text: "If you are building in a typhoon-prone area (Wind Zone 2 or 3 under NSCP), strongly consider a hip roof. The extra framing complexity is well worth the dramatically improved wind resistance.",
+        text_ceb: "Kung nagtukod ka sa lugar nga prone sa bagyo (Wind Zone 2 o 3 ubos sa NSCP), hunahunaa pag-ayo ang hip roof. Ang dugang nga complexity sa framing takos kaayo sa pinamaayo nga wind resistance.",
       },
       {
         type: "heading",
         level: 2,
         text: "Roof Pitch for Philippine Conditions",
+        text_ceb: "Roof Pitch para sa Kondisyon sa Pilipinas",
       },
       {
         type: "paragraph",
         text: "Roof pitch (angle from horizontal) is a critical design decision in the Philippines, where both heavy rain and extreme wind must be managed simultaneously.",
+        text_ceb: "Ang roof pitch (anggolo gikan sa horizontal) usa ka kritikal nga desisyon sa disenyo sa Pilipinas, kung asa ang kusog nga ulan ug grabeng hangin kinahanglan dumalaon sa pareho nga oras.",
       },
       {
         type: "list",
@@ -458,15 +636,23 @@ const placeholderLessons: Lesson[] = [
           "Optimal pitch (30–35°): the recommended range for most Philippine locations. Steep enough for rapid rain shedding, but the angle minimizes net wind uplift (the suction force on the leeward slope partially offsets the pressure on the windward slope)",
           "Too steep (above 40°): increases wind loading on the windward slope — the roof acts like a sail. Also increases material costs and construction difficulty",
         ],
+        items_ceb: [
+          "Sobra ka-patag (ubos sa 15°): ang tubig motigom sa atop, magdulot og tulo ug magpaspas sa pagkadaot sa materyales. Ang patag nga mga atop dili angay para sa mga bilding sa kawayan",
+          "Moderate pitch (20–25°): madawat para sa mga protektado nga lugar nga gamay ang exposure sa hangin. Maayo og tulo sa ulan pero mahimong masinati og uplift sa mga bagyo",
+          "Pinakamaayo nga pitch (30–35°): ang girekomenda nga range para sa kadaghanan sa mga lokasyon sa Pilipinas. Igo ka-tarik para sa paspas nga pagtulo sa ulan, pero ang anggolo nagminimize sa net wind uplift (ang suction force sa leeward slope partially nag-offset sa pressure sa windward slope)",
+          "Sobra ka-tarik (ibabaw sa 40°): nagdugang sa wind loading sa windward slope — ang atop molihok sama sa layag. Nagdugang usab sa gasto sa materyales ug kalisod sa konstruksyon",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Eave Overhang",
+        text_ceb: "Eave Overhang",
       },
       {
         type: "paragraph",
         text: "Generous eave overhangs protect wall surfaces from rain and reduce solar heat gain through the walls. In the Philippines' heavy monsoon rains, adequate overhang prevents constant wall wetting that can degrade even lime-rendered ricecrete over time.",
+        text_ceb: "Ang dako nga eave overhangs nagprotekta sa ibabaw sa bungbong gikan sa ulan ug nagpamenos sa solar heat gain pinaagi sa mga bungbong. Sa kusog nga monsoon rains sa Pilipinas, ang igo nga overhang nagpugong sa kanunay nga pagbasa sa bungbong nga makadaot bisan sa lime-rendered ricecrete sa paglabay sa panahon.",
       },
       {
         type: "list",
@@ -476,44 +662,59 @@ const placeholderLessons: Lesson[] = [
           "Maximum practical overhang: 1200 mm — beyond this, the overhang becomes structurally difficult without additional support (brackets or outriggers)",
           "Add fascia boards along the eave edge to prevent wind from entering under the roof sheeting",
         ],
+        items_ceb: [
+          "Minimum overhang: 600 mm — madawat para sa single-storey nga mga bilding nga may maayong wall render",
+          "Girekomenda nga overhang: 900 mm — naghatag og maayo kaayo nga proteksyon sa ulan para sa kadaghanan sa mga tipo sa bungbong",
+          "Maximum practical nga overhang: 1200 mm — lapas niini, ang overhang lisod na nga istruktura kung walay dugang nga suporta (brackets o outriggers)",
+          "Pagdugang og fascia boards sa daplin sa eave aron mapugngan ang hangin nga mosulod ilawom sa sheeting sa atop",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Tie-Down Connections for Wind Uplift",
+        text_ceb: "Mga Tie-Down Connection para sa Wind Uplift",
       },
       {
         type: "paragraph",
         text: "In a typhoon, the wind creates suction (negative pressure) on the roof that tries to lift it off the building. Every connection in the roof-to-foundation chain must resist this uplift force. A single missing tie-down link can allow the entire roof to peel away.",
+        text_ceb: "Sa bagyo, ang hangin naghimo og suction (negative pressure) sa atop nga mosulay sa pagpataas niini gikan sa bilding. Ang matag connection sa kadena gikan atop ngadto sa pundasyon kinahanglan mosukol niini nga uplift force. Ang usa lang ka nawala nga tie-down link makapahimo sa tibuok atop nga matangtang.",
       },
       {
         type: "step",
         text: "Roof covering to purlins: use J-bolts or twisted wire ties at every purlin, not just screws. Screws alone can pull out of bamboo under sustained uplift.",
+        text_ceb: "Tabon sa atop ngadto sa mga purlin: gamita ang J-bolts o twisted wire ties sa matag purlin, dili lang mga screw. Ang mga screw lang mahimong matangtang sa kawayan ubos sa padayon nga uplift.",
       },
       {
         type: "step",
         text: "Purlins to rafters: lash or bolt purlins to rafters. At minimum, use wire ties at every crossing point.",
+        text_ceb: "Mga purlin ngadto sa mga rafter: i-lash o i-bolt ang mga purlin sa mga rafter. Sa minimum, gamita ang wire ties sa matag crossing point.",
       },
       {
         type: "step",
         text: "Rafters to wall plate (beam): fish-mouth cut plus a through-bolt or metal strap. The rafter must not be able to lift off the beam under any load condition.",
+        text_ceb: "Mga rafter ngadto sa wall plate (beam): fish-mouth cut ug through-bolt o metal strap. Ang rafter dili gyud mahimo nga mabuhi gikan sa beam ubos sa bisan unsang kondisyon sa load.",
       },
       {
         type: "step",
         text: "Beams to posts: through-bolt connections (mortar-filled internodes). This is the most critical uplift connection — if the beam lifts off the post, the entire roof goes.",
+        text_ceb: "Mga beam ngadto sa mga poste: through-bolt connections (mortar-filled internodes). Kini ang pinakakritical nga uplift connection — kung ang beam mobuhi gikan sa poste, ang tibuok atop mapukan.",
       },
       {
         type: "step",
         text: "Posts to foundations: anchor bolts or steel pipe sleeves cast into the concrete plinth. Gravity alone is not sufficient in typhoon zones — positive mechanical connection is always required.",
+        text_ceb: "Mga poste ngadto sa mga pundasyon: anchor bolts o steel pipe sleeves nga gibutang sa concrete plinth. Ang gravity lang dili igo sa mga typhoon zone — kanunay kinahanglan ang positibo nga mechanical connection.",
       },
       {
         type: "warning",
         text: "Roof blow-off is the most common typhoon damage mode for lightweight buildings. Check every connection in the tie-down chain before the building is occupied. If you can lift or wiggle any connection by hand, it is not adequate for typhoon loading.",
+        text_ceb: "Ang pagkabugha sa atop mao ang pinakakomun nga paagi sa kadaot sa bagyo para sa mga gaan nga bilding. I-check ang matag connection sa tie-down chain sa dili pa gamitan ang bilding. Kung mahimo nimong alsahon o ibalhin ang bisan unsang connection gamit ang kamot, dili kini igo para sa typhoon loading.",
       },
       {
         type: "heading",
         level: 2,
         text: "Roof Covering Options",
+        text_ceb: "Mga Opsyon sa Tabon sa Atop",
       },
       {
         type: "list",
@@ -523,16 +724,24 @@ const placeholderLessons: Lesson[] = [
           "Corrugated polycarbonate: translucent panels for natural daylighting areas — use sparingly as they transmit solar heat",
           "Clay or concrete tiles: heavy and expensive for bamboo structures — not recommended unless the frame is specifically engineered for the additional weight",
         ],
+        items_ceb: [
+          "Corrugated galvanized iron (CGI): ang standard sa Pilipinas — barato, dugay mogamit, sayon i-install. I-fix sa mga purlin gamit ang self-drilling screws ug neoprene washers sa matag purlin",
+          "Nipa palm thatch: tradisyonal, matahom, maayo kaayo nga insulation, pero kinahanglan ilisan matag 3–5 ka tuig. Pinakamaayo para sa mga covered outdoor areas (pavilions, rest houses)",
+          "Corrugated polycarbonate: translucent panels para sa mga lugar nga natural daylighting — gamita og diyutay lang kay nagpasa kini sa solar heat",
+          "Clay o concrete tiles: bug-at ug mahal para sa mga istruktura sa kawayan — dili girekomenda gawas kung ang frame espesyal nga gi-engineer para sa dugang nga gibug-aton",
+        ],
       },
       {
         type: "tip",
         text: "CGI roofing with proper tie-downs and a 30–35° pitch is the best all-around choice for bamboo buildings in the Philippines. It handles typhoons, heavy rain, and tropical sun while being the most cost-effective option. Save nipa thatch for decorative or semi-outdoor applications.",
+        text_ceb: "Ang CGI roofing nga may husto nga tie-downs ug 30–35° pitch mao ang pinakamaayo nga all-around nga pagpili para sa mga bilding sa kawayan sa Pilipinas. Makaya niini ang mga bagyo, kusog nga ulan, ug tropical sun samtang ang pinaka-cost-effective nga opsyon. Tipiga ang nipa thatch para sa mga decorative o semi-outdoor nga gamit.",
       },
     ],
   },
   {
     id: "b-lesson-5",
     title: "Building a Bamboo Post-and-Beam Frame",
+    title_ceb: "Pagtukod og Bamboo Post-and-Beam Frame",
     duration: "20 min",
     content: [
       {
@@ -544,117 +753,150 @@ const placeholderLessons: Lesson[] = [
           "Frame the roof with rafters, purlins, and CGI covering",
           "Apply quality checkpoints at each construction phase",
         ],
+        items_ceb: [
+          "Sundon ang unom ka phase nga sunod-sunod sa konstruksyon gikan sa pag-andam sa site ngadto sa atop",
+          "Tukod og concrete pad foundations nga may steel pin anchors",
+          "Patindog og mga poste, i-install ang mga beam, ug i-bolt ang permanente nga bracing",
+          "I-frame ang atop gamit ang mga rafter, purlin, ug CGI covering",
+          "Gamita ang quality checkpoints sa matag phase sa konstruksyon",
+        ],
       },
       {
         type: "paragraph",
         text: "This lesson is a complete construction walkthrough — from clearing the site to installing the roof frame. It ties together all the structural concepts, joinery techniques, and load path principles from this module into a practical, step-by-step sequence for building a bamboo post-and-beam frame.",
+        text_ceb: "Kini nga leksyon usa ka kompleto nga walkthrough sa konstruksyon — gikan sa pag-clear sa site ngadto sa pag-install sa frame sa atop. Gihiusa niini ang tanan nga structural concepts, teknik sa joinery, ug mga prinsipyo sa load path gikan niini nga module ngadto sa praktikal, step-by-step nga sunod-sunod para sa pagtukod og bamboo post-and-beam frame.",
       },
       {
         type: "heading",
         level: 2,
         text: "Phase 1: Site Preparation",
+        text_ceb: "Phase 1: Pag-andam sa Site",
       },
       {
         type: "step",
         text: "Clear and level the building footprint. Remove vegetation, topsoil, and any organic material within the building area plus 1 m beyond the building perimeter. Mark the building corners using string lines and batter boards.",
+        text_ceb: "Limpyoha ug pataga ang footprint sa bilding. Kuhaa ang mga tanom, topsoil, ug bisan unsang organic nga materyales sulod sa building area ug 1 m lapas sa perimeter sa bilding. Markahi ang mga eskina sa bilding gamit ang string lines ug batter boards.",
       },
       {
         type: "step",
         text: "Verify squareness by measuring both diagonals — they must be equal (within 10 mm) for a rectangular building. Adjust corner stakes until diagonals match.",
+        text_ceb: "I-verify ang pagka-eskuwala pinaagi sa pagsukod sa duha ka diagonal — kinahanglan patas kini (sulod sa 10 mm) para sa rectangular nga bilding. I-adjust ang mga estaka sa eskina hangtod magkapareho ang mga diagonal.",
       },
       {
         type: "step",
         text: "Excavate foundation pits at each post location. Depth depends on your foundation type (see Module 5), but typically 400–600 mm below finished grade for pad footings.",
+        text_ceb: "Kalia ang mga lungag sa pundasyon sa matag lokasyon sa poste. Ang giladmon nagdepende sa tipo sa imong pundasyon (tan-awa ang Module 5), pero kasagaran 400–600 mm ubos sa finished grade para sa pad footings.",
       },
       {
         type: "heading",
         level: 2,
         text: "Phase 2: Foundation Construction",
+        text_ceb: "Phase 2: Konstruksyon sa Pundasyon",
       },
       {
         type: "step",
         text: "Pour concrete pad footings at each post location. Standard size: 400 × 400 × 200 mm. Add a vertical steel pin (12 mm rebar, 300 mm long) or a steel pipe sleeve into the wet concrete, centered at each post position. Cure for at least 7 days before loading.",
+        text_ceb: "I-pour ang concrete pad footings sa matag lokasyon sa poste. Standard size: 400 × 400 × 200 mm. Pagdugang og vertical steel pin (12 mm rebar, 300 mm ang gitas-on) o steel pipe sleeve sa basa nga concrete, gisentro sa matag posisyon sa poste. Pasagdi nga mag-cure sa labing menos 7 ka adlaw sa dili pa kargahan.",
       },
       {
         type: "step",
         text: "Build the concrete plinth (raised pier) above each footing: 200 × 200 mm, rising at least 200 mm above finished ground level. The plinth keeps the bamboo post safely above ground moisture. Ensure the steel pin or pipe sleeve extends above the plinth top.",
+        text_ceb: "Tukod ang concrete plinth (raised pier) ibabaw sa matag footing: 200 × 200 mm, motaas og labing menos 200 mm ibabaw sa finished ground level. Ang plinth nagpabilin sa poste sa kawayan nga luwas ibabaw sa kaumog sa yuta. Siguruha nga ang steel pin o pipe sleeve mo-extend ibabaw sa tumoy sa plinth.",
       },
       {
         type: "tip",
         text: "Cast all foundations and plinths at the same time for consistent curing. Use a rotary laser level or a long spirit level with a straight edge to ensure all plinth tops are at exactly the same elevation — this is critical for level beams.",
+        text_ceb: "I-cast ang tanan nga pundasyon ug plinth sa pareho nga oras para sa consistent curing. Gamita ang rotary laser level o taas nga spirit level nga may straight edge aron siguraduhon nga ang tanan nga tumoy sa plinth anaa sa pareho nga elevation — kini kritikal para sa level nga mga beam.",
       },
       {
         type: "heading",
         level: 2,
         text: "Phase 3: Post Erection",
+        text_ceb: "Phase 3: Pagpatindog sa mga Poste",
       },
       {
         type: "step",
         text: "Prepare bamboo posts: fill the base internode with sand-cement mortar (3:1) and drill a hole matching the foundation pin. Let mortar cure 3 days.",
+        text_ceb: "Andama ang mga poste sa kawayan: pun-a ang base internode og sand-cement mortar (3:1) ug drill-a og lungag nga motakdo sa foundation pin. Pasagdi nga mag-cure ang mortar og 3 ka adlaw.",
       },
       {
         type: "step",
         text: "Stand each post upright on its plinth, sliding it over the steel foundation pin. Check plumb in two perpendicular directions with a spirit level. Install temporary diagonal braces (bamboo or timber) nailed to stakes in the ground to hold each post plumb until beams are installed.",
+        text_ceb: "Patindoga ang matag poste sa ibabaw sa plinth niini, isulod kini sa steel foundation pin. I-check ang plumb sa duha ka perpendicular nga direksyon gamit ang spirit level. I-install ang temporary diagonal braces (kawayan o kahoy) nga gi-lansang sa mga estaka sa yuta aron magpabilin ang matag poste nga plumb hangtod ma-install ang mga beam.",
       },
       {
         type: "step",
         text: "Erect all posts before installing any beams. Verify that all post tops are at the correct height — trim if necessary (measure from the plinth top to ensure consistent beam height across the building).",
+        text_ceb: "Patindoga ang tanan nga poste sa dili pa mag-install og bisan unsang beam. I-verify nga ang tanan nga tumoy sa poste anaa sa husto nga gitas-on — putla kung kinahanglan (sukda gikan sa tumoy sa plinth aron siguraduhon ang consistent beam height sa tibuok bilding).",
       },
       {
         type: "heading",
         level: 2,
         text: "Phase 4: Beam Installation",
+        text_ceb: "Phase 4: Pag-install sa mga Beam",
       },
       {
         type: "step",
         text: "Cut fish-mouth joints at each beam end to match the post diameters. Lift beams into position — this typically requires 2–3 people for a 4–6 m beam. Rest the beam on the post tops with the fish-mouth seated firmly.",
+        text_ceb: "Putla og fish-mouth joints sa matag tumoy sa beam aron motakdo sa mga diametro sa poste. Alsaha ang mga beam ngadto sa posisyon — kasagaran nagkinahanglan kini og 2–3 ka tawo para sa 4–6 m nga beam. Ipahulay ang beam sa tumoy sa mga poste nga ang fish-mouth nakalingkod nga lig-on.",
       },
       {
         type: "step",
         text: "Drill and install through-bolts at every beam-to-post connection (minimum two bolts per joint). Ensure the post internodes at the connection zone are mortar-filled before drilling.",
+        text_ceb: "Drill-a ug i-install ang through-bolts sa matag beam-to-post connection (minimum duha ka bolt matag joint). Siguruha nga ang mga internode sa poste sa connection zone napuno na og mortar sa dili pa mag-drill.",
       },
       {
         type: "step",
         text: "Install all perimeter beams (wall plates) first, then interior beams if any. Check that all beams are level and parallel. Adjust by shimming at the fish-mouth joint if needed.",
+        text_ceb: "I-install una ang tanan nga perimeter beams (wall plates), dayon ang interior beams kung naa. I-check nga ang tanan nga beam level ug parallel. I-adjust pinaagi sa pag-shim sa fish-mouth joint kung kinahanglan.",
       },
       {
         type: "heading",
         level: 2,
         text: "Phase 5: Permanent Bracing",
+        text_ceb: "Phase 5: Permanente nga Bracing",
       },
       {
         type: "step",
         text: "With all beams securely bolted, install permanent diagonal bracing. Place at least one diagonal brace in each exterior wall bay at approximately 45°. Cross-brace corner bays for maximum lateral resistance.",
+        text_ceb: "Kung ang tanan nga beam lig-on na nga na-bolt, i-install ang permanente nga diagonal bracing. Ibutang og labing menos usa ka diagonal brace sa matag exterior wall bay sa mga 45°. I-cross-brace ang mga corner bays para sa maximum lateral resistance.",
       },
       {
         type: "step",
         text: "Bolt braces at each end using through-bolts (mortar-filled internodes). Remove temporary braces only after permanent braces are installed and verified tight.",
+        text_ceb: "I-bolt ang mga brace sa matag tumoy gamit ang through-bolts (mortar-filled internodes). Kuhaa ang temporary braces pagkahuman lang ma-install ug ma-verify nga hugot ang permanente nga braces.",
       },
       {
         type: "heading",
         level: 2,
         text: "Phase 6: Roof Framing",
+        text_ceb: "Phase 6: Pag-frame sa Atop",
       },
       {
         type: "step",
         text: "Install the ridge beam on temporary supports (props from the ground or temporary posts). The ridge beam should be the largest-diameter member in the roof.",
+        text_ceb: "I-install ang ridge beam sa temporary supports (props gikan sa yuta o temporary posts). Ang ridge beam kinahanglan ang pinakadako og diametro nga miyembro sa atop.",
       },
       {
         type: "step",
         text: "Install rafters at 600–900 mm centres. Cut fish-mouth joints where rafters meet the ridge beam and the wall plate. Bolt or lash every rafter at both connections.",
+        text_ceb: "I-install ang mga rafter sa 600–900 mm nga gilay-on. Putla og fish-mouth joints kung asa magsugat ang mga rafter sa ridge beam ug wall plate. I-bolt o i-lash ang matag rafter sa duha ka connections.",
       },
       {
         type: "step",
         text: "Install purlins horizontally across the rafters at the spacing required by your roof covering (typically 600–900 mm for CGI). Lash or wire-tie at every rafter crossing.",
+        text_ceb: "I-install ang mga purlin nga horizontal tabok sa mga rafter sa gilay-on nga kinahanglanon sa tabon sa imong atop (kasagaran 600–900 mm para sa CGI). I-lash o i-wire-tie sa matag rafter crossing.",
       },
       {
         type: "step",
         text: "Install roof covering (CGI sheets) starting from the eave edge and working upward. Overlap sheets by one corrugation sideways and 150 mm vertically. Fix with self-drilling screws and neoprene washers at every purlin.",
+        text_ceb: "I-install ang tabon sa atop (CGI sheets) sugod sa daplin sa eave ug magpadayon pataas. I-overlap ang mga sheet og usa ka corrugation pakilid ug 150 mm vertically. I-fix gamit ang self-drilling screws ug neoprene washers sa matag purlin.",
       },
       {
         type: "heading",
         level: 2,
         text: "Quality Checkpoints",
+        text_ceb: "Mga Quality Checkpoint",
       },
       {
         type: "list",
@@ -665,16 +907,25 @@ const placeholderLessons: Lesson[] = [
           "After bracing: at least one diagonal per exterior wall bay, all brace connections bolted, no movement when frame is pushed laterally by hand",
           "After roof: all rafters bolted at ridge and wall plate, purlins tied at every rafter, CGI fixed at every purlin, no loose sheets",
         ],
+        items_ceb: [
+          "Pagkahuman sa mga pundasyon: tanan nga plinth level, steel pins plumb ug centro, concrete fully cured (7+ ka adlaw)",
+          "Pagkahuman sa mga poste: tanan nga poste plumb (sulod sa 5 mm matag metro), mga tumoy sa poste sa husto nga gitas-on, temporary braces lig-on",
+          "Pagkahuman sa mga beam: tanan nga connections gi-bolt (minimum 2 ka bolt matag usa), mga beam level ug parallel, walay makita nga gap sa mga fish-mouth joint",
+          "Pagkahuman sa bracing: labing menos usa ka diagonal matag exterior wall bay, tanan nga brace connections gi-bolt, walay kalihukan kung ang frame giduso pakilid gamit ang kamot",
+          "Pagkahuman sa atop: tanan nga rafter gi-bolt sa ridge ug wall plate, mga purlin gi-tie sa matag rafter, CGI gi-fix sa matag purlin, walay hubag nga mga sheet",
+        ],
       },
       {
         type: "warning",
         text: "Never allow workers to climb on the frame until beams and bracing are fully installed and bolted. An unbolted post-and-beam frame can collapse sideways under the weight of a single person at height. Safety first — complete the lateral bracing before any elevated work.",
+        text_ceb: "Dili gyud pasagdan ang mga trabahante nga mosaka sa frame hangtod ang mga beam ug bracing hingpit na nga na-install ug na-bolt. Ang unbolted post-and-beam frame mahimong mahugno pakilid ubos sa gibug-aton sa usa lang ka tawo sa taas. Safety una — kompletaha ang lateral bracing sa dili pa ang bisan unsang trabaho sa taas.",
       },
     ],
   },
   {
     id: "b-lesson-6",
     title: "Module Project: Plan a Bamboo Pavilion Build",
+    title_ceb: "Proyekto sa Module: Pagplano og Pagtukod sa Bamboo Pavilion",
     duration: "30 min",
     content: [
       {
@@ -685,15 +936,23 @@ const placeholderLessons: Lesson[] = [
           "Prepare tool, equipment, and labor plans for a 4×6 m pavilion",
           "Estimate total project cost in Philippine pesos",
         ],
+        items_ceb: [
+          "Paghimo og kompleto nga listahan sa materyales nga may species, gidak-on, ug gidaghanon",
+          "Paghimo og semana-semana nga iskedyul sa konstruksyon nga may mga milestone",
+          "Pag-andam og plano sa mga gamit, equipment, ug kusog-pamuo para sa 4×6 m nga pavilion",
+          "Pag-estimate sa total nga gasto sa proyekto sa Philippine pesos",
+        ],
       },
       {
         type: "paragraph",
         text: "In this project, you will plan the complete construction of a 4 × 6 m bamboo pavilion — an open-sided roof structure supported by bamboo posts and beams. This is the most common first building project for bamboo builders and the ideal structure to practice your skills before tackling an enclosed building. By the end, you will have a material list, construction schedule, tool checklist, labor plan, and cost estimate ready for building day.",
+        text_ceb: "Niini nga proyekto, magplano ka sa kompleto nga konstruksyon sa 4 × 6 m nga bamboo pavilion — usa ka bukas nga istruktura sa atop nga gisuportahan sa mga poste ug beam sa kawayan. Kini ang pinakakomun nga unang proyekto sa pagtukod para sa mga magtutukod sa kawayan ug ang pinakaangay nga istruktura aron magpraktis sa imong mga kahanas sa dili pa mopadayon sa enclosed nga bilding. Sa katapusan, aduna ka nay listahan sa materyales, iskedyul sa konstruksyon, checklist sa mga gamit, plano sa kusog-pamuo, ug estimate sa gasto nga andam na para sa adlaw sa pagtukod.",
       },
       {
         type: "heading",
         level: 2,
         text: "Pavilion Specifications",
+        text_ceb: "Mga Specification sa Pavilion",
       },
       {
         type: "list",
@@ -705,11 +964,20 @@ const placeholderLessons: Lesson[] = [
           "Foundation: individual concrete pad footings with raised plinths",
           "No walls — open on all sides (wall infill is a separate project)",
         ],
+        items_ceb: [
+          "Footprint: 4 m × 6 m (8 ka poste — 4 ka corner posts ug 4 ka intermediate posts sa mga tunga sa taas nga mga bungbong)",
+          "Tipo sa atop: hip roof sa 30° pitch (girekomenda para sa mga typhoon zone)",
+          "Gitas-on ngadto sa beam: 2.7 m (komportable nga headroom para sa Filipino pavilion)",
+          "Tabon sa atop: corrugated galvanized iron (CGI)",
+          "Pundasyon: tagsa-tagsa nga concrete pad footings nga may raised plinths",
+          "Walay bungbong — bukas sa tanan nga kilid (ang wall infill lahi nga proyekto)",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Material List",
+        text_ceb: "Listahan sa mga Materyales",
       },
       {
         type: "list",
@@ -728,11 +996,27 @@ const placeholderLessons: Lesson[] = [
           "Sand-cement mortar for internode fills: 2 bags cement, 4 bags sand",
           "Binding wire and nylon rope for lashing: 5 kg each",
         ],
+        items_ceb: [
+          "Mga poste: 8 × Dendrocalamus asper o Bambusa blumeana, 120+ mm diametro, 3.5 m gitas-on, treated",
+          "Mga main beam (taas nga mga kilid): 2 × 100+ mm diametro, 6.5 m gitas-on (naghatag og 250 mm overhang sa matag tumoy)",
+          "Mga end beam: 2 × 100+ mm diametro, 4.5 m gitas-on",
+          "Ridge beam: 1 × 120+ mm diametro, 4 m gitas-on",
+          "Mga hip rafter: 4 × 80 mm diametro, 3.5 m gitas-on",
+          "Common ug jack rafters: 12–16 × 60–80 mm diametro, lain-lain nga gitas-on (kuwentaha gikan sa geometry sa atop)",
+          "Mga purlin: 12–15 × 50–60 mm diametro, 4.5 m gitas-on",
+          "Mga diagonal brace: 8 × 50–60 mm diametro, 4 m gitas-on (i-cross-brace ang upat ka corner bays)",
+          "CGI roofing sheets: mga 20 ka sheet (kuwentaha ang eksaktong gidaghanon gikan sa area sa atop)",
+          "Through-bolts (10 mm): 80 ka piraso nga may washers ug nuts",
+          "Concrete: mga 1.5 m³ para sa 8 ka pad footings ug plinths",
+          "Sand-cement mortar para sa internode fills: 2 ka sako cement, 4 ka sako balas",
+          "Binding wire ug nylon rope para sa lashing: 5 kg matag usa",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Construction Schedule",
+        text_ceb: "Iskedyul sa Konstruksyon",
       },
       {
         type: "list",
@@ -742,11 +1026,18 @@ const placeholderLessons: Lesson[] = [
           "Week 3: Erect posts, install temporary bracing. Install beams and permanent bracing.",
           "Week 4: Install ridge beam, rafters, purlins. Fix CGI roofing. Final inspection.",
         ],
+        items_ceb: [
+          "Semana 1: Kalia ug i-pour ang mga pundasyon. I-install ang mga steel pin. Sugdi ang pag-cure.",
+          "Semana 2: Mag-cure ang mga pundasyon (padayona ang pag-andam sa kawayan — pagputol og fish-mouths, pag-mortar-fill sa mga internode para sa bolt connections).",
+          "Semana 3: Patindoga ang mga poste, i-install ang temporary bracing. I-install ang mga beam ug permanente nga bracing.",
+          "Semana 4: I-install ang ridge beam, mga rafter, mga purlin. I-fix ang CGI roofing. Final inspection.",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Tool and Equipment Checklist",
+        text_ceb: "Checklist sa mga Gamit ug Equipment",
       },
       {
         type: "list",
@@ -761,11 +1052,23 @@ const placeholderLessons: Lesson[] = [
           "Scaffolding or two sturdy A-frame ladders for elevated work",
           "PPE: hard hats, gloves, safety glasses for all workers",
         ],
+        items_ceb: [
+          "Angle grinder nga may flap disc (para sa pagputol og fish-mouth)",
+          "Power drill nga may HSS bits (10 mm, 12 mm para sa mga bolt hole)",
+          "Spirit level (1200 mm) ug plumb bob",
+          "Tape measure (8 m minimum), string line, ug marking pen",
+          "Set sa spanner para sa paghugot og bolt",
+          "Sundang ug wood chisel para sa pag-trim sa kawayan",
+          "Mga gamit sa pagsagol og concrete: wheelbarrow, pala, asarol, mga balde",
+          "Scaffolding o duha ka lig-on nga A-frame ladders para sa trabaho sa taas",
+          "PPE: hard hats, gloves, safety glasses para sa tanan nga trabahante",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Labor Plan",
+        text_ceb: "Plano sa Kusog-Pamuo",
       },
       {
         type: "list",
@@ -775,15 +1078,23 @@ const placeholderLessons: Lesson[] = [
           "Skills needed: basic concrete work, bamboo cutting and joinery, working at height",
           "Safety briefing required before work begins each day — cover fall prevention, tool safety, and lifting protocol",
         ],
+        items_ceb: [
+          "Minimum crew: 3 ka trabahante (1 ka skilled bamboo builder + 2 ka katabang)",
+          "Angay nga crew: 5 ka trabahante (nagpaspas sa pagpatindog sa poste ug pag-alsa sa beam)",
+          "Mga kahanas nga kinahanglan: basic concrete work, pagputol ug joinery sa kawayan, pagtrabaho sa taas",
+          "Safety briefing kinahanglan sa dili pa magsugod og trabaho matag adlaw — lakip ang fall prevention, tool safety, ug lifting protocol",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Cost Estimate",
+        text_ceb: "Estimate sa Gasto",
       },
       {
         type: "paragraph",
         text: "Estimate costs in Philippine pesos using local pricing from your Module 1 sourcing plan. The following are rough guidelines based on 2025 Philippine market prices:",
+        text_ceb: "I-estimate ang mga gasto sa Philippine pesos gamit ang lokal nga presyo gikan sa imong Module 1 sourcing plan. Ang mosunod mga rough guidelines base sa 2025 Philippine market prices:",
       },
       {
         type: "list",
@@ -796,11 +1107,21 @@ const placeholderLessons: Lesson[] = [
           "Labor (if hiring, 4 weeks × 3 workers): ₱25,000–₱40,000",
           "Total estimated range: ₱51,000–₱86,000 (materials + labor)",
         ],
+        items_ceb: [
+          "Kawayan (tanan nga miyembro, treated): ₱8,000–₱15,000",
+          "Concrete ug rebar (mga pundasyon): ₱5,000–₱8,000",
+          "CGI roofing sheets ug fasteners: ₱6,000–₱10,000",
+          "Hardware (mga bolt, washers, alambre, pisi): ₱2,000–₱3,000",
+          "Mga gamit (kung bag-o paliton): ₱5,000–₱10,000",
+          "Kusog-pamuo (kung mag-hire, 4 ka semana × 3 ka trabahante): ₱25,000–₱40,000",
+          "Total estimated range: ₱51,000–₱86,000 (materyales + kusog-pamuo)",
+        ],
       },
       {
         type: "heading",
         level: 2,
         text: "Your Deliverables",
+        text_ceb: "Imong mga Deliverables",
       },
       {
         type: "list",
@@ -812,10 +1133,19 @@ const placeholderLessons: Lesson[] = [
           "Safety plan covering working at height, tool use, and concrete work",
           "Cost estimate in Philippine pesos (itemized by category)",
         ],
+        items_ceb: [
+          "Kompleto nga listahan sa materyales nga may gidaghanon, species, gidak-on, ug lokal nga sourcing plan",
+          "Semana-semana nga iskedyul sa konstruksyon nga may mga milestone",
+          "Checklist sa mga gamit ug equipment",
+          "Plano sa kusog-pamuo nga may dak-on sa crew ug mga kahanas",
+          "Safety plan nga naglakip sa pagtrabaho sa taas, paggamit sa gamit, ug concrete work",
+          "Estimate sa gasto sa Philippine pesos (gi-itemize matag kategoriya)",
+        ],
       },
       {
         type: "tip",
         text: "This pavilion plan is your builder's portfolio piece. A well-documented plan demonstrates to clients that you can organize and deliver a bamboo construction project professionally. Save it as a template you can adapt for future projects.",
+        text_ceb: "Kini nga plano sa pavilion mao ang imong portfolio piece isip magtutukod. Ang maayong na-dokumento nga plano nagpakita sa mga kliyente nga mahimo nimong organisahon ug ihatag ang usa ka proyekto sa konstruksyon sa kawayan nga propesyonal. I-save kini isip template nga mahimo nimong i-adapt para sa umaabot nga mga proyekto.",
       },
     ],
   },

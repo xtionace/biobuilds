@@ -121,17 +121,17 @@ Wrap building course pages with the `LanguageProvider`, add the dialog and switc
 - Wrap `LessonPage` with provider + switcher
 - Translate course-level metadata (module titles, descriptions, topics)
 
-### Phase 4: Content Translation — Cebuano Lesson Data
+### Phase 4: Content Translation — Cebuano Lesson Data ⬅️ IN PROGRESS
 
 Add Cebuano translations to all 33 building course lessons (~684 content blocks). This is the largest phase by volume.
 
-**Tasks:**
-- Translate Module 1 lessons (6 lessons, ~127 blocks)
-- Translate Module 2 lessons (6 lessons, ~136 blocks)
-- Translate Module 3 lessons (6 lessons, ~147 blocks)
-- Translate Module 4 lessons (6 lessons, ~118 blocks)
-- Translate Module 5 lessons (6 lessons, ~129 blocks)
-- Translate Module 6 lessons (3 lessons, ~27 blocks)
+**Split into separate plans for parallel execution:**
+- `cebuano-module-1.md` — Module 1 (6 lessons, ~127 blocks)
+- `cebuano-module-2.md` — Module 2 (6 lessons, ~136 blocks)
+- `cebuano-module-3.md` — Module 3 (6 lessons, ~147 blocks)
+- `cebuano-module-4.md` — Module 4 (6 lessons, ~118 blocks)
+- `cebuano-module-5.md` — Module 5 (6 lessons, ~129 blocks)
+- `cebuano-module-6.md` — Module 6 (3 lessons, ~27 blocks)
 
 ### Phase 5: Testing & Validation
 
@@ -143,9 +143,11 @@ Verify everything works end-to-end, including edge cases and accessibility.
 
 IMPORTANT: Execute every task in order, top to bottom. Each task is atomic and independently testable.
 
+> **STATUS**: Tasks 1–15 are COMPLETE. Tasks 16–22 have been split into separate per-module plans (see below).
+
 ---
 
-### Task 1: INSTALL shadcn dialog component
+### Task 1: INSTALL shadcn dialog component ✅ DONE
 
 ```bash
 pnpm dlx shadcn@latest add dialog
@@ -156,7 +158,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 2: UPDATE `src/types/course.ts` — Add language type and bilingual content fields
+### Task 2: UPDATE `src/types/course.ts` — Add language type and bilingual content fields ✅ DONE
 
 - **ADD** `CourseLanguage` type: `export type CourseLanguage = "en" | "ceb"`
 - **UPDATE** `LessonContent` interface — add optional Cebuano fields alongside existing English fields:
@@ -180,7 +182,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 3: CREATE `src/lib/language-context.ts` — Language context definition
+### Task 3: CREATE `src/lib/language-context.ts` — Language context definition ✅ DONE
 
 - **MIRROR**: `src/lib/theme-context.ts` pattern exactly
 - **IMPLEMENT**:
@@ -200,7 +202,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 4: CREATE `src/components/LanguageProvider.tsx` — Provider with localStorage
+### Task 4: CREATE `src/components/LanguageProvider.tsx` — Provider with localStorage ✅ DONE
 
 - **MIRROR**: `src/components/ThemeProvider.tsx` pattern
 - **IMPLEMENT**:
@@ -215,7 +217,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 5: CREATE `src/hooks/useCourseLanguage.ts` — Hook to consume context
+### Task 5: CREATE `src/hooks/useCourseLanguage.ts` — Hook to consume context ✅ DONE
 
 - **MIRROR**: `src/hooks/useTheme.ts`
 - **IMPLEMENT**:
@@ -233,7 +235,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 6: CREATE `src/data/i18n/en/ui-strings.ts` — English UI strings
+### Task 6: CREATE `src/data/i18n/en/ui-strings.ts` — English UI strings ✅ DONE
 
 - **IMPLEMENT**: Extract all hardcoded English UI text from course pages into a typed object:
   ```typescript
@@ -292,7 +294,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 7: CREATE `src/data/i18n/ceb/ui-strings.ts` — Cebuano UI strings
+### Task 7: CREATE `src/data/i18n/ceb/ui-strings.ts` — Cebuano UI strings ✅ DONE
 
 - **IMPLEMENT**: Cebuano translations for all keys in `en/ui-strings.ts`:
   ```typescript
@@ -345,7 +347,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 8: CREATE `src/data/i18n/index.ts` — Translation helper
+### Task 8: CREATE `src/data/i18n/index.ts` — Translation helper ✅ DONE
 
 - **IMPLEMENT**:
   ```typescript
@@ -366,7 +368,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 9: CREATE `src/components/LanguageDialog.tsx` — First-visit language selection modal
+### Task 9: CREATE `src/components/LanguageDialog.tsx` — First-visit language selection modal ✅ DONE
 
 - **IMPLEMENT**: A dialog using shadcn `Dialog` that:
   - Is shown when `hasChosen` is `false` (from `useCourseLanguage` context)
@@ -381,7 +383,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 10: CREATE `src/components/LanguageSwitcher.tsx` — Compact language toggle
+### Task 10: CREATE `src/components/LanguageSwitcher.tsx` — Compact language toggle ✅ DONE
 
 - **IMPLEMENT**: A small toggle/button group visible on all building course pages:
   - Shows current language with a globe icon
@@ -394,7 +396,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 11: UPDATE `src/components/LessonRenderer.tsx` — Consume language context
+### Task 11: UPDATE `src/components/LessonRenderer.tsx` — Consume language context ✅ DONE
 
 - **UPDATE**: Add language-aware text resolution:
   - Import `useCourseLanguage` hook (with a try-catch fallback to `"en"` so the renderer still works outside a provider, e.g., in the design course)
@@ -415,7 +417,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 12: UPDATE `src/pages/CoursePage.tsx` — Add language provider, dialog, and switcher
+### Task 12: UPDATE `src/pages/CoursePage.tsx` — Add language provider, dialog, and switcher ✅ DONE
 
 - **WRAP**: The entire page content with `<LanguageProvider courseSlug={courseSlug}>` (only when `courseSlug === "building"`)
 - **ADD**: `<LanguageDialog />` inside the provider (renders itself conditionally based on `hasChosen`)
@@ -427,7 +429,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 13: UPDATE `src/pages/ModuleOverviewPage.tsx` — Add language provider and switcher
+### Task 13: UPDATE `src/pages/ModuleOverviewPage.tsx` — Add language provider and switcher ✅ DONE
 
 - **WRAP**: With `<LanguageProvider courseSlug={courseSlug}>` when building course
 - **ADD**: `<LanguageSwitcher />` near breadcrumb
@@ -437,7 +439,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 14: UPDATE `src/pages/LessonPage.tsx` — Add language provider and switcher
+### Task 14: UPDATE `src/pages/LessonPage.tsx` — Add language provider and switcher ✅ DONE
 
 - **WRAP**: With `<LanguageProvider courseSlug={courseSlug}>` when building course
 - **ADD**: `<LanguageSwitcher />` in the breadcrumb bar area
@@ -447,7 +449,7 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 15: ADD Cebuano translations to `src/data/courses.ts` — Building course metadata
+### Task 15: ADD Cebuano translations to `src/data/courses.ts` — Building course metadata ✅ DONE
 
 - **UPDATE** `buildingModules` array: Add `title_ceb`, `description_ceb`, `topics_ceb` to each of the 6 module objects
 - **UPDATE** `buildingCourse` object: Add `title_ceb`, `subtitle_ceb`, `description_ceb`
@@ -456,65 +458,20 @@ pnpm dlx shadcn@latest add dialog
 
 ---
 
-### Task 16–21: ADD Cebuano translations to building lesson content files
+### Tasks 16–22: SPLIT INTO SEPARATE PLANS
 
-One task per module. For each lesson in the module, add `_ceb` variants to every translatable content block.
+Content translation tasks have been split into dedicated per-module plans for parallel execution:
 
-**General rules for ALL lesson translations:**
-- `text_ceb` for every block that has `text`
-- `items_ceb` for every block that has `items`
-- `title_ceb` for lessons and youtube blocks
-- `caption_ceb` for image/youtube blocks that have captions
-- `alt_ceb` for image blocks
-- YouTube `videoId` stays the same — videos are English, only the title/caption gets translated
-- Image `src` stays the same — images are universal
-- Technical terms without common Cebuano equivalents stay in English (e.g., "ricecrete", "formwork", "post-and-beam", "SketchUp", "pH level")
-- Use natural conversational Cebuano, not stiff formal Bisaya
-- Construction terminology familiar to Visayan builders
+- `.agents/plans/cebuano-module-1.md` — Module 1: Bamboo as a Building Material (6 lessons, ~127 blocks, 2 shared lessons)
+- `.agents/plans/cebuano-module-2.md` — Module 2: Bamboo Structural Systems (6 lessons, ~136 blocks)
+- `.agents/plans/cebuano-module-3.md` — Module 3: Ricecrete & Ecocrete (6 lessons, ~147 blocks)
+- `.agents/plans/cebuano-module-4.md` — Module 4: Formwork & Wall Systems (6 lessons, ~118 blocks, 1 shared lesson)
+- `.agents/plans/cebuano-module-5.md` — Module 5: Foundations & Hybrid Systems (6 lessons, ~129 blocks)
+- `.agents/plans/cebuano-module-6.md` — Module 6: Case Studies & Project Planning (3 lessons, ~27 blocks, 2 shared lessons)
 
-### Task 16: UPDATE `src/data/lessons/building/module-1.ts` — Cebuano translations
+Each plan includes lesson `title_ceb` fields (previously Task 22) alongside content block translations.
 
-- 6 lessons, ~127 content blocks
-- **GOTCHA**: 2 lessons are spread from `../module-1.ts`. You need to either: (a) add `_ceb` fields to the shared source (affects design course — NO, design has no Cebuano), or (b) override the spread by explicitly adding `content` with `_ceb` fields to the building versions. **Choose (b)**: copy the content array from the shared lesson and add `_ceb` fields, so the building version has its own full content with translations while the design version's shared source stays English-only.
-- **VALIDATE**: `pnpm build`
-
-### Task 17: UPDATE `src/data/lessons/building/module-2.ts` — Cebuano translations
-
-- 6 lessons, ~136 content blocks
-- All lessons are defined directly (no shared imports)
-- **VALIDATE**: `pnpm build`
-
-### Task 18: UPDATE `src/data/lessons/building/module-3.ts` — Cebuano translations
-
-- 6 lessons, ~147 content blocks
-- All lessons defined directly
-- **VALIDATE**: `pnpm build`
-
-### Task 19: UPDATE `src/data/lessons/building/module-4.ts` — Cebuano translations
-
-- 6 lessons, ~118 content blocks
-- **GOTCHA**: 1 lesson spread from `../module-3.ts`. Same strategy as Task 16(b) — copy content and add `_ceb` fields to the building version.
-- **VALIDATE**: `pnpm build`
-
-### Task 20: UPDATE `src/data/lessons/building/module-5.ts` — Cebuano translations
-
-- 6 lessons, ~129 content blocks
-- All lessons defined directly
-- **VALIDATE**: `pnpm build`
-
-### Task 21: UPDATE `src/data/lessons/building/module-6.ts` — Cebuano translations
-
-- 3 lessons, ~27 content blocks
-- **GOTCHA**: 2 lessons spread from `../module-6.ts`. Same strategy — copy content and add `_ceb` fields.
-- **VALIDATE**: `pnpm build`
-
----
-
-### Task 22: ADD Cebuano lesson titles to building lesson files
-
-- For every lesson across all 6 building module files, add `title_ceb` field to each `Lesson` object
-- These are the lesson titles shown in sidebars, module overview cards, and breadcrumbs
-- **VALIDATE**: `pnpm build`
+Execute each plan independently with: `execute .agents/plans/cebuano-module-N.md`
 
 ---
 
