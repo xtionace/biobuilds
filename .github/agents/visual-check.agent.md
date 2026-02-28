@@ -1,7 +1,8 @@
 ---
-mode: agent
-description: Quick visual check after implementing a front-end change — verify design compliance and screenshot evidence
-tools: changes, codebase, terminalLastCommand, problems
+name: visual-check
+description: Quick post-implementation visual validation of front-end changes
+argument-hint: A description of the changes to visually validate, or a page/component to check
+# tools: ['vscode', 'execute', 'read', 'agent', 'edit', 'search', 'web', 'todo']
 ---
 
 Perform a quick visual validation of the most recent front-end changes to the BioBuilds site.
