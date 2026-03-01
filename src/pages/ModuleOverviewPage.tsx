@@ -8,21 +8,13 @@ import { Section } from "@/components/Section"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
+import { AnimatedSection } from "@/components/ui/animated-section"
 import { LanguageProvider } from "@/components/LanguageProvider"
 import { LanguageSwitcher } from "@/components/LanguageSwitcher"
 import { LanguageContext } from "@/lib/language-context"
+import { getDifficulty } from "@/lib/utils"
 import { t } from "@/data/i18n"
 import type { CourseLanguage } from "@/types/course"
-
-function getDifficulty(difficulty: string, lang: CourseLanguage): string {
-  const map: Record<string, string> = {
-    Beginner: t("beginner", lang),
-    Intermediate: t("intermediate", lang),
-    Advanced: t("advanced", lang),
-    "All Levels": t("allLevels", lang),
-  }
-  return map[difficulty] ?? difficulty
-}
 
 function ModuleOverviewContent() {
   const { courseSlug, moduleId } = useParams<{
@@ -131,6 +123,11 @@ function ModuleOverviewContent() {
           </div>
         </div>
 
+        {/* Module hero placeholder */}
+        <div className="mb-8 flex aspect-[3/1] items-center justify-center rounded-xl bg-muted/60">
+          <Icon className="size-16 text-muted-foreground/20" />
+        </div>
+
         {/* Module Header */}
         <div className="mb-10 flex items-start gap-4">
           <div className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-primary/10">
@@ -159,6 +156,12 @@ function ModuleOverviewContent() {
         {/* Progress bar */}
         {progress > 0 && (
           <div className="mb-10">
+            <div className="mb-2 flex items-center justify-between text-sm">
+              <span className="text-muted-foreground">
+                {Math.round((progress / 100) * module.lessons.length)} {t("of", lang)} {module.lessons.length} {t("lessonsComplete", lang)}
+              </span>
+              <span className="font-medium">{progress}%</span>
+            </div>
             <div className="h-2 w-full overflow-hidden rounded-full bg-muted">
               <div
                 className="h-full bg-primary transition-all"
@@ -175,45 +178,55 @@ function ModuleOverviewContent() {
             {module.lessons.map((lesson, index) => {
               const isComplete = isLessonComplete(module.id, lesson.id)
               const lessonTitle = lang === "ceb" && lesson.title_ceb ? lesson.title_ceb : lesson.title
+              const previewBlock = lesson.content.find((b) => b.type === "paragraph")
+              const previewText = previewBlock
+                ? (lang === "ceb" && previewBlock.text_ceb ? previewBlock.text_ceb : previewBlock.text)?.slice(0, 100)
+                : null
               return (
-                <Card
-                  key={lesson.id}
-                  className="cursor-pointer transition-colors hover:border-primary/50"
-                  onClick={() =>
-                    navigate(
-                      `/learn/${courseSlug}/module/${module.id}/lesson/${lesson.id}`,
-                    )
-                  }
-                  role="button"
-                  tabIndex={0}
-                  onKeyDown={(e) => {
-                    if (e.key === "Enter" || e.key === " ") {
-                      e.preventDefault()
+                <AnimatedSection key={lesson.id} delay={index * 75}>
+                  <Card
+                    className="cursor-pointer transition-colors hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                    onClick={() =>
                       navigate(
                         `/learn/${courseSlug}/module/${module.id}/lesson/${lesson.id}`,
                       )
                     }
-                  }}
-                >
-                  <CardHeader className="py-4">
-                    <div className="flex items-start gap-4">
-                      {isComplete ? (
-                        <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-green-600" />
-                      ) : (
-                        <Circle className="mt-0.5 size-5 shrink-0 text-muted-foreground" />
-                      )}
-                      <div className="flex-1">
-                        <CardTitle className="text-base">
-                          {index + 1}. {lessonTitle}
-                        </CardTitle>
-                        <CardDescription className="mt-1 flex items-center gap-1">
-                          <Clock className="size-3" />
-                          {lesson.duration}
-                        </CardDescription>
+                    role="button"
+                    tabIndex={0}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault()
+                        navigate(
+                          `/learn/${courseSlug}/module/${module.id}/lesson/${lesson.id}`,
+                        )
+                      }
+                    }}
+                  >
+                    <CardHeader className="py-4">
+                      <div className="flex items-start gap-4">
+                        {isComplete ? (
+                          <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-primary" />
+                        ) : (
+                          <Circle className="mt-0.5 size-5 shrink-0 text-muted-foreground" />
+                        )}
+                        <div className="flex-1">
+                          <CardTitle className="text-base">
+                            {index + 1}. {lessonTitle}
+                          </CardTitle>
+                          {previewText && (
+                            <p className="mt-1 truncate text-xs text-muted-foreground">
+                              {previewText}{previewText.length >= 100 ? "..." : ""}
+                            </p>
+                          )}
+                          <CardDescription className="mt-1 flex items-center gap-1">
+                            <Clock className="size-3" />
+                            {lesson.duration}
+                          </CardDescription>
+                        </div>
                       </div>
-                    </div>
-                  </CardHeader>
-                </Card>
+                    </CardHeader>
+                  </Card>
+                </AnimatedSection>
               )
             })}
           </div>

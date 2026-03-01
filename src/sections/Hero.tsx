@@ -1,4 +1,4 @@
-import { useCallback } from "react"
+import { useEffect, useRef } from "react"
 import { Link } from "react-router-dom"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
@@ -8,17 +8,27 @@ import { heroFireTestPoster, videos } from "@/assets"
 const LOOP_DURATION = 5
 
 export function Hero() {
-  const initVideo = useCallback((video: HTMLVideoElement | null) => {
+  const videoRef = useRef<HTMLVideoElement>(null)
+
+  useEffect(() => {
+    const video = videoRef.current
     if (!video) return
+
+    // If the user prefers reduced motion, pause the video and show the poster
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      video.pause()
+      return
+    }
+
     video.playbackRate = 0.5
 
-    // Loop back to the start after LOOP_DURATION seconds of real video time
     const onTimeUpdate = () => {
       if (video.currentTime >= LOOP_DURATION) {
         video.currentTime = 0
       }
     }
     video.addEventListener("timeupdate", onTimeUpdate)
+    return () => video.removeEventListener("timeupdate", onTimeUpdate)
   }, [])
 
   return (
@@ -28,7 +38,7 @@ export function Hero() {
     >
       {/* Background Video — scaled up to crop edges and reduce visible shake */}
       <video
-        ref={initVideo}
+        ref={videoRef}
         autoPlay
         muted
         loop

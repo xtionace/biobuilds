@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils"
 
-export type SectionVariant = "default" | "muted" | "dark"
+export type SectionVariant = "default" | "muted" | "dark" | "accent"
 
 interface SectionProps {
   id?: string
@@ -12,7 +12,8 @@ interface SectionProps {
 const variantStyles: Record<SectionVariant, string> = {
   default: "bg-background text-foreground",
   muted: "bg-muted text-foreground",
-  dark: "bg-neutral-900 text-neutral-100",
+  dark: "bg-section-dark text-section-dark-foreground",
+  accent: "bg-primary/5 text-foreground",
 }
 
 export function Section({
@@ -25,7 +26,7 @@ export function Section({
     <section
       id={id}
       className={cn(
-        "scroll-mt-16 px-4 py-16 md:px-8 lg:px-16",
+        "scroll-mt-16 px-4 py-10 md:py-16 md:px-8 lg:px-16",
         variantStyles[variant],
         className,
       )}

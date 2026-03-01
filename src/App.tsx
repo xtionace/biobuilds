@@ -1,8 +1,9 @@
 import { lazy, Suspense } from "react"
-import { BrowserRouter, Routes, Route, Navigate, Outlet } from "react-router-dom"
+import { BrowserRouter, Routes, Route, Navigate, Outlet, useLocation } from "react-router-dom"
 import { Header } from "@/components/layout/Header"
 import { Footer } from "@/components/layout/Footer"
 import { ScrollToTop } from "@/components/ScrollToTop"
+import { ScrollToTopButton } from "@/components/ui/scroll-to-top"
 import { HomePage } from "@/pages/HomePage"
 
 const CourseSelectionPage = lazy(() =>
@@ -25,22 +26,41 @@ const NotFoundPage = lazy(() =>
   import("@/pages/NotFoundPage").then((m) => ({ default: m.NotFoundPage })),
 )
 
+function LoadingSkeleton() {
+  return (
+    <div className="animate-pulse motion-reduce:animate-none" role="status">
+      <span className="sr-only">Loading page...</span>
+      {/* Hero skeleton */}
+      <div className="h-64 bg-muted" />
+      {/* Content skeleton */}
+      <div className="mx-auto max-w-6xl px-4 py-12 md:px-8">
+        <div className="h-8 w-48 rounded bg-muted" />
+        <div className="mt-4 h-4 w-96 max-w-full rounded bg-muted" />
+        <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {[1, 2, 3].map((i) => (
+            <div key={i} className="h-48 rounded-xl bg-muted" />
+          ))}
+        </div>
+      </div>
+    </div>
+  )
+}
+
 function Layout() {
+  const location = useLocation()
+
   return (
     <>
       <Header />
       <main id="main-content" tabIndex={-1} className="outline-none">
-        <Suspense
-          fallback={
-            <div className="flex min-h-[50vh] items-center justify-center" role="status">
-              <span className="sr-only">Loading page...</span>
-            </div>
-          }
-        >
-          <Outlet />
+        <Suspense fallback={<LoadingSkeleton />}>
+          <div key={location.pathname} className="animate-fade-in motion-reduce:animate-none">
+            <Outlet />
+          </div>
         </Suspense>
       </main>
       <Footer />
+      <ScrollToTopButton />
     </>
   )
 }

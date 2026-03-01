@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import { MapPin, Phone, Mail } from "lucide-react"
+import { MapPin, Phone, Mail, Facebook, Instagram, Youtube } from "lucide-react"
 import { Logo } from "@/components/Logo"
 
 const navLinks = [
@@ -21,7 +21,7 @@ const courseLinks = [
 
 export function Footer() {
   return (
-    <footer className="bg-neutral-900 text-neutral-200">
+    <footer className="bg-footer text-footer-foreground">
       <div className="mx-auto max-w-6xl px-4 py-12 md:px-8">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           {/* Brand Column */}
@@ -31,7 +31,7 @@ export function Footer() {
 
           {/* Quick Links Column */}
           <div>
-            <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-neutral-300">
+            <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-footer-foreground">
               Quick Links
             </h3>
             <nav aria-label="Quick links" className="flex flex-col gap-2">
@@ -39,7 +39,7 @@ export function Footer() {
                 <a
                   key={link.href}
                   href={link.href}
-                  className="text-sm text-neutral-400 transition-colors hover:text-white"
+                  className="rounded-sm text-sm text-footer-muted transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
                 >
                   {link.label}
                 </a>
@@ -49,7 +49,7 @@ export function Footer() {
 
           {/* Courses Column */}
           <div>
-            <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-neutral-300">
+            <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-footer-foreground">
               Courses
             </h3>
             <nav aria-label="Courses" className="flex flex-col gap-2">
@@ -57,7 +57,7 @@ export function Footer() {
                 <Link
                   key={link.to}
                   to={link.to}
-                  className="text-sm text-neutral-400 transition-colors hover:text-white"
+                  className="rounded-sm text-sm text-footer-muted transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
                 >
                   {link.label}
                 </Link>
@@ -67,15 +67,15 @@ export function Footer() {
 
           {/* Contact Info Column */}
           <div>
-            <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-neutral-300">
+            <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-footer-foreground">
               Contact
             </h3>
-            <ul className="flex flex-col gap-3 text-sm text-neutral-400">
+            <ul className="flex flex-col gap-3 text-sm text-footer-muted">
               <li className="flex items-center gap-2">
                 <Phone className="size-4 shrink-0" />
                 <a
                   href="tel:+17015817578"
-                  className="transition-colors hover:text-white"
+                  className="rounded-sm transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
                 >
                   +1 (701) 581-7578
                 </a>
@@ -84,7 +84,7 @@ export function Footer() {
                 <Mail className="size-4 shrink-0" />
                 <a
                   href="mailto:sales@biobuildsystems.com"
-                  className="transition-colors hover:text-white"
+                  className="rounded-sm transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
                 >
                   sales@biobuildsystems.com
                 </a>
@@ -94,11 +94,22 @@ export function Footer() {
                 <span>San Carlos City, Negros Occidental</span>
               </li>
             </ul>
+            <div className="mt-4 flex items-center gap-3">
+              <a href="https://facebook.com" aria-label="Facebook (opens in new tab)" target="_blank" rel="noopener noreferrer" className="rounded-sm text-footer-muted transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer">
+                <Facebook className="size-5" />
+              </a>
+              <a href="https://instagram.com" aria-label="Instagram (opens in new tab)" target="_blank" rel="noopener noreferrer" className="rounded-sm text-footer-muted transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer">
+                <Instagram className="size-5" />
+              </a>
+              <a href="https://youtube.com" aria-label="YouTube (opens in new tab)" target="_blank" rel="noopener noreferrer" className="rounded-sm text-footer-muted transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer">
+                <Youtube className="size-5" />
+              </a>
+            </div>
           </div>
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-8 border-t border-neutral-700 pt-8 text-center text-sm text-neutral-500">
+        <div className="mt-8 border-t border-footer-border pt-8 text-center text-sm text-footer-muted">
           &copy; {new Date().getFullYear()} BioBuilds. All rights reserved.
         </div>
       </div>

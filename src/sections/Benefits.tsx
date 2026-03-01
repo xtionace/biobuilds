@@ -16,7 +16,9 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card"
+import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
+import { AnimatedSection } from "@/components/ui/animated-section"
 
 interface Benefit {
   icon: LucideIcon
@@ -78,33 +80,48 @@ const benefits: Benefit[] = [
 export function Benefits() {
   return (
     <Section id="benefits">
-      <div className="text-center">
-        <h2 className="text-3xl font-bold tracking-tight md:text-4xl">
-          Why Choose Eco Blocks?
-        </h2>
-        <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-          Ricecrete building blocks deliver real advantages for builders —
-          better performance, lower cost, and a smaller environmental footprint.
-        </p>
-      </div>
+      <AnimatedSection>
+        <div className="text-center">
+          <Badge variant="secondary" className="mb-4">
+            Key Benefits
+          </Badge>
+          <h2 className="text-3xl font-bold tracking-tight md:text-4xl">
+            Why Choose Eco Blocks?
+          </h2>
+          <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
+            Ricecrete building blocks deliver real advantages for builders —
+            better performance, lower cost, and a smaller environmental
+            footprint.
+          </p>
+        </div>
+      </AnimatedSection>
 
       <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {benefits.map((benefit) => (
-          <Card key={benefit.title}>
-            <CardHeader>
-              <benefit.icon className="mb-2 size-8 text-primary" />
-              <CardTitle>{benefit.title}</CardTitle>
-              <CardDescription>{benefit.description}</CardDescription>
-            </CardHeader>
-          </Card>
+        {benefits.map((benefit, i) => (
+          <AnimatedSection
+            key={benefit.title}
+            delay={i < 4 ? i * 100 : (i - 4) * 100 + 200}
+          >
+            <Card className="h-full border border-transparent transition-all duration-300 hover:-translate-y-1 hover:border-primary/20 hover:shadow-lg motion-reduce:hover:translate-y-0">
+              <CardHeader>
+                <div className="mb-3 flex size-14 items-center justify-center rounded-xl bg-primary/10">
+                  <benefit.icon className="size-7 text-primary" />
+                </div>
+                <CardTitle>{benefit.title}</CardTitle>
+                <CardDescription>{benefit.description}</CardDescription>
+              </CardHeader>
+            </Card>
+          </AnimatedSection>
         ))}
       </div>
 
-      <div className="mt-12 text-center">
-        <Button size="lg" asChild>
-          <a href="#product">See Our Product</a>
-        </Button>
-      </div>
+      <AnimatedSection delay={400}>
+        <div className="mt-12 text-center">
+          <Button size="lg" asChild>
+            <a href="#product">See Our Product</a>
+          </Button>
+        </div>
+      </AnimatedSection>
     </Section>
   )
 }

@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom"
+import { useNavigate } from "react-router-dom"
 import { ArrowRight, BookOpen, Clock } from "lucide-react"
 import type { Course } from "@/types/course"
 import {
@@ -15,14 +15,8 @@ interface CourseCardProps {
   course: Course
 }
 
-const levelColor: Record<string, string> = {
-  Beginner: "bg-green-100 text-green-800",
-  Intermediate: "bg-amber-100 text-amber-800",
-  Advanced: "bg-red-100 text-red-800",
-  "All Levels": "bg-blue-100 text-blue-800",
-}
-
 export function CourseCard({ course }: CourseCardProps) {
+  const navigate = useNavigate()
   const Icon = course.icon
   const totalLessons = course.modules.reduce(
     (sum, m) => sum + m.lessons.length,
@@ -30,7 +24,23 @@ export function CourseCard({ course }: CourseCardProps) {
   )
 
   return (
-    <Card className="flex h-full flex-col">
+    <Card
+      className="flex h-full cursor-pointer flex-col overflow-hidden border-t-4 border-t-primary transition-all duration-300 hover:-translate-y-1 hover:shadow-xl motion-reduce:hover:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+      onClick={() => navigate(`/learn/${course.slug}`)}
+      role="button"
+      tabIndex={0}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault()
+          navigate(`/learn/${course.slug}`)
+        }
+      }}
+    >
+      {/* Thumbnail placeholder */}
+      <div className="flex aspect-[16/9] items-center justify-center bg-muted/60">
+        <Icon className="size-12 text-muted-foreground/30" />
+      </div>
+
       <CardHeader>
         <div className="mb-3 flex size-12 items-center justify-center rounded-xl bg-primary/10">
           <Icon className="size-6 text-primary" />
@@ -58,7 +68,7 @@ export function CourseCard({ course }: CourseCardProps) {
 
         {/* Level */}
         <div className="mt-3 flex flex-wrap items-center gap-2">
-          <Badge variant="secondary" className={levelColor[course.level]}>
+          <Badge variant="secondary" className="bg-primary/10 text-primary">
             {course.level}
           </Badge>
           <Badge variant="outline">Free</Badge>
@@ -82,11 +92,9 @@ export function CourseCard({ course }: CourseCardProps) {
 
         {/* CTA */}
         <div className="mt-auto pt-6">
-          <Button asChild className="w-full">
-            <Link to={`/learn/${course.slug}`}>
-              View Course
-              <ArrowRight className="ml-2 size-4" />
-            </Link>
+          <Button className="w-full" tabIndex={-1}>
+            View Course
+            <ArrowRight className="ml-2 size-4" />
           </Button>
         </div>
       </CardContent>

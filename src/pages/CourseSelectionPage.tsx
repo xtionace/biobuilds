@@ -2,7 +2,9 @@ import { usePageTitle } from "@/hooks/usePageTitle"
 import { Section } from "@/components/Section"
 import { CourseCard } from "@/components/CourseCard"
 import { Badge } from "@/components/ui/badge"
+import { AnimatedSection } from "@/components/ui/animated-section"
 import { courses } from "@/data/courses"
+import { ChevronDown, DollarSign, Clock, MapPin } from "lucide-react"
 
 export function CourseSelectionPage() {
   usePageTitle("Courses", "Free self-paced courses on sustainable building with bamboo, ecocrete, and 3D design tools like SketchUp, Blender, and FreeCAD.")
@@ -33,16 +35,67 @@ export function CourseSelectionPage() {
             Two focused courses — one on building science, one on digital design
             — so you can learn what matters most to you.
           </p>
+
+          {/* Course stats */}
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-4 text-sm text-neutral-400">
+            <span>2 courses</span>
+            <span className="text-neutral-600">·</span>
+            <span>12 modules</span>
+            <span className="text-neutral-600">·</span>
+            <span>65+ lessons</span>
+            <span className="text-neutral-600">·</span>
+            <span className="font-semibold text-primary">100% free</span>
+          </div>
+
+          {/* Scroll indicator */}
+          <div className="mt-8 animate-bounce motion-reduce:animate-none">
+            <ChevronDown className="mx-auto size-6 text-neutral-400" />
+          </div>
         </div>
       </section>
 
       {/* Course Cards */}
       <Section>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-          {courses.map((course) => (
-            <CourseCard key={course.id} course={course} />
+          {courses.map((course, i) => (
+            <AnimatedSection key={course.id} delay={i * 150}>
+              <CourseCard course={course} />
+            </AnimatedSection>
           ))}
         </div>
+
+        {/* Why learn with us? */}
+        <AnimatedSection delay={300}>
+          <div className="mt-16 grid grid-cols-1 gap-6 text-center sm:grid-cols-3">
+            <div className="flex flex-col items-center gap-2">
+              <div className="flex size-12 items-center justify-center rounded-full bg-primary/10">
+                <DollarSign className="size-6 text-primary" />
+              </div>
+              <h3 className="font-semibold">100% Free</h3>
+              <p className="text-sm text-muted-foreground">
+                No fees, no subscriptions, no paywalls.
+              </p>
+            </div>
+            <div className="flex flex-col items-center gap-2">
+              <div className="flex size-12 items-center justify-center rounded-full bg-primary/10">
+                <Clock className="size-6 text-primary" />
+              </div>
+              <h3 className="font-semibold">Self-Paced</h3>
+              <p className="text-sm text-muted-foreground">
+                Learn on your own schedule, at your own speed.
+              </p>
+            </div>
+            <div className="flex flex-col items-center gap-2">
+              <div className="flex size-12 items-center justify-center rounded-full bg-primary/10">
+                <MapPin className="size-6 text-primary" />
+              </div>
+              <h3 className="font-semibold">Philippine-Focused</h3>
+              <p className="text-sm text-muted-foreground">
+                Local materials, climate, and building practices.
+              </p>
+            </div>
+          </div>
+        </AnimatedSection>
       </Section>
     </>
   )

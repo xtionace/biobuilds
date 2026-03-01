@@ -288,6 +288,14 @@ export const buildingModule1Lessons: Lesson[] = [
           "Mga buslot sa atop: kung ang istruktura sa imong atop kawayan, tanan nga mga buslot para sa mga tubo o mga bolt kinahanglan selyohan og hustong caulk.",
       },
       {
+        type: "image",
+        src: "/images/lessons/building/b-m1/placeholder-moisture-protection-details.png",
+        alt: "Annotated diagram showing bamboo moisture protection details: eave overhang, raised plinth, sloped connection, and sealed roof penetration",
+        alt_ceb: "Annotated nga dayagram nga nagpakita sa mga detalye sa moisture protection sa kawayan: eave overhang, raised plinth, sloped connection, ug sealed roof penetration",
+        caption: "Key moisture protection details for bamboo structures",
+        caption_ceb: "Mga yawe nga detalye sa moisture protection para sa mga istruktura sa kawayan",
+      },
+      {
         type: "heading",
         level: 2,
         text: "Sizing Rules of Thumb",
@@ -826,6 +834,14 @@ export const buildingModule1Lessons: Lesson[] = [
         text_ceb: "Visual Defect Grading",
       },
       {
+        type: "image",
+        src: "/images/lessons/building/b-m1/placeholder-grading-defects-guide.png",
+        alt: "Visual guide to bamboo grading defects: cracks, insect holes, fungal staining, and deformities",
+        alt_ceb: "Visual nga giya sa mga depekto sa grading sa kawayan: mga biyak, mga buslot sa insekto, fungal staining, ug mga deformities",
+        caption: "Common bamboo defects to check during grading inspection",
+        caption_ceb: "Kasagaran nga mga depekto sa kawayan nga susihon panahon sa grading inspection",
+      },
+      {
         type: "paragraph",
         text: "Inspect every culm visually before accepting it for structural use. Rotate the culm fully and examine its entire length. Look for the following defects:",
         text_ceb:
@@ -967,6 +983,14 @@ export const buildingModule1Lessons: Lesson[] = [
         text: "Find at least two sources of bamboo within 50 km of your building site. Sources may include commercial bamboo farms, roadside bamboo stands, farmers selling from their property, or construction supply yards. Ask at local hardware stores, municipal agriculture offices, or farmer cooperatives for leads.",
         text_ceb:
           "Pangitaa og labing menos duha ka tinubdan sa kawayan sulod sa 50 km gikan sa imong building site. Ang mga tinubdan posible maglakip sa commercial bamboo farms, roadside bamboo stands, mga mag-uuma nga nagbaligya gikan sa ilang propiyedad, o construction supply yards. Pangutana sa mga lokal nga hardware stores, municipal agriculture offices, o farmer cooperatives para sa mga lead.",
+      },
+      {
+        type: "youtube",
+        videoId: "TODO_bamboo-sourcing-field-visit",
+        title: "Suggested Video: Visiting a Bamboo Source — What to Look For",
+        title_ceb: "Gisugyot nga Video: Pagbisita sa Tinubdan sa Kawayan — Unsa ang Pangitaon",
+        caption: "A walkthrough of a typical bamboo sourcing visit",
+        caption_ceb: "Usa ka walkthrough sa kasagaran nga pagbisita sa pagpangita sa kawayan",
       },
       {
         type: "step",

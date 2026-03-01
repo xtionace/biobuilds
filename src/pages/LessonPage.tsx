@@ -21,6 +21,9 @@ import {
 } from "@/data/courses"
 import { useCourseProgress } from "@/hooks/useCourseProgress"
 import { LessonRenderer } from "@/components/LessonRenderer"
+import { ReadingProgress } from "@/components/ui/reading-progress"
+import { TableOfContents } from "@/components/ui/table-of-contents"
+import { AnimatedSection } from "@/components/ui/animated-section"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { Separator } from "@/components/ui/separator"
@@ -63,14 +66,14 @@ function LessonList({
             key={l.id}
             onClick={() => onNavigate(l.id)}
             className={cn(
-              "flex w-full items-start gap-3 rounded-lg px-3 py-2.5 text-left transition-colors",
+              "flex w-full items-start gap-3 rounded-lg px-3 py-2.5 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
               isCurrent
                 ? "bg-primary/10 text-primary"
                 : "text-foreground hover:bg-muted",
             )}
           >
             {isDone ? (
-              <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-green-600" />
+              <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-primary" />
             ) : (
               <Circle
                 className={cn(
@@ -154,8 +157,32 @@ function LessonPageContent() {
   const courseTitle = lang === "ceb" && course.title_ceb ? course.title_ceb : course.title
   const lessonTitle = lang === "ceb" && lesson.title_ceb ? lesson.title_ceb : lesson.title
 
+  // Calculate word count for reading time estimate
+  const wordCount = lesson.content.reduce((count, block) => {
+    const text = block.text ?? ""
+    const items = block.items ?? []
+    return count + text.split(/\s+/).filter(Boolean).length + items.join(" ").split(/\s+/).filter(Boolean).length
+  }, 0)
+  const readingTime = Math.max(1, Math.ceil(wordCount / 200))
+
+  // Look up prev/next lesson titles
+  const prevLessonData = prevLesson
+    ? getLessonInCourse(courseSlug, prevLesson.moduleId, prevLesson.lessonId)
+    : null
+  const nextLessonData = nextLesson
+    ? getLessonInCourse(courseSlug, nextLesson.moduleId, nextLesson.lessonId)
+    : null
+  const prevLessonTitle = prevLessonData
+    ? lang === "ceb" && prevLessonData.title_ceb ? prevLessonData.title_ceb : prevLessonData.title
+    : ""
+  const nextLessonTitle = nextLessonData
+    ? lang === "ceb" && nextLessonData.title_ceb ? nextLessonData.title_ceb : nextLessonData.title
+    : ""
+
   return (
     <>
+      <ReadingProgress />
+
       {/* Breadcrumb */}
       <div className="border-b bg-muted/50 px-4 py-3 md:px-8">
         <div className="mx-auto flex max-w-6xl items-center gap-2 text-sm text-muted-foreground">
@@ -224,6 +251,11 @@ function LessonPageContent() {
                 onNavigate={handleNavigateLesson}
                 lang={lang}
               />
+
+              {/* Table of Contents */}
+              <div className="mt-6 border-t pt-4">
+                <TableOfContents content={lesson.content} lang={lang} />
+              </div>
             </div>
           </aside>
 
@@ -239,8 +271,11 @@ function LessonPageContent() {
                   <Clock className="size-4" />
                   {lesson.duration}
                 </span>
+                <span className="flex items-center gap-1 text-sm text-muted-foreground">
+                  ~{readingTime} min read
+                </span>
                 {isComplete && (
-                  <Badge className="bg-green-100 text-green-800">
+                  <Badge className="bg-primary/10 text-primary">
                     <Check className="mr-1 size-3" />
                     {t("completed", lang)}
                   </Badge>
@@ -252,41 +287,14 @@ function LessonPageContent() {
             </div>
 
             {/* Lesson content */}
-            <LessonRenderer content={lesson.content} />
+            <AnimatedSection>
+              <LessonRenderer content={lesson.content} />
+            </AnimatedSection>
 
             <Separator className="my-8" />
 
-            {/* Actions */}
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-              <div className="flex gap-2">
-                {prevLesson && (
-                  <Button
-                    variant="outline"
-                    onClick={() =>
-                      navigate(
-                        `/learn/${courseSlug}/module/${prevLesson.moduleId}/lesson/${prevLesson.lessonId}`,
-                      )
-                    }
-                  >
-                    <ArrowLeft className="mr-2 size-4" />
-                    {t("previous", lang)}
-                  </Button>
-                )}
-                {nextLesson && (
-                  <Button
-                    variant="outline"
-                    onClick={() =>
-                      navigate(
-                        `/learn/${courseSlug}/module/${nextLesson.moduleId}/lesson/${nextLesson.lessonId}`,
-                      )
-                    }
-                  >
-                    {t("next", lang)}
-                    <ArrowRight className="ml-2 size-4" />
-                  </Button>
-                )}
-              </div>
-
+            {/* Mark complete */}
+            <div className="mb-8 flex justify-end">
               <Button
                 onClick={handleMarkComplete}
                 disabled={isComplete}
@@ -301,6 +309,46 @@ function LessonPageContent() {
                   t("markAsComplete", lang)
                 )}
               </Button>
+            </div>
+
+            {/* Prev / Next navigation cards */}
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-stretch sm:justify-between">
+              {prevLesson ? (
+                <button
+                  onClick={() =>
+                    navigate(
+                      `/learn/${courseSlug}/module/${prevLesson.moduleId}/lesson/${prevLesson.lessonId}`,
+                    )
+                  }
+                  className="flex flex-1 items-center gap-3 rounded-lg border p-4 text-left transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                >
+                  <ArrowLeft className="size-5 shrink-0 text-muted-foreground" />
+                  <div className="min-w-0">
+                    <div className="text-xs text-muted-foreground">{t("previous", lang)}</div>
+                    <div className="truncate text-sm font-medium">{prevLessonTitle}</div>
+                  </div>
+                </button>
+              ) : (
+                <div />
+              )}
+              {nextLesson ? (
+                <button
+                  onClick={() =>
+                    navigate(
+                      `/learn/${courseSlug}/module/${nextLesson.moduleId}/lesson/${nextLesson.lessonId}`,
+                    )
+                  }
+                  className="flex flex-1 items-center justify-end gap-3 rounded-lg border p-4 text-right transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                >
+                  <div className="min-w-0">
+                    <div className="text-xs text-muted-foreground">{t("next", lang)}</div>
+                    <div className="truncate text-sm font-medium">{nextLessonTitle}</div>
+                  </div>
+                  <ArrowRight className="size-5 shrink-0 text-muted-foreground" />
+                </button>
+              ) : (
+                <div />
+              )}
             </div>
           </article>
         </div>

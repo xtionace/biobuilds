@@ -33,3 +33,11 @@ src/assets/Fiber/
 
 # Raw unoptimized assets (large HEIC/MOV/PNG originals)
 src/assets/Fiber/
+
+# Playwright MCP (screenshots, console logs, cache)
+.playwright-mcp/
+/desktop-*
+/mobile-*
+*.png
+!public/**/*.png
+!src/**/*.png

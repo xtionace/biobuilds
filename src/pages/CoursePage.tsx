@@ -1,29 +1,22 @@
 import { useContext } from "react"
 import { useParams, useNavigate, Link } from "react-router-dom"
 import { usePageTitle } from "@/hooks/usePageTitle"
-import { getCourseBySlug } from "@/data/courses"
 import { useCourseProgress } from "@/hooks/useCourseProgress"
 import { Section } from "@/components/Section"
 import { CourseModuleCard } from "@/components/CourseModuleCard"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
-import { ArrowLeft, BookOpen, Clock } from "lucide-react"
+import { ArrowLeft, ArrowRight, BookOpen, Check, Clock } from "lucide-react"
 import { LanguageProvider } from "@/components/LanguageProvider"
 import { LanguageDialog } from "@/components/LanguageDialog"
 import { LanguageSwitcher } from "@/components/LanguageSwitcher"
 import { LanguageContext } from "@/lib/language-context"
+import { AnimatedSection } from "@/components/ui/animated-section"
+import { Card } from "@/components/ui/card"
+import { getCourseBySlug, courses } from "@/data/courses"
+import { getDifficulty } from "@/lib/utils"
 import { t } from "@/data/i18n"
 import type { CourseLanguage } from "@/types/course"
-
-function getDifficulty(difficulty: string, lang: CourseLanguage): string {
-  const map: Record<string, string> = {
-    Beginner: t("beginner", lang),
-    Intermediate: t("intermediate", lang),
-    Advanced: t("advanced", lang),
-    "All Levels": t("allLevels", lang),
-  }
-  return map[difficulty] ?? difficulty
-}
 
 function CoursePageContent() {
   const { courseSlug } = useParams<{ courseSlug: string }>()
@@ -133,52 +126,87 @@ function CoursePageContent() {
           </Button>
         </div>
 
+        {/* What you'll learn */}
+        <AnimatedSection>
+          <div className="mb-12 rounded-xl border bg-card p-6">
+            <h2 className="mb-4 text-xl font-bold">{t("whatYoullLearn", lang)}</h2>
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {course.modules.slice(0, 4).map((mod) => {
+                const modDesc = lang === "ceb" && mod.description_ceb ? mod.description_ceb : mod.description
+                return (
+                  <div key={mod.id} className="flex items-start gap-2">
+                    <Check className="mt-0.5 size-4 shrink-0 text-primary" />
+                    <span className="text-sm text-muted-foreground">{modDesc}</span>
+                  </div>
+                )
+              })}
+            </div>
+          </div>
+        </AnimatedSection>
+
         <h2 className="mb-6 text-2xl font-bold tracking-tight">
           {t("courseCurriculum", lang)}
         </h2>
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {course.modules.map((mod) => (
-            <CourseModuleCard
-              key={mod.id}
-              moduleNumber={mod.moduleNumber}
-              title={lang === "ceb" && mod.title_ceb ? mod.title_ceb : mod.title}
-              description={lang === "ceb" && mod.description_ceb ? mod.description_ceb : mod.description}
-              topics={lang === "ceb" && mod.topics_ceb ? mod.topics_ceb : mod.topics}
-              duration={mod.duration}
-              difficulty={mod.difficulty}
-              icon={mod.icon}
-              completionPercentage={getModuleProgress(
-                mod.id,
-                mod.lessons.length,
-              )}
-              onNavigate={() =>
-                navigate(`/learn/${course.slug}/module/${mod.id}`)
-              }
-            />
+          {course.modules.map((mod, i) => (
+            <AnimatedSection key={mod.id} delay={i * 100}>
+              <CourseModuleCard
+                moduleNumber={mod.moduleNumber}
+                title={lang === "ceb" && mod.title_ceb ? mod.title_ceb : mod.title}
+                description={lang === "ceb" && mod.description_ceb ? mod.description_ceb : mod.description}
+                topics={lang === "ceb" && mod.topics_ceb ? mod.topics_ceb : mod.topics}
+                duration={mod.duration}
+                difficulty={mod.difficulty}
+                icon={mod.icon}
+                completionPercentage={getModuleProgress(
+                  mod.id,
+                  mod.lessons.length,
+                )}
+                onNavigate={() =>
+                  navigate(`/learn/${course.slug}/module/${mod.id}`)
+                }
+              />
+            </AnimatedSection>
           ))}
         </div>
 
         {/* Cross-promotion */}
-        <div className="mt-12 rounded-lg border bg-muted/50 p-6 text-center">
-          <p className="text-sm text-muted-foreground">
-            {t("lookingFor", lang)}{" "}
-            {course.slug === "building"
-              ? t("digitalDesignSkills", lang)
-              : t("buildingScienceFundamentals", lang)}
-            ?
-          </p>
-          <Button variant="outline" size="sm" asChild className="mt-2">
-            <Link
-              to={`/learn/${course.slug === "building" ? "design" : "building"}`}
-            >
-              {t("browse", lang)}{" "}
-              {course.slug === "building"
-                ? "3D Design for Natural Building"
-                : "Building with Bamboo & Ecocrete"}
-            </Link>
-          </Button>
-        </div>
+        {(() => {
+          const otherSlug = course.slug === "building" ? "design" : "building"
+          const otherCourse = courses.find((c) => c.slug === otherSlug)
+          if (!otherCourse) return null
+          const OtherIcon = otherCourse.icon
+          return (
+            <AnimatedSection delay={200}>
+              <Card className="mt-12 overflow-hidden">
+                <div className="flex flex-col items-center gap-4 p-6 sm:flex-row">
+                  <div className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-primary/10">
+                    <OtherIcon className="size-6 text-primary" />
+                  </div>
+                  <div className="flex-1 text-center sm:text-left">
+                    <p className="font-semibold">
+                      {t("lookingFor", lang)}{" "}
+                      {course.slug === "building"
+                        ? t("digitalDesignSkills", lang)
+                        : t("buildingScienceFundamentals", lang)}
+                      ?
+                    </p>
+                    <p className="mt-1 text-sm text-muted-foreground">
+                      {otherCourse.subtitle}
+                    </p>
+                  </div>
+                  <Button variant="outline" asChild className="shrink-0">
+                    <Link to={`/learn/${otherSlug}`}>
+                      {t("browse", lang)} {otherCourse.title}
+                      <ArrowRight className="ml-2 size-4" />
+                    </Link>
+                  </Button>
+                </div>
+              </Card>
+            </AnimatedSection>
+          )
+        })()}
       </Section>
     </>
   )

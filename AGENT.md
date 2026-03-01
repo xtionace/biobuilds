@@ -7,7 +7,7 @@ A marketing website for BioBuilds — a Philippines-based company producing eco-
 - **Framework**: React 19, Vite 7, TypeScript
 - **Styling**: Tailwind CSS 4, shadcn/ui components
 - **Package Manager**: pnpm
-- **No backend** — static marketing site, no forms, no API, no database
+- **No backend** — static marketing site. Contact form uses external form service (FormSubmit.co)
 
 ## Project Structure
 

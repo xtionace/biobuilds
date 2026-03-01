@@ -81,6 +81,14 @@ const existingLessons: Lesson[] = [
         text_ceb: "Lahi sa kahoy, ang kawayan hollow ug dili mahimong i-lansang o i-bolt lang sa tumoy niini kay mabuak. Ang propesyonal nga mga connection sa kawayan mag-puno sa mga tumoy sa poste og mortar sa dili pa i-bolt, mogamit og external steel rings, o mogamit og tradisyonal nga lashing (uway o pisi). Ang pagkamao niining mga teknik sa connection mao ang pinakahinungdanon nga abilidad sa konstruksyon sa kawayan.",
       },
       {
+        type: "image",
+        src: "/images/lessons/building/b-m2/placeholder-structural-systems-comparison.png",
+        alt: "Diagram comparing post-and-beam, grid-shell, and hybrid bamboo structural systems",
+        alt_ceb: "Dayagram nga nagtandi sa post-and-beam, grid-shell, ug hybrid nga structural systems sa kawayan",
+        caption: "Three main bamboo structural systems used in construction",
+        caption_ceb: "Tulo ka nag-unang structural system sa kawayan nga gigamit sa konstruksyon",
+      },
+      {
         type: "list",
         items: [
           "Fishmouth joints: saddle-shaped cuts that let one pole sit snugly against another — requires practice with a grinder or chisel",
@@ -767,6 +775,14 @@ const placeholderLessons: Lesson[] = [
         text_ceb: "Kini nga leksyon usa ka kompleto nga walkthrough sa konstruksyon — gikan sa pag-clear sa site ngadto sa pag-install sa frame sa atop. Gihiusa niini ang tanan nga structural concepts, teknik sa joinery, ug mga prinsipyo sa load path gikan niini nga module ngadto sa praktikal, step-by-step nga sunod-sunod para sa pagtukod og bamboo post-and-beam frame.",
       },
       {
+        type: "youtube",
+        videoId: "TODO_bamboo-frame-construction-walkthrough",
+        title: "Suggested Video: Bamboo Post-and-Beam Frame Construction",
+        title_ceb: "Gisugyot nga Video: Konstruksyon sa Bamboo Post-and-Beam Frame",
+        caption: "Watch a complete post-and-beam frame being built from site prep to roof framing",
+        caption_ceb: "Tan-awa ang kompleto nga post-and-beam frame nga gitukod gikan sa site prep ngadto sa roof framing",
+      },
+      {
         type: "heading",
         level: 2,
         text: "Phase 1: Site Preparation",
@@ -972,6 +988,14 @@ const placeholderLessons: Lesson[] = [
           "Pundasyon: tagsa-tagsa nga concrete pad footings nga may raised plinths",
           "Walay bungbong — bukas sa tanan nga kilid (ang wall infill lahi nga proyekto)",
         ],
+      },
+      {
+        type: "image",
+        src: "/images/lessons/building/b-m2/placeholder-pavilion-reference.png",
+        alt: "Reference photo of a completed 4x6m bamboo pavilion with hip roof",
+        alt_ceb: "Reference nga litrato sa nahuman nga 4x6m bamboo pavilion nga may hip roof",
+        caption: "Example of a completed bamboo pavilion similar to the project specification",
+        caption_ceb: "Ehemplo sa nahuman nga bamboo pavilion nga susama sa specification sa proyekto",
       },
       {
         type: "heading",

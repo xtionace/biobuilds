@@ -839,6 +839,14 @@ const placeholderLessons: Lesson[] = [
           "Finish coat: 5–8 mm nga top coat gi-apply sa nacure na nga scratch coat (hulata og labing menos 3 ka adlaw). Hamisa gamit og sponge float para sa natural texture, o trowel para sa polished look.",
       },
       {
+        type: "image",
+        src: "/images/lessons/building/b-m3/placeholder-lime-render-application.png",
+        alt: "Photo showing the two-coat lime render application process on a ricecrete wall",
+        alt_ceb: "Litrato nga nagpakita sa duha ka coat nga lime render application process sa ricecrete wall",
+        caption: "Lime render application: scratch coat (left) and finish coat (right)",
+        caption_ceb: "Pag-apply og lime render: scratch coat (wala) ug finish coat (tuo)",
+      },
+      {
         type: "step",
         text: "Cure the render: mist lightly with water for 3 days to prevent surface cracking. Lime render cures by carbonation, just like the wall itself.",
         text_ceb:
@@ -931,6 +939,14 @@ const placeholderLessons: Lesson[] = [
           "Ang video nagpasabot nga ang hempcrete walls naglihok isip 'humidity buffer' — nag-absorb og sobra nga moisture gikan sa indoor air kung taas ang humidity ug nagbuhi niini kung muubos ang humidity. Ang ricecrete naglihok sa pareho gyud. Sa taas nga humidity climate sa Pilipinas, kini dakong bentaha sa comfort ug kahimsog batok sa sealed concrete buildings diin ang amag nagtubo tungod kay ang moisture walay agianan.",
       },
       {
+        type: "youtube",
+        videoId: "TODO_ricecrete-performance-testing",
+        title: "Suggested Video: Ricecrete Thermal and Moisture Performance Testing",
+        title_ceb: "Gisugyot nga Video: Testing sa Thermal ug Moisture Performance sa Ricecrete",
+        caption: "Demonstration of thermal imaging and moisture testing on ricecrete walls",
+        caption_ceb: "Demonstrasyon sa thermal imaging ug moisture testing sa mga bungbong sa ricecrete",
+      },
+      {
         type: "heading",
         level: 2,
         text: "Fire Resistance",
@@ -1012,6 +1028,14 @@ const placeholderLessons: Lesson[] = [
         text: "In this project you will plan a complete ricecrete wall build for a single wall bay — roughly 3 m long × 2.7 m high × 250 mm thick. By the end, you will have a material shopping list, a supplier plan, a day-by-day casting schedule, and a quality checklist you can take straight to the job site. This is the kind of preparation that separates a smooth build from a chaotic one.",
         text_ceb:
           "Niini nga proyekto magplano ka og kompleto nga ricecrete wall build para sa usa ka wall bay — mga 3 m ang gitas-on × 2.7 m ang gihabogon × 250 mm ang gibag-on. Sa katapusan, aduna kay material shopping list, supplier plan, adlaw-adlaw nga casting schedule, ug quality checklist nga mahimo nimong dad-on diretso sa job site. Kini ang klase sa preparasyon nga nagbulag sa hapsay nga pagtukod gikan sa usa ka kagubot.",
+      },
+      {
+        type: "image",
+        src: "/images/lessons/building/b-m3/placeholder-wall-bay-dimensions.png",
+        alt: "Diagram showing wall bay dimensions: 3m wide x 2.7m high x 250mm thick with window opening",
+        alt_ceb: "Dayagram nga nagpakita sa mga dimensyon sa wall bay: 3m ang gilapdon x 2.7m ang gihabogon x 250mm ang gibag-on nga may bintana nga abot",
+        caption: "Wall bay dimensions for the module project",
+        caption_ceb: "Mga dimensyon sa wall bay para sa proyekto sa module",
       },
       {
         type: "heading",

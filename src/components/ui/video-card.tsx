@@ -40,6 +40,8 @@ export function VideoCard({
 
     const observer = new IntersectionObserver(
       ([entry]) => {
+        // Respect prefers-reduced-motion — don't autoplay
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
         if (entry.isIntersecting) {
           video.play().catch(() => {});
         } else {
@@ -88,7 +90,7 @@ export function VideoCard({
     <Card className={cn("overflow-hidden p-0", className)}>
       <button
         type="button"
-        className={cn("relative w-full cursor-pointer group", aspectClass)}
+        className={cn("relative w-full cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-lg", aspectClass)}
         onClick={togglePlay}
         aria-label={isPlaying ? "Pause video" : "Play video"}
       >

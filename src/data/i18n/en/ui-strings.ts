@@ -21,6 +21,7 @@ export const en = {
   // Lesson page
   lessonLabel: "Lesson",
   of: "of",
+  lessonsComplete: "lessons complete",
   completed: "Completed",
   markAsComplete: "Mark as Complete",
   previous: "Previous",

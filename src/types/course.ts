@@ -19,7 +19,7 @@ export interface Course {
 }
 
 export interface LessonContent {
-  type: "paragraph" | "heading" | "list" | "tip" | "warning" | "step" | "youtube" | "image" | "overview"
+  type: "paragraph" | "heading" | "list" | "tip" | "warning" | "step" | "youtube" | "image" | "overview" | "callout" | "numbered-steps"
   // text-based
   text?: string
   text_ceb?: string
@@ -36,6 +36,10 @@ export interface LessonContent {
   src?: string
   alt?: string
   alt_ceb?: string
+  // callout block
+  variant?: "info" | "key-concept" | "remember" | "example"
+  // numbered-steps block — a group of sequential steps rendered as a visual timeline
+  steps?: Array<{ text: string; text_ceb?: string; image?: string }>
 }
 
 export interface Lesson {

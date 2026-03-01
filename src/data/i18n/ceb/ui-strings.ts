@@ -23,6 +23,7 @@ export const ceb: Record<UIStringKey, string> = {
   // Lesson page
   lessonLabel: "Leksyon",
   of: "sa",
+  lessonsComplete: "mga leksyon nahuman",
   completed: "Nahuman",
   markAsComplete: "Markahi nga Nahuman",
   previous: "Nauna",

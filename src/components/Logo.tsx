@@ -65,7 +65,7 @@ export function Logo({
         <span
           className={cn(
             "text-[11px] uppercase tracking-[0.15em]",
-            inverted ? "text-neutral-400" : "text-muted-foreground",
+            inverted ? "text-footer-muted" : "text-muted-foreground",
           )}
         >
           Natural home building systems
