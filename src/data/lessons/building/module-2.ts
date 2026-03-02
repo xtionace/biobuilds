@@ -776,11 +776,11 @@ const placeholderLessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_bamboo-frame-construction-walkthrough",
-        title: "Suggested Video: Bamboo Post-and-Beam Frame Construction",
-        title_ceb: "Gisugyot nga Video: Konstruksyon sa Bamboo Post-and-Beam Frame",
-        caption: "Watch a complete post-and-beam frame being built from site prep to roof framing",
-        caption_ceb: "Tan-awa ang kompleto nga post-and-beam frame nga gitukod gikan sa site prep ngadto sa roof framing",
+        videoId: "4TVhGZlZtKg",
+        title: "Suggested Video: Base Bahay Innovation Center Virtual Tour",
+        title_ceb: "Gisugyot nga Video: Virtual Tour sa Base Bahay Innovation Center",
+        caption: "Tour the Base Bahay training center where bamboo frame construction is taught in the Philippines",
+        caption_ceb: "Bisitaha ang Base Bahay training center diin gitudloan ang bamboo frame construction sa Pilipinas",
       },
       {
         type: "heading",

@@ -940,11 +940,11 @@ const placeholderLessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_ricecrete-performance-testing",
-        title: "Suggested Video: Ricecrete Thermal and Moisture Performance Testing",
-        title_ceb: "Gisugyot nga Video: Testing sa Thermal ug Moisture Performance sa Ricecrete",
-        caption: "Demonstration of thermal imaging and moisture testing on ricecrete walls",
-        caption_ceb: "Demonstrasyon sa thermal imaging ug moisture testing sa mga bungbong sa ricecrete",
+        videoId: "aPzxkJ3fiU0",
+        title: "Suggested Video: Hempcrete Fire Resistance Test",
+        title_ceb: "Gisugyot nga Video: Test sa Fire Resistance sa Hempcrete",
+        caption: "Watch a hempcrete wall put to the flame — see how it holds up",
+        caption_ceb: "Tan-awa ang hempcrete wall nga gisulayan sa kalayo — tan-awa kung unsa ka lig-on",
       },
       {
         type: "heading",

@@ -986,7 +986,7 @@ export const buildingModule1Lessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "TODO_bamboo-sourcing-field-visit",
+        videoId: "wXcmtHM-ueg",
         title: "Suggested Video: Visiting a Bamboo Source — What to Look For",
         title_ceb: "Gisugyot nga Video: Pagbisita sa Tinubdan sa Kawayan — Unsa ang Pangitaon",
         caption: "A walkthrough of a typical bamboo sourcing visit",
