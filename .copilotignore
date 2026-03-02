@@ -1,0 +1,46 @@
+# =============================================================================
+# .copilotignore — Prevent large files from bloating Copilot context
+# Fixes 413 "Request body too large" errors
+# =============================================================================
+
+# --- Large reference files (PDFs, etc.) ---
+.ai/reference/
+
+# --- Completed plan files (historical, not needed for context) ---
+.ai/plans/
+
+# --- Lock file (247 KB, not useful for AI context) ---
+pnpm-lock.yaml
+
+# --- Large lesson data files (each 50-90 KB of content strings) ---
+# Copilot doesn't need the full lesson text to work on components/pages.
+# When editing a specific lesson file, open it directly in the editor.
+src/data/lessons/building/
+src/data/lessons/design/
+src/data/lessons/module-*.ts
+
+# --- Build outputs and dependencies ---
+node_modules/
+dist/
+dist-ssr/
+
+# --- Binary / media assets ---
+public/videos/
+public/images/
+*.mp4
+*.mov
+*.MOV
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.avif
+*.heic
+*.HEIC
+
+# --- Playwright MCP screenshots and cache ---
+.playwright-mcp/
+
+# --- Stray screenshot files at project root ---
+*.png

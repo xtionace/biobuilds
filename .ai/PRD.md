@@ -526,70 +526,47 @@ Add Cebuano (Bisaya) language support to the **Building with Bamboo & Ecocrete**
 
 **Status**: Infrastructure complete. Content translation plans created, awaiting execution (6 separate plans, one per module).
 
-### Phase 7: Design Overhaul — "Best-in-Class Marketing Site & Free Course Experience"
+### Phase 7: Design Review & Polish
 
-A comprehensive design overhaul to elevate BioBuilds from a functional-but-utilitarian site into a visually compelling, best-in-class marketing and educational platform. This is the largest phase to date and is split into 5 sub-phases for manageability.
+A comprehensive, zone-by-zone design review to elevate BioBuilds from a functional site into a visually compelling, best-in-class marketing and educational platform. Uses the `@design-reviewer` agent for systematic evaluation against the BioBuilds design system.
 
-**Problem Statement:** The current site is functional but visually bland. Key issues identified:
-1. **Contact section on home page is sparse and redundant** — duplicates footer info with no contact form, just 3 small cards
-2. **Lesson instruction cards are boring** — the `step` content blocks are plain muted boxes with no numbering, icons, or visual hierarchy
-3. **Courses lack visual richness** — module overview and lesson pages are walls of text with minimal imagery; course heroes are text-on-gradient with no media
-4. **No scroll animations or micro-interactions** — every section loads statically
-5. **Inconsistent dark-mode support** — hardcoded colors in Section dark variant, Footer, About, badges
-6. **No social proof or trust signals** — no testimonials, partner logos, or certification badges
-7. **Marketing sections need stronger visual storytelling** — Benefits are icon-only cards, Product carousel lacks pagination, About has no photos
+**Visual Direction:** Linear.app minimalism + Airbnb warmth — generous whitespace, purposeful animation, rich media, clear hierarchy, and warmth.
 
-**Guiding Principle:** Every page should feel like it was designed by a studio that builds sites for Stripe, Airbnb, or Linear — generous whitespace, purposeful animation, rich media, clear hierarchy, and warmth.
+**Master Plan:** `.ai/plans/design-review/README.md`
+**Zone Plans:** `.ai/plans/design-review/zone-{NN}-{name}.md` (14 zones)
+**Agent:** `.github/agents/design-reviewer.agent.md`
 
-**Sub-Phase 7A: Home Page Marketing Overhaul**
-- [ ] Redesign Contact section → replace static info cards with a working contact form (name, email, message) + social links + embedded map placeholder. Move to a split-layout: form left, info + map right
-- [ ] Add scroll-triggered fade-in/slide-up animations to all home page sections (intersection observer, `prefers-reduced-motion` respected)
-- [ ] Redesign Benefits section → larger cards with image/illustration placeholders, hover lift effects, staggered animation on scroll
-- [ ] Enhance Product section → add carousel pagination dots, keyboard nav, auto-play option; add full-width hero image placeholder between header and carousel
-- [ ] Redesign About section → add team/location photo placeholders, replace hardcoded dark colors with theme tokens
-- [ ] Add social proof section → testimonials carousel or grid (placeholder quotes), partner/certification logo strip
-- [ ] Add CourseBanner visual enhancement → background image/pattern placeholder, subtle glow effect
-- [ ] Fix dark-mode inconsistencies across all marketing sections
+**Approach:** Review one zone per session. Each session follows: Pre-flight doc validation → Snapshot → Code review → Findings report → Owner feedback → Implementation → Validation.
 
-**Sub-Phase 7B: Course Experience Overhaul**
-- [ ] Redesign course hero sections → add hero image/video placeholder behind the gradient, parallax or fade effect
-- [ ] Redesign CourseCard component → add thumbnail image placeholder area, hover animation, visual course identity (color accent per course)
-- [ ] Redesign CourseModuleCard → add module cover image placeholder, progress ring instead of bar, hover effects
-- [ ] Redesign ModuleOverviewPage → add module hero image placeholder, lesson cards with thumbnail placeholders, visual progress tracking
-- [ ] Add "course roadmap" visual (timeline/path graphic showing module progression)
+**14 Zones:**
+1. Header & Navigation (global)
+2. Hero Section (homepage)
+3. Benefits Section (homepage)
+4. Product Section (homepage)
+5. Why Rice Husks (homepage)
+6. About Section (homepage)
+7. Media Showcase (homepage)
+8. Testimonials (homepage)
+9. Course Banner (homepage)
+10. Contact Section (homepage)
+11. Footer (global)
+12. Course Selection Page (`/learn`)
+13. Course Landing Page (`/learn/:slug`)
+14. Module & Lesson Pages (`/learn/.../module/...`)
 
-**Sub-Phase 7C: Lesson Experience Overhaul**
-- [ ] Redesign `step` content blocks → numbered steps with large step indicators, optional image placeholder per step, clear visual separation, connecting line between steps
-- [ ] Add `callout` content block type → branded callout boxes for key concepts (different from tip/warning)
-- [ ] Add `quiz` content block type → simple inline knowledge-check questions (no backend, client-side only)
-- [ ] Enhance lesson page layout → sticky table of contents (auto-generated from headings), reading progress bar, estimated read time
-- [ ] Add image placeholders strategically throughout existing lesson content (2-5 per lesson minimum)
-- [ ] Add video placeholders at section transitions in lessons where visual demonstration would help
-- [ ] Redesign lesson navigation → card-based next/prev with lesson thumbnail and title preview
-
-**Sub-Phase 7D: Global Components & Micro-interactions**
-- [ ] Add page transition animations (route changes)
-- [ ] Redesign Header → add active link indicator, glassmorphism effect, progress indicator for course pages
-- [ ] Redesign Footer → fix dark-mode theme, add social media links, add newsletter signup placeholder, back-to-top button
-- [ ] Add scroll-to-top button (floating FAB)
-- [ ] Fix all hardcoded colors → use theme tokens everywhere
-- [ ] Add `prefers-reduced-motion` support to all animations
-- [ ] Add skeleton loading states for lazy-loaded routes
-
-**Sub-Phase 7E: Polish & Performance**
-- [ ] Accessibility audit → fix all contrast issues, add missing ARIA attributes, test keyboard nav end-to-end
-- [ ] Performance audit → lazy-load all below-fold images, optimize bundle, verify Lighthouse score > 90
-- [ ] Responsive audit → test all pages at 375px, 768px, 1024px, 1440px; fix any overflow or touch-target issues
-- [ ] Dark mode audit → verify every component in both modes, screenshot comparison
-- [ ] Content review → remove outdated "course in development" messaging, verify all links work
+**Known Issues (from codebase audit):**
+- Hardcoded `neutral-900/800/700` gradients in Hero, CourseSelectionPage, CoursePage
+- Hardcoded `bg-white/10 text-white` badges in dark hero sections
+- About section badge uses `bg-white/10` on dark variant
+- All other sections use theme tokens correctly
 
 **Key Constraints:**
-- Images and videos are PLACEHOLDERS only in this phase — the owner will source/create them separately
-- No backend — contact form will need a third-party service (Formspree, Web3Forms, etc.) or can start as mailto: link
 - All changes must maintain Cebuano language support for the Building course
 - Must not break existing progress tracking in localStorage
+- Contact form uses FormSubmit.co (no backend changes)
+- Images/videos already in place — focus is on design tokens, spacing, accessibility, dark mode
 
-**Status**: Planning
+**Status**: Planning complete, ready to execute zone-by-zone
 
 ---
 
