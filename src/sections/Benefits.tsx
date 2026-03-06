@@ -31,7 +31,7 @@ const benefits: Benefit[] = [
     icon: Coins,
     title: "Affordable",
     description:
-      "Lower material and labor costs compared to traditional concrete hollow blocks, making sustainable building accessible.",
+      "Natural homes cost less to build and run — bamboo framing, ecocrete walls, and eco blocks reduce both material and long-term energy costs.",
   },
   {
     icon: Leaf,
@@ -43,7 +43,7 @@ const benefits: Benefit[] = [
     icon: ThermometerSun,
     title: "Thermal Insulation",
     description:
-      "Superior thermal performance keeps interiors cooler in tropical heat, cutting energy costs for cooling.",
+      "Rice-husk walls and Bingo Roof insulation keep interiors dramatically cooler in tropical heat — cutting the need for air conditioning.",
   },
   {
     icon: Flame,
@@ -53,15 +53,15 @@ const benefits: Benefit[] = [
   },
   {
     icon: BugOff,
-    title: "Termite Resistant",
+    title: "Bug Resistant",
     description:
-      "Alkaline materials naturally repel termites — no chemical treatment needed for long-lasting protection.",
+      "Alkaline materials naturally repel insects — no chemical treatment needed for long-lasting protection.",
   },
   {
     icon: Zap,
     title: "Fast Assembly",
     description:
-      "Larger block dimensions and lighter weight reduce construction time by up to 30% versus traditional CHB.",
+      "Dry-fit eco blocks and prefabricated bamboo framing cut construction time by up to 30% compared to conventional methods.",
   },
   {
     icon: Feather,
@@ -86,12 +86,12 @@ export function Benefits() {
             Key Benefits
           </Badge>
           <h2 className="text-3xl font-bold tracking-tight md:text-4xl">
-            Why Choose Eco Blocks?
+            Why Build Naturally?
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-            Ricecrete building blocks deliver real advantages for builders —
-            better performance, lower cost, and a smaller environmental
-            footprint.
+            Natural building systems deliver real advantages — better
+            comfort, lower costs, and a smaller environmental footprint
+            than conventional construction.
           </p>
         </div>
       </AnimatedSection>
@@ -105,7 +105,7 @@ export function Benefits() {
             <Card className="h-full border border-transparent transition-all duration-300 hover:-translate-y-1 hover:border-primary/20 hover:shadow-lg motion-reduce:hover:translate-y-0">
               <CardHeader>
                 <div className="mb-3 flex size-14 items-center justify-center rounded-xl bg-primary/10">
-                  <benefit.icon className="size-7 text-primary" />
+                  <benefit.icon className="size-7 text-primary" aria-hidden="true" />
                 </div>
                 <CardTitle>{benefit.title}</CardTitle>
                 <CardDescription>{benefit.description}</CardDescription>
@@ -118,7 +118,7 @@ export function Benefits() {
       <AnimatedSection delay={400}>
         <div className="mt-12 text-center">
           <Button size="lg" asChild>
-            <a href="#product">See Our Product</a>
+            <a href="#product">Explore Our Systems</a>
           </Button>
         </div>
       </AnimatedSection>

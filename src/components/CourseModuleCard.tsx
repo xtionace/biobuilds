@@ -1,5 +1,6 @@
 import type { LucideIcon } from "lucide-react"
 import { ChevronRight } from "lucide-react"
+import { Link } from "react-router-dom"
 import {
   Card,
   CardHeader,
@@ -19,7 +20,7 @@ interface CourseModuleCardProps {
   icon: LucideIcon
   moduleNumber: number
   completionPercentage?: number
-  onNavigate?: () => void
+  href?: string
 }
 
 function ProgressRing({ percentage }: { percentage: number }) {
@@ -74,31 +75,15 @@ export function CourseModuleCard({
   icon: Icon,
   moduleNumber,
   completionPercentage,
-  onNavigate,
+  href,
 }: CourseModuleCardProps) {
-  return (
+  const cardContent = (
     <Card
       className={cn(
         "flex h-full flex-col overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md motion-reduce:hover:translate-y-0",
-        onNavigate && "cursor-pointer hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+        href && "cursor-pointer hover:border-primary/50",
       )}
-      onClick={onNavigate}
-      role={onNavigate ? "button" : undefined}
-      tabIndex={onNavigate ? 0 : undefined}
-      onKeyDown={
-        onNavigate
-          ? (e: React.KeyboardEvent) => {
-              if (e.key === "Enter" || e.key === " ") {
-                e.preventDefault()
-                onNavigate()
-              }
-            }
-          : undefined
-      }
     >
-      {/* Gradient header area */}
-      <div className="h-16 bg-gradient-to-br from-primary/5 to-primary/10" />
-
       <CardHeader>
         <div className="mb-2 flex items-center gap-3">
           <div className="flex size-10 items-center justify-center rounded-lg bg-primary/10">
@@ -107,7 +92,7 @@ export function CourseModuleCard({
           <span className="text-sm font-medium text-muted-foreground">
             Module {moduleNumber}
           </span>
-          {onNavigate && (
+          {href && (
             <ChevronRight className="ml-auto size-4 text-muted-foreground" />
           )}
         </div>
@@ -140,4 +125,17 @@ export function CourseModuleCard({
       </CardContent>
     </Card>
   )
+
+  if (href) {
+    return (
+      <Link
+        to={href}
+        className="block h-full rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+      >
+        {cardContent}
+      </Link>
+    )
+  }
+
+  return cardContent
 }

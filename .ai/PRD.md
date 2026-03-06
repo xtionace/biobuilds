@@ -568,6 +568,41 @@ A comprehensive, zone-by-zone design review to elevate BioBuilds from a function
 
 **Status**: Planning complete, ready to execute zone-by-zone
 
+### Phase 8: Content Enhancement — Full Service Messaging
+
+The current site copy over-indexes on eco blocks as a standalone product. BioBuilds is a **natural building systems company** — it designs and builds complete homes, offers multiple material systems (bamboo, ecocrete, lime plaster, insulation), and trains builders. This phase updates all marketing copy to reflect the full scope of what BioBuilds does.
+
+**Business Context Reference:** `.ai/reference/business-context.md` — canonical document covering the full service catalog, target customers, differentiators, and content implications. Created from owner interview (March 2026).
+
+**Implementation Plan:** `.ai/plans/content-enhancement.md`
+
+**Problem:** Visitors currently see BioBuilds as "a company that sells eco blocks." The reality is much broader — complete home builds, treated bamboo, cast-in-place ecocrete, Bingo Roof insulation, Cool Rain luxury lime plaster, kenaf farming, and training. The contact section asks about "eco blocks for your next project" when visitors may want a complete build, materials, training, or partnership.
+
+**Scope — Sections to Update:**
+
+| Section | Current Focus | Updated Focus |
+|---------|--------------|---------------|
+| **Hero** | "Sustainable Building Blocks" | Natural home building systems — blocks, builds, bamboo, insulation |
+| **Benefits** | "Why Choose Eco Blocks?" | Why choose natural building? (broader than blocks) |
+| **Product** | "The Eco Block" only | Building systems overview — blocks + cast-in-place + bamboo + insulation |
+| **Contact** | "Ready to explore eco blocks?" | Invite inquiries about builds, materials, training, partnerships |
+| **About** | Already broader (good) | Minor refinements — mention specific services/products |
+| **CourseBanner** | Already good | No change needed |
+| **Course pages** | Already good | No change needed |
+
+**Content Principles:**
+- Lead with "Natural Home Building Systems" as the organizing concept
+- Position eco blocks as ONE part of a complete building system
+- Mention complete home builds prominently (turnkey, design+supervision)
+- Reference bamboo, ecocrete, Bingo Roof, Cool Rain by name where natural
+- Keep the professional, confident, sustainability-focused tone
+- Don't oversell planned/developing products — distinguish current vs. coming soon
+- Maintain all existing Cebuano translations (update `_ceb` fields for any changed Building course content)
+
+**Key Constraint:** This is a copy/content update only. No new sections, no new pages, no structural changes. Update existing text strings in existing components.
+
+**Status**: Plan created, awaiting execution
+
 ---
 
 ## 12. Success Criteria

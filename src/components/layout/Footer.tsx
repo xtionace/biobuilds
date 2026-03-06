@@ -1,13 +1,15 @@
 import { Link } from "react-router-dom"
-import { MapPin, Phone, Mail, Facebook, Instagram, Youtube } from "lucide-react"
+import { MapPin, Phone, Mail } from "lucide-react"
 import { Logo } from "@/components/Logo"
 
-const navLinks = [
-  { label: "Home", href: "/" },
+const routeLinks = [
+  { label: "Home", to: "/" },
+] as const
+
+const hashLinks = [
   { label: "Benefits", href: "/#benefits" },
   { label: "Product", href: "/#product" },
   { label: "Why Rice Husks", href: "/#why-rice" },
-  { label: "Courses", href: "/learn" },
   { label: "About", href: "/#about" },
   { label: "Contact", href: "/#contact" },
 ] as const
@@ -23,7 +25,7 @@ export function Footer() {
   return (
     <footer className="bg-footer text-footer-foreground">
       <div className="mx-auto max-w-6xl px-4 py-12 md:px-8">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand Column */}
           <div>
             <Logo inverted showTagline />
@@ -34,12 +36,21 @@ export function Footer() {
             <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-footer-foreground">
               Quick Links
             </h3>
-            <nav aria-label="Quick links" className="flex flex-col gap-2">
-              {navLinks.map((link) => (
+            <nav aria-label="Quick links" className="flex flex-col gap-1">
+              {routeLinks.map((link) => (
+                <Link
+                  key={link.to}
+                  to={link.to}
+                  className="rounded-sm py-2 text-sm text-footer-muted transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
+                >
+                  {link.label}
+                </Link>
+              ))}
+              {hashLinks.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
-                  className="rounded-sm text-sm text-footer-muted transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
+                  className="rounded-sm py-2 text-sm text-footer-muted transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
                 >
                   {link.label}
                 </a>
@@ -52,12 +63,12 @@ export function Footer() {
             <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-footer-foreground">
               Courses
             </h3>
-            <nav aria-label="Courses" className="flex flex-col gap-2">
+            <nav aria-label="Courses" className="flex flex-col gap-1">
               {courseLinks.map((link) => (
                 <Link
                   key={link.to}
                   to={link.to}
-                  className="rounded-sm text-sm text-footer-muted transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
+                  className="rounded-sm py-2 text-sm text-footer-muted transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
                 >
                   {link.label}
                 </Link>
@@ -75,7 +86,7 @@ export function Footer() {
                 <Phone className="size-4 shrink-0" />
                 <a
                   href="tel:+17015817578"
-                  className="rounded-sm transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
+                  className="rounded-sm py-2 transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
                 >
                   +1 (701) 581-7578
                 </a>
@@ -84,7 +95,7 @@ export function Footer() {
                 <Mail className="size-4 shrink-0" />
                 <a
                   href="mailto:sales@biobuildsystems.com"
-                  className="rounded-sm transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
+                  className="rounded-sm py-2 transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
                 >
                   sales@biobuildsystems.com
                 </a>
@@ -94,6 +105,7 @@ export function Footer() {
                 <span>San Carlos City, Negros Occidental</span>
               </li>
             </ul>
+            {/* Social links — hidden until real URLs are provided
             <div className="mt-4 flex items-center gap-3">
               <a href="https://facebook.com" aria-label="Facebook (opens in new tab)" target="_blank" rel="noopener noreferrer" className="rounded-sm text-footer-muted transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer">
                 <Facebook className="size-5" />
@@ -105,6 +117,7 @@ export function Footer() {
                 <Youtube className="size-5" />
               </a>
             </div>
+            */}
           </div>
         </div>
 

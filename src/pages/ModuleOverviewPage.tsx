@@ -1,7 +1,7 @@
 import { useContext } from "react"
 import { useParams, useNavigate, Link } from "react-router-dom"
 import { usePageTitle } from "@/hooks/usePageTitle"
-import { ArrowLeft, ArrowRight, CheckCircle2, Circle, Clock, ChevronsUpDown } from "lucide-react"
+import { ArrowLeft, ArrowRight, CheckCircle2, Circle, Clock } from "lucide-react"
 import { getModuleInCourse, getCourseBySlug } from "@/data/courses"
 import { useCourseProgress } from "@/hooks/useCourseProgress"
 import { Section } from "@/components/Section"
@@ -10,10 +10,11 @@ import { Badge } from "@/components/ui/badge"
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
 import { AnimatedSection } from "@/components/ui/animated-section"
 import { LanguageProvider } from "@/components/LanguageProvider"
-import { LanguageSwitcher } from "@/components/LanguageSwitcher"
 import { LanguageContext } from "@/lib/language-context"
 import { getDifficulty } from "@/lib/utils"
 import { t } from "@/data/i18n"
+import { CourseBreadcrumb } from "@/components/CourseBreadcrumb"
+import { ModuleJumpSelect } from "@/components/ModuleJumpSelect"
 import type { CourseLanguage } from "@/types/course"
 
 function ModuleOverviewContent() {
@@ -67,26 +68,14 @@ function ModuleOverviewContent() {
 
   return (
     <>
-      {/* Breadcrumb */}
-      <div className="border-b bg-muted/50 px-4 py-3 md:px-8">
-        <div className="mx-auto flex max-w-4xl items-center gap-2 text-sm text-muted-foreground">
-          <Link to="/learn" className="hover:text-foreground">
-            {t("courses", lang)}
-          </Link>
-          <span>/</span>
-          <Link
-            to={`/learn/${courseSlug}`}
-            className="hover:text-foreground"
-          >
-            {courseTitle}
-          </Link>
-          <span>/</span>
-          <span className="font-medium text-foreground">
-            {t("moduleLabel", lang)} {module.moduleNumber}
-          </span>
-          {isBuilding && <LanguageSwitcher className="ml-auto" />}
-        </div>
-      </div>
+      <CourseBreadcrumb
+        segments={[
+          { label: t("courses", lang), to: "/learn" },
+          { label: courseTitle, to: `/learn/${courseSlug}` },
+          { label: `${t("moduleLabel", lang)} ${module.moduleNumber}` },
+        ]}
+        showLanguageSwitcher={isBuilding}
+      />
 
       <Section>
         {/* Navigation row */}
@@ -100,32 +89,13 @@ function ModuleOverviewContent() {
             {t("backTo", lang)} {courseTitle}
           </Button>
 
-          {/* Module quick-jump */}
-          <div className="relative">
-            <select
-              value={module.id}
-              onChange={(e) =>
-                navigate(`/learn/${courseSlug}/module/${e.target.value}`)
-              }
-              className="appearance-none rounded-md border bg-background py-1.5 pl-3 pr-8 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-primary"
-              aria-label="Jump to module"
-            >
-              {course.modules.map((m) => {
-                const mTitle = lang === "ceb" && m.title_ceb ? m.title_ceb : m.title
-                return (
-                  <option key={m.id} value={m.id}>
-                    {t("moduleLabel", lang)} {m.moduleNumber}: {mTitle}
-                  </option>
-                )
-              })}
-            </select>
-            <ChevronsUpDown className="pointer-events-none absolute right-2 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
-          </div>
-        </div>
-
-        {/* Module hero placeholder */}
-        <div className="mb-8 flex aspect-[3/1] items-center justify-center rounded-xl bg-muted/60">
-          <Icon className="size-16 text-muted-foreground/20" />
+          <ModuleJumpSelect
+            modules={course.modules}
+            currentModuleId={module.id}
+            lang={lang}
+            onChange={(id) => navigate(`/learn/${courseSlug}/module/${id}`)}
+            className="relative"
+          />
         </div>
 
         {/* Module Header */}
@@ -184,48 +154,36 @@ function ModuleOverviewContent() {
                 : null
               return (
                 <AnimatedSection key={lesson.id} delay={index * 75}>
-                  <Card
-                    className="cursor-pointer transition-colors hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-                    onClick={() =>
-                      navigate(
-                        `/learn/${courseSlug}/module/${module.id}/lesson/${lesson.id}`,
-                      )
-                    }
-                    role="button"
-                    tabIndex={0}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
-                        e.preventDefault()
-                        navigate(
-                          `/learn/${courseSlug}/module/${module.id}/lesson/${lesson.id}`,
-                        )
-                      }
-                    }}
+                  <Link
+                    to={`/learn/${courseSlug}/module/${module.id}/lesson/${lesson.id}`}
+                    className="block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                   >
-                    <CardHeader className="py-4">
-                      <div className="flex items-start gap-4">
-                        {isComplete ? (
-                          <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-primary" />
-                        ) : (
-                          <Circle className="mt-0.5 size-5 shrink-0 text-muted-foreground" />
-                        )}
-                        <div className="flex-1">
-                          <CardTitle className="text-base">
-                            {index + 1}. {lessonTitle}
-                          </CardTitle>
-                          {previewText && (
-                            <p className="mt-1 truncate text-xs text-muted-foreground">
-                              {previewText}{previewText.length >= 100 ? "..." : ""}
-                            </p>
+                    <Card className="transition-colors hover:border-primary/50">
+                      <CardHeader className="py-4">
+                        <div className="flex items-start gap-4">
+                          {isComplete ? (
+                            <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-primary" />
+                          ) : (
+                            <Circle className="mt-0.5 size-5 shrink-0 text-muted-foreground" />
                           )}
-                          <CardDescription className="mt-1 flex items-center gap-1">
-                            <Clock className="size-3" />
-                            {lesson.duration}
-                          </CardDescription>
+                          <div className="flex-1">
+                            <CardTitle className="text-base">
+                              {index + 1}. {lessonTitle}
+                            </CardTitle>
+                            {previewText && (
+                              <p className="mt-1 truncate text-xs text-muted-foreground">
+                                {previewText}{previewText.length >= 100 ? "..." : ""}
+                              </p>
+                            )}
+                            <CardDescription className="mt-1 flex items-center gap-1">
+                              <Clock className="size-3" />
+                              {lesson.duration}
+                            </CardDescription>
+                          </div>
                         </div>
-                      </div>
-                    </CardHeader>
-                  </Card>
+                      </CardHeader>
+                    </Card>
+                  </Link>
                 </AnimatedSection>
               )
             })}

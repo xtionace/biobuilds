@@ -8,6 +8,11 @@ interface LogoProps {
 
 /** Geometric frame motif — two overlapping rounded rectangles */
 function LogoMark({ inverted }: { inverted: boolean }) {
+  // Back rect: inverted (footer on dark bg) → white/25%, else charcoal (light) / light gray (dark)
+  // Uses CSS classes for dark-mode reactivity when not explicitly inverted
+  const backFill = inverted ? "#ffffff" : "currentColor"
+  const backOpacity = inverted ? 0.25 : 0.18
+
   return (
     <svg
       width="26"
@@ -16,19 +21,19 @@ function LogoMark({ inverted }: { inverted: boolean }) {
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
-      className="shrink-0"
+      className={cn("shrink-0", !inverted && "text-[#3C3C3C] dark:text-[#c8c0b4]")}
     >
-      {/* Back rectangle — charcoal / white */}
+      {/* Back rectangle — adapts to theme via currentColor */}
       <rect
         x="0"
         y="0"
         width="15"
         height="15"
         rx="3"
-        fill={inverted ? "#ffffff" : "#3C3C3C"}
-        opacity={inverted ? 0.25 : 0.18}
+        fill={backFill}
+        opacity={backOpacity}
       />
-      {/* Front rectangle — gold accent */}
+      {/* Front rectangle — gold accent (brand constant) */}
       <rect
         x="7"
         y="7"

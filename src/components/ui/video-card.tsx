@@ -12,8 +12,8 @@ interface VideoCardProps {
   caption?: string;
   /** Additional CSS classes for the outer card */
   className?: string;
-  /** Aspect ratio class — defaults to 9:16 (portrait mobile video) */
-  aspectRatio?: "video" | "square" | "portrait" | "4/5";
+  /** Aspect ratio class — defaults to 16:9 (landscape video) */
+  aspectRatio?: "video" | "square" | "portrait";
 }
 
 /**
@@ -83,16 +83,15 @@ export function VideoCard({
     video: "aspect-video",
     square: "aspect-square",
     portrait: "aspect-[4/5]",
-    "4/5": "aspect-[4/5]",
   }[aspectRatio];
 
   return (
-    <Card className={cn("overflow-hidden p-0", className)}>
+    <Card className={cn("overflow-hidden p-0 transition-shadow hover:shadow-md", className)}>
       <button
         type="button"
-        className={cn("relative w-full cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-lg", aspectClass)}
+        className={cn("relative w-full cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-[inherit]", aspectClass)}
         onClick={togglePlay}
-        aria-label={isPlaying ? "Pause video" : "Play video"}
+        aria-label={`${isPlaying ? "Pause" : "Play"} ${caption ?? "video"}`}
       >
         <video
           ref={videoRef}
@@ -124,7 +123,7 @@ export function VideoCard({
 
       {caption && (
         <CardContent className="py-3">
-          <p className="text-muted-foreground text-sm">{caption}</p>
+          <p className="text-muted-foreground text-sm text-center">{caption}</p>
         </CardContent>
       )}
     </Card>

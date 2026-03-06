@@ -14,9 +14,9 @@ export function ThemeToggle() {
       title={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
     >
       {theme === "light" ? (
-        <Sun className="size-[18px]" />
-      ) : (
         <Moon className="size-[18px]" />
+      ) : (
+        <Sun className="size-[18px]" />
       )}
     </Button>
   )

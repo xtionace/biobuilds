@@ -1,5 +1,5 @@
 import { useState, useContext } from "react"
-import { useParams, useNavigate, Link } from "react-router-dom"
+import { useParams, useNavigate } from "react-router-dom"
 import { usePageTitle } from "@/hooks/usePageTitle"
 import {
   ArrowLeft,
@@ -8,7 +8,6 @@ import {
   CheckCircle2,
   Circle,
   Clock,
-  ChevronsUpDown,
   List,
 } from "lucide-react"
 import type { Module, CourseLanguage } from "@/types/course"
@@ -36,9 +35,10 @@ import {
 } from "@/components/ui/sheet"
 import { cn } from "@/lib/utils"
 import { LanguageProvider } from "@/components/LanguageProvider"
-import { LanguageSwitcher } from "@/components/LanguageSwitcher"
 import { LanguageContext } from "@/lib/language-context"
 import { t } from "@/data/i18n"
+import { CourseBreadcrumb } from "@/components/CourseBreadcrumb"
+import { ModuleJumpSelect } from "@/components/ModuleJumpSelect"
 
 interface LessonListProps {
   module: Module
@@ -66,7 +66,7 @@ function LessonList({
             key={l.id}
             onClick={() => onNavigate(l.id)}
             className={cn(
-              "flex w-full items-start gap-3 rounded-lg px-3 py-2.5 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+              "flex w-full items-start gap-3 rounded-lg px-3 py-2.5 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
               isCurrent
                 ? "bg-primary/10 text-primary"
                 : "text-foreground hover:bg-muted",
@@ -184,32 +184,16 @@ function LessonPageContent() {
       <ReadingProgress />
 
       {/* Breadcrumb */}
-      <div className="border-b bg-muted/50 px-4 py-3 md:px-8">
-        <div className="mx-auto flex max-w-6xl items-center gap-2 text-sm text-muted-foreground">
-          <Link to="/learn" className="hover:text-foreground">
-            {t("courses", lang)}
-          </Link>
-          <span>/</span>
-          <Link
-            to={`/learn/${courseSlug}`}
-            className="hover:text-foreground"
-          >
-            {courseTitle}
-          </Link>
-          <span>/</span>
-          <Link
-            to={`/learn/${courseSlug}/module/${moduleId}`}
-            className="hover:text-foreground"
-          >
-            {t("moduleLabel", lang)} {module.moduleNumber}
-          </Link>
-          <span>/</span>
-          <span className="font-medium text-foreground">
-            {t("lessonLabel", lang)} {currentIndex + 1}
-          </span>
-          {isBuilding && <LanguageSwitcher className="ml-auto" />}
-        </div>
-      </div>
+      <CourseBreadcrumb
+        segments={[
+          { label: t("courses", lang), to: "/learn" },
+          { label: courseTitle, to: `/learn/${courseSlug}` },
+          { label: `${t("moduleLabel", lang)} ${module.moduleNumber}`, to: `/learn/${courseSlug}/module/${moduleId}` },
+          { label: `${t("lessonLabel", lang)} ${currentIndex + 1}` },
+        ]}
+        showLanguageSwitcher={isBuilding}
+        maxWidth="max-w-6xl"
+      />
 
       <div className="mx-auto max-w-6xl px-4 py-8 md:px-8">
         <div className="flex gap-10">
@@ -217,33 +201,21 @@ function LessonPageContent() {
           <aside className="hidden w-60 shrink-0 lg:block">
             <div className="sticky top-24">
               {/* Module quick-jump */}
-              <div className="relative mb-4">
-                <select
-                  value={moduleId}
-                  onChange={(e) => {
-                    const targetMod = course.modules.find(
-                      (m) => m.id === e.target.value,
+              <ModuleJumpSelect
+                modules={course.modules}
+                currentModuleId={moduleId}
+                lang={lang}
+                compact
+                onChange={(id) => {
+                  const targetMod = course.modules.find((m) => m.id === id)
+                  if (targetMod && targetMod.lessons.length > 0) {
+                    navigate(
+                      `/learn/${courseSlug}/module/${targetMod.id}/lesson/${targetMod.lessons[0].id}`,
                     )
-                    if (targetMod && targetMod.lessons.length > 0) {
-                      navigate(
-                        `/learn/${courseSlug}/module/${targetMod.id}/lesson/${targetMod.lessons[0].id}`,
-                      )
-                    }
-                  }}
-                  className="w-full appearance-none rounded-md border bg-background py-1.5 pl-3 pr-8 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-primary"
-                  aria-label="Jump to module"
-                >
-                  {course.modules.map((m) => {
-                    const mTitle = lang === "ceb" && m.title_ceb ? m.title_ceb : m.title
-                    return (
-                      <option key={m.id} value={m.id}>
-                        M{m.moduleNumber}: {mTitle}
-                      </option>
-                    )
-                  })}
-                </select>
-                <ChevronsUpDown className="pointer-events-none absolute right-2 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
-              </div>
+                  }
+                }}
+                className="relative mb-4"
+              />
               <LessonList
                 module={module}
                 currentLessonId={lessonId}
@@ -371,34 +343,22 @@ function LessonPageContent() {
             <SheetTitle>{t("moduleLabel", lang)} {module.moduleNumber} {t("lessonsLabel", lang)}</SheetTitle>
           </SheetHeader>
           {/* Mobile module quick-jump */}
-          <div className="relative mt-4">
-            <select
-              value={moduleId}
-              onChange={(e) => {
-                const targetMod = course.modules.find(
-                  (m) => m.id === e.target.value,
+          <ModuleJumpSelect
+            modules={course.modules}
+            currentModuleId={moduleId}
+            lang={lang}
+            compact
+            onChange={(id) => {
+              const targetMod = course.modules.find((m) => m.id === id)
+              if (targetMod && targetMod.lessons.length > 0) {
+                navigate(
+                  `/learn/${courseSlug}/module/${targetMod.id}/lesson/${targetMod.lessons[0].id}`,
                 )
-                if (targetMod && targetMod.lessons.length > 0) {
-                  navigate(
-                    `/learn/${courseSlug}/module/${targetMod.id}/lesson/${targetMod.lessons[0].id}`,
-                  )
-                  setSidebarOpen(false)
-                }
-              }}
-              className="w-full appearance-none rounded-md border bg-background py-1.5 pl-3 pr-8 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-primary"
-              aria-label="Jump to module"
-            >
-              {course.modules.map((m) => {
-                const mTitle = lang === "ceb" && m.title_ceb ? m.title_ceb : m.title
-                return (
-                  <option key={m.id} value={m.id}>
-                    M{m.moduleNumber}: {mTitle}
-                  </option>
-                )
-              })}
-            </select>
-            <ChevronsUpDown className="pointer-events-none absolute right-2 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
-          </div>
+                setSidebarOpen(false)
+              }
+            }}
+            className="relative mt-4"
+          />
           <div className="mt-4">
             <LessonList
               module={module}

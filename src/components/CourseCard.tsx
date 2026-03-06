@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom"
+import { Link } from "react-router-dom"
 import { ArrowRight, BookOpen, Clock } from "lucide-react"
 import type { Course } from "@/types/course"
 import {
@@ -9,14 +9,12 @@ import {
   CardDescription,
 } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Button } from "@/components/ui/button"
 
 interface CourseCardProps {
   course: Course
 }
 
 export function CourseCard({ course }: CourseCardProps) {
-  const navigate = useNavigate()
   const Icon = course.icon
   const totalLessons = course.modules.reduce(
     (sum, m) => sum + m.lessons.length,
@@ -24,23 +22,7 @@ export function CourseCard({ course }: CourseCardProps) {
   )
 
   return (
-    <Card
-      className="flex h-full cursor-pointer flex-col overflow-hidden border-t-4 border-t-primary transition-all duration-300 hover:-translate-y-1 hover:shadow-xl motion-reduce:hover:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-      onClick={() => navigate(`/learn/${course.slug}`)}
-      role="button"
-      tabIndex={0}
-      onKeyDown={(e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault()
-          navigate(`/learn/${course.slug}`)
-        }
-      }}
-    >
-      {/* Thumbnail placeholder */}
-      <div className="flex aspect-[16/9] items-center justify-center bg-muted/60">
-        <Icon className="size-12 text-muted-foreground/30" />
-      </div>
-
+    <Card className="group relative flex h-full flex-col overflow-hidden border-t-4 border-t-primary transition-all duration-300 hover:-translate-y-1 hover:shadow-xl motion-reduce:hover:translate-y-0">
       <CardHeader>
         <div className="mb-3 flex size-12 items-center justify-center rounded-xl bg-primary/10">
           <Icon className="size-6 text-primary" />
@@ -92,10 +74,20 @@ export function CourseCard({ course }: CourseCardProps) {
 
         {/* CTA */}
         <div className="mt-auto pt-6">
-          <Button className="w-full" tabIndex={-1}>
+          <Link
+            to={`/learn/${course.slug}`}
+            className="relative z-10 inline-flex w-full items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow-sm transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+          >
             View Course
             <ArrowRight className="ml-2 size-4" />
-          </Button>
+          </Link>
+          {/* Stretched link overlay — makes entire card clickable */}
+          <Link
+            to={`/learn/${course.slug}`}
+            className="absolute inset-0 z-0"
+            tabIndex={-1}
+            aria-hidden="true"
+          />
         </div>
       </CardContent>
     </Card>

@@ -39,13 +39,13 @@ export function LessonRenderer({ content }: LessonRendererProps) {
   return (
     <div className="space-y-0">
       {content.map((block, index) => (
-        <ContentBlock key={index} block={block} stepNumber={stepNumbers[index]} headingIndex={headingIndices[index]} />
+        <ContentBlock key={index} block={block} blockIndex={index} stepNumber={stepNumbers[index]} headingIndex={headingIndices[index]} />
       ))}
     </div>
   )
 }
 
-function ContentBlock({ block, stepNumber, headingIndex }: { block: LessonContent; stepNumber: number; headingIndex: number }) {
+function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: LessonContent; blockIndex: number; stepNumber: number; headingIndex: number }) {
   const lang = useLanguage()
 
   switch (block.type) {
@@ -90,27 +90,30 @@ function ContentBlock({ block, stepNumber, headingIndex }: { block: LessonConten
 
     case "tip":
       return (
-        <div className="my-6 flex gap-3 rounded-lg border border-blue-200 bg-blue-50 p-4 dark:border-blue-800 dark:bg-blue-950">
-          <Info className="mt-0.5 size-5 shrink-0 text-blue-600 dark:text-blue-400" />
-          <p className="text-sm leading-6 text-blue-900 dark:text-blue-100">{getText(block, "text", lang)}</p>
+        <div className="my-6 flex gap-3 rounded-lg border border-info-border bg-info-bg p-4">
+          <Info className="mt-0.5 size-5 shrink-0 text-info-icon" />
+          <p className="text-sm leading-6 text-info-text">{getText(block, "text", lang)}</p>
         </div>
       )
 
     case "warning":
       return (
-        <div className="my-6 flex gap-3 rounded-lg border border-amber-200 bg-amber-50 p-4 dark:border-amber-800 dark:bg-amber-950">
-          <AlertTriangle className="mt-0.5 size-5 shrink-0 text-amber-600 dark:text-amber-400" />
-          <p className="text-sm leading-6 text-amber-900 dark:text-amber-100">{getText(block, "text", lang)}</p>
+        <div className="my-6 flex gap-3 rounded-lg border border-warning-border bg-warning-bg p-4">
+          <AlertTriangle className="mt-0.5 size-5 shrink-0 text-warning-icon" />
+          <p className="text-sm leading-6 text-warning-text">{getText(block, "text", lang)}</p>
         </div>
       )
 
     case "step":
       return (
-        <div className="mb-4 flex gap-4 rounded-lg border-l-4 border-primary p-4 bg-muted/30">
-          <div className="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">
-            {stepNumber}
+        <div className="flex gap-4">
+          <div className="flex flex-col items-center">
+            <div className="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">
+              {stepNumber}
+            </div>
+            <div className="w-0.5 flex-1 bg-border" />
           </div>
-          <div className="flex-1">
+          <div className="pb-6">
             <p className="text-sm leading-7">{getText(block, "text", lang)}</p>
             {block.src && (
               <img src={block.src} alt={getText(block, "alt", lang) ?? "Step illustration"} loading="lazy" decoding="async" className="mt-3 w-full rounded-lg border" />
@@ -138,7 +141,7 @@ function ContentBlock({ block, stepNumber, headingIndex }: { block: LessonConten
               <iframe
                 className="size-full"
                 src={`https://www.youtube-nocookie.com/embed/${block.videoId}?rel=0&modestbranding=1`}
-                title={title ?? "Video"}
+                title={title ?? `Lesson video ${blockIndex + 1}`}
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
@@ -177,9 +180,9 @@ function ContentBlock({ block, stepNumber, headingIndex }: { block: LessonConten
     case "callout": {
       const variant = block.variant ?? "info"
       const variantStyles = {
-        info: { border: "border-blue-200 dark:border-blue-800", bg: "bg-blue-50 dark:bg-blue-950", icon: Info, iconColor: "text-blue-600 dark:text-blue-400", titleColor: "text-blue-900 dark:text-blue-100", textColor: "text-blue-800 dark:text-blue-200" },
-        "key-concept": { border: "border-amber-200 dark:border-amber-800", bg: "bg-amber-50 dark:bg-amber-950", icon: Lightbulb, iconColor: "text-amber-600 dark:text-amber-400", titleColor: "text-amber-900 dark:text-amber-100", textColor: "text-amber-800 dark:text-amber-200" },
-        remember: { border: "border-green-200 dark:border-green-800", bg: "bg-green-50 dark:bg-green-950", icon: Bookmark, iconColor: "text-green-600 dark:text-green-400", titleColor: "text-green-900 dark:text-green-100", textColor: "text-green-800 dark:text-green-200" },
+        info: { border: "border-info-border", bg: "bg-info-bg", icon: Info, iconColor: "text-info-icon", titleColor: "text-info-fg", textColor: "text-info-text" },
+        "key-concept": { border: "border-warning-border", bg: "bg-warning-bg", icon: Lightbulb, iconColor: "text-warning-icon", titleColor: "text-warning-fg", textColor: "text-warning-text" },
+        remember: { border: "border-success-border", bg: "bg-success-bg", icon: Bookmark, iconColor: "text-success-icon", titleColor: "text-success-fg", textColor: "text-success-text" },
         example: { border: "border-muted-foreground/20", bg: "bg-muted/50", icon: FileText, iconColor: "text-muted-foreground", titleColor: "text-foreground", textColor: "text-muted-foreground" },
       }
       const s = variantStyles[variant]
@@ -233,18 +236,18 @@ function ContentBlock({ block, stepNumber, headingIndex }: { block: LessonConten
 
     case "overview":
       return (
-        <div className="my-6 rounded-lg border border-emerald-200 bg-emerald-50 p-5 dark:border-emerald-800 dark:bg-emerald-950">
+        <div className="my-6 rounded-lg border border-overview-border bg-overview-bg p-5">
           <div className="mb-3 flex items-center gap-2">
-            <BookOpen className="size-5 text-emerald-600 dark:text-emerald-400" />
-            <h3 className="text-base font-bold text-emerald-900 dark:text-emerald-100">
+            <BookOpen className="size-5 text-overview-icon" />
+            <h2 className="text-base font-bold text-overview-fg">
               {t("whatYoullLearn", lang)}
-            </h3>
+            </h2>
           </div>
           <ul className="ml-6 list-disc space-y-1.5">
             {getItems(block, lang)?.map((item, i) => (
               <li
                 key={i}
-                className="text-sm leading-6 text-emerald-800 dark:text-emerald-200"
+                className="text-sm leading-6 text-overview-text"
               >
                 {item}
               </li>

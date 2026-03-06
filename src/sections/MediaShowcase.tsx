@@ -35,7 +35,10 @@ export function MediaShowcase() {
   return (
     <Section id="media">
       <div className="text-center">
-        <h2 className="text-3xl font-bold tracking-tight md:text-4xl">
+        <p className="text-sm font-semibold uppercase tracking-wider text-primary">
+          Video Gallery
+        </p>
+        <h2 className="mt-2 text-3xl font-bold tracking-tight md:text-4xl">
           See It In Action
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">

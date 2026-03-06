@@ -13,7 +13,7 @@ const STORAGE_KEY = "theme"
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [theme, setThemeState] = useState<Theme>(() => {
     const stored = localStorage.getItem(STORAGE_KEY)
-    return stored === "dark" ? "dark" : "light"
+    return stored === "light" ? "light" : "dark"
   })
 
   // Apply class to <html>

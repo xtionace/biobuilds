@@ -11,6 +11,7 @@ import {
   Sheet,
   SheetClose,
   SheetContent,
+  SheetDescription,
   SheetHeader,
   SheetTitle,
   SheetTrigger,
@@ -101,6 +102,7 @@ export function Header() {
         {/* Logo */}
         <a
           href="/"
+          aria-label="BioBuilds — Go to homepage"
           onClick={(e) => {
             e.preventDefault()
             if (location.pathname === "/") {
@@ -133,7 +135,7 @@ export function Header() {
                 {link.label}
                 <span
                   className={cn(
-                    "absolute -bottom-1 left-0 right-0 h-0.5 rounded-full bg-primary transition-all duration-300 ease-in-out",
+                    "absolute -bottom-1 left-0 right-0 h-0.5 rounded-full bg-primary transition-all duration-300 ease-in-out motion-reduce:transition-none",
                     isActive
                       ? "scale-x-100 opacity-100"
                       : "scale-x-0 opacity-0 group-hover:scale-x-100 group-hover:opacity-40",
@@ -176,6 +178,9 @@ export function Header() {
                   <Logo />
                 </Link>
               </SheetTitle>
+              <SheetDescription className="sr-only">
+                Site navigation and theme settings
+              </SheetDescription>
             </SheetHeader>
             <nav aria-label="Main navigation" className="mt-6 flex flex-col gap-1 px-4">
               {navLinks.map((link) => {

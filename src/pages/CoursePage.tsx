@@ -58,7 +58,7 @@ function CoursePageContent() {
       {isBuilding && <LanguageDialog />}
 
       {/* Hero */}
-      <section className="relative bg-gradient-to-br from-neutral-900 via-neutral-800 to-neutral-700 px-4 py-16 text-white md:px-8 md:py-20">
+      <section className="relative bg-gradient-to-br from-[oklch(0.20_0.015_75)] via-[oklch(0.24_0.012_75)] to-[oklch(0.28_0.010_75)] px-4 py-16 text-white md:px-8 md:py-20">
         <div
           className="absolute inset-0 z-[1] opacity-[0.04]"
           style={{
@@ -69,35 +69,35 @@ function CoursePageContent() {
         />
         <div className="relative z-10 mx-auto max-w-4xl">
           {/* Breadcrumb */}
-          <div className="mb-6 flex items-center gap-2 text-sm text-neutral-400">
+          <div className="mb-6 flex items-center gap-2 text-sm text-[oklch(0.60_0.01_75)]">
             <Link to="/learn" className="hover:text-white">
               {t("courses", lang)}
             </Link>
             <span>/</span>
             <span className="text-white">{courseTitle}</span>
             {isBuilding && (
-              <LanguageSwitcher className="ml-auto [&_button]:text-neutral-300 [&_button]:border-neutral-600 [&_div]:border-neutral-600 [&_.size-4]:text-neutral-400" />
+              <LanguageSwitcher className="ml-auto [&_button]:text-[oklch(0.75_0.008_75)] [&_button]:border-[oklch(0.45_0.01_75)] [&_div]:border-[oklch(0.45_0.01_75)] [&_.size-4]:text-[oklch(0.60_0.01_75)]" />
             )}
           </div>
 
           <div className="flex items-start gap-4">
-            <div className="hidden size-14 items-center justify-center rounded-xl bg-white/10 sm:flex">
+            <div className="hidden size-14 items-center justify-center rounded-xl bg-foreground/10 sm:flex">
               <Icon className="size-7 text-white" />
             </div>
             <div>
               <Badge
                 variant="secondary"
-                className="mb-3 bg-white/10 text-white hover:bg-white/20"
+                className="mb-3 bg-foreground/10 text-white hover:bg-foreground/20"
               >
                 {t("freeCourse", lang)} · {getDifficulty(course.level, lang)} · {t("selfPaced", lang)}
               </Badge>
               <h1 className="text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
                 {courseTitle}
               </h1>
-              <p className="mt-3 max-w-2xl text-lg text-neutral-300">
+              <p className="mt-3 max-w-2xl text-lg text-[oklch(0.75_0.008_75)]">
                 {courseDescription}
               </p>
-              <div className="mt-4 flex flex-wrap items-center gap-4 text-sm text-neutral-400">
+              <div className="mt-4 flex flex-wrap items-center gap-4 text-sm text-[oklch(0.60_0.01_75)]">
                 <span className="flex items-center gap-1">
                   <BookOpen className="size-4" />
                   {course.modules.length} {t("modules", lang)}
@@ -163,9 +163,7 @@ function CoursePageContent() {
                   mod.id,
                   mod.lessons.length,
                 )}
-                onNavigate={() =>
-                  navigate(`/learn/${course.slug}/module/${mod.id}`)
-                }
+                href={`/learn/${course.slug}/module/${mod.id}`}
               />
             </AnimatedSection>
           ))}

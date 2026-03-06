@@ -69,17 +69,18 @@ export function Hero() {
           variant="secondary"
           className="mb-6 bg-white/10 text-white hover:bg-white/20"
         >
-          Sustainable · Affordable · Philippine-Made
+          Natural Building · Complete Homes · Philippine-Made
         </Badge>
 
         <h1 className="text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
-          Sustainable Building Blocks Made from Philippine Rice Husks
+          Natural Home Building Systems from the Philippines
         </h1>
 
         <p className="mx-auto mt-6 max-w-2xl text-lg text-neutral-300 md:text-xl">
-          BioBuilds produces eco-friendly ricecrete blocks — turning abundant
-          agricultural waste into high-performance, affordable building materials
-          for the construction industry.
+          BioBuilds designs and builds comfortable, naturally cool homes
+          using bamboo, ecocrete, and rice-husk eco blocks — turning
+          Philippine agricultural waste into complete, high-performance
+          building systems.
         </p>
 
         <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center">
