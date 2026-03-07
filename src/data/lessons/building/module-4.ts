@@ -326,6 +326,8 @@ const placeholderLessons: Lesson[] = [
         caption: "Hand-placed hempcrete cast around a structural frame — ricecrete uses the same technique: pack the mix into formwork in layers around the bamboo frame, then tamp firm (image: The Last Straw)",
         caption_ceb:
           "Hand-placed hempcrete gi-cast palibot sa structural frame — ang ricecrete naggamit sa pareho nga teknik: ipuno ang sagol sa formwork sa mga layer palibot sa bamboo frame, dayon tamping og maayo (hulagway: The Last Straw)",
+        size: "md",
+        layout: "float-right",
       },
       {
         type: "paragraph",

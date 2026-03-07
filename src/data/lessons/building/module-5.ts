@@ -58,14 +58,14 @@ export const buildingModule5Lessons: Lesson[] = [
           "Larger pads (600 × 600 mm) for soft or clayey soils, or for posts carrying heavy roof loads",
           "Depth: bottom of pad at least 300 mm below grade (below the topsoil layer)",
           "Reinforcement: a single layer of 10 mm rebar in a grid pattern (3 bars each way) for crack control",
-          "Cast a raised plinth or insert a steel pipe sleeve into the wet concrete to connect the bamboo post (see Lesson 2)",
+          "Cast a raised plinth with embedded rebar to connect the bamboo post using the rebar-and-stone method (see Lesson 2)",
         ],
         items_ceb: [
           "Kasagaran nga gidak-on: 400 × 400 × 200 mm para sa single-storey bamboo buildings sa lig-on nga yuta",
           "Mas dako nga pads (600 × 600 mm) para sa humok o clay nga mga yuta, o para sa mga post nga nagdala og bug-at nga load sa atop",
           "Giladmon: ilalom sa pad labing menos 300 mm ubos sa grade (ubos sa topsoil layer)",
           "Reinforcement: usa ka layer sa 10 mm rebar sa grid pattern (3 ka bars sa matag direksyon) para sa crack control",
-          "Mag-cast og raised plinth o magbutang og steel pipe sleeve sa basa nga concrete aron makonektar ang bamboo post (tan-awa ang Leksyon 2)",
+          "Mag-cast og raised plinth nga may embedded rebar aron makonektar ang bamboo post gamit ang rebar-and-stone method (tan-awa ang Leksyon 2)",
         ],
       },
       {
@@ -180,15 +180,15 @@ export const buildingModule5Lessons: Lesson[] = [
         items: [
           "Height: minimum 200 mm above finished grade — 300 mm or more in flood-prone areas",
           "Diameter or cross-section: 200 × 200 mm or 200 mm diameter, depending on the post size",
-          "Cast a steel pipe sleeve or rebar pin into the plinth top for the bamboo connection",
-          "Apply a damp-proof course (DPC) — a strip of bituminous membrane — on the plinth top before installing the bamboo post",
+          "Set a rebar pin into the plinth top for the bamboo connection, with a stone moisture barrier placed over the rebar (see Lesson 2)",
+          "The stone moisture barrier replaces the traditional DPC — it physically separates bamboo from concrete and breaks capillary moisture transfer",
           "The plinth is the single most effective defense against bamboo decay — never omit it",
         ],
         items_ceb: [
           "Gitas-on: minimum 200 mm ibabaw sa nahuman nga grade — 300 mm o labaw pa sa mga lugar nga prone sa baha",
           "Dayametra o cross-section: 200 × 200 mm o 200 mm dayametra, depende sa gidak-on sa post",
-          "Mag-cast og steel pipe sleeve o rebar pin ngadto sa ibabaw sa plinth para sa bamboo connection",
-          "Magbutang og damp-proof course (DPC) — usa ka strip sa bituminous membrane — sa ibabaw sa plinth sa dili pa i-install ang bamboo post",
+          "Magbutang og rebar pin sa ibabaw sa plinth para sa bamboo connection, nga may bato nga moisture barrier gibutang ibabaw sa rebar (tan-awa ang Leksyon 2)",
+          "Ang bato nga moisture barrier nagpuli sa tradisyonal nga DPC — kini pisikal nga nagbulag sa kawayan gikan sa concrete ug nagputol sa capillary moisture transfer",
           "Ang plinth mao ang pinaka-epektibo nga depensa batok sa pagdunot sa bamboo — ayaw gyud kini kalimti",
         ],
       },
@@ -229,201 +229,172 @@ export const buildingModule5Lessons: Lesson[] = [
   },
   {
     id: "b-lesson-2",
-    title: "Bamboo-to-Concrete Connections",
-    title_ceb: "Mga Bamboo-to-Concrete Connections",
+    title: "Bamboo-to-Foundation Connections",
+    title_ceb: "Mga Koneksyon sa Kawayan ngadto sa Pundasyon",
     duration: "15 min",
     content: [
       {
         type: "overview",
         items: [
-          "Install the recommended steel pipe sleeve connection method",
-          "Compare four connection approaches from best to worst practice",
-          "Understand uplift resistance requirements for typhoon zones",
-          "Prevent moisture transfer between concrete and bamboo",
+          "Build the recommended rebar-and-stone foundation connection used at Bamboo U",
+          "Understand every layer: concrete base, rebar, stone moisture barrier, bamboo, and cement fill",
+          "Learn why a moisture barrier between concrete and bamboo is essential for longevity",
+          "Execute each step with the correct materials and curing times",
         ],
         items_ceb: [
-          "I-install ang girekomenda nga steel pipe sleeve connection method",
-          "Itandi ang upat ka pamaagi sa connection gikan sa pinakamaayo hangtod sa pinakadautan",
-          "Sabta ang mga kinahanglanon sa uplift resistance para sa typhoon zones",
-          "Pugngan ang pagbalhin sa moisture tali sa concrete ug bamboo",
+          "Tukura ang girekomenda nga rebar-and-stone foundation connection nga gigamit sa Bamboo U",
+          "Sabta ang matag layer: concrete base, rebar, stone moisture barrier, kawayan, ug cement fill",
+          "Tun-i ngano kritikal ang moisture barrier tali sa concrete ug kawayan para sa kalungtaron",
+          "Buhata ang matag lakang gamit ang sakto nga mga materyales ug oras sa pag-cure",
         ],
-      },
-      {
-        type: "paragraph",
-        text: "The connection between your bamboo posts and their concrete foundations is the most critical detail in the entire building. Get it right and the building stands firm for decades. Get it wrong and you face moisture decay, wind uplift failure, or posts that slowly shift out of position. This lesson covers four connection methods — from best practice to worst — so you can choose and execute the right approach for your project.",
-        text_ceb:
-          "Ang koneksyon tali sa imong bamboo posts ug ilang concrete foundations mao ang pinaka-kritikal nga detalye sa tibuok building. Kung sakto kini, ang building mobarog nga lig-on sulod sa mga dekada. Kung sayop, mag-atubang ka og moisture decay, wind uplift failure, o mga post nga hinay-hinay nga mausab sa posisyon. Kini nga leksyon naglangkob sa upat ka pamaagi sa koneksyon — gikan sa pinakamaayo hangtod sa pinakadautan — aron makapili ka ug mabuhat ang sakto nga pamaagi para sa imong proyekto.",
-      },
-      {
-        type: "heading",
-        level: 2,
-        text: "Steel Pipe Sleeve (Recommended)",
-        text_ceb: "Steel Pipe Sleeve (Girekomenda)",
-      },
-      {
-        type: "paragraph",
-        text: "A short section of galvanized steel pipe is cast vertically into the concrete plinth. The bamboo post slides over or into the pipe, and the gap is filled with mortar. This is the best all-around method: it provides positive uplift resistance, allows precise post positioning, and creates an air gap between the bamboo and concrete that prevents moisture transfer.",
-        text_ceb:
-          "Usa ka mubo nga seksyon sa galvanized steel pipe ang gi-cast nga patindog sa concrete plinth. Ang bamboo post mosulod ibabaw o sa sulod sa pipe, ug ang gintang gipuno og mortar. Kini ang pinakamaayo sa tanang pamaagi: naghatag kini og positibo nga uplift resistance, nagtugot sa tukma nga pagposisyon sa post, ug naghimo og air gap tali sa bamboo ug concrete nga nagpugong sa pagbalhin sa moisture.",
       },
       {
         type: "image",
-        src: "/images/lessons/building/b-m5/steel-pipe-sleeve-connection.jpg",
-        alt: "Four photographs of steel pipe sleeve bamboo connections: (a) steel clamp bands securing bamboo to steel pipes under load testing, (b) steel base plate foundation connection with bamboo posts and diagonal braces, (c) assembled bamboo space frame using steel sleeve connectors, (d) close-up of a steel sleeve clamp joining two bamboo culms",
+        src: "/images/lessons/building/b-m5/foundation-connection-diagram.webp",
+        alt: "Diagram showing the bamboo-to-foundation connection system: concrete base with embedded rebar, a flat stone moisture barrier with a hole for the rebar, and a bamboo post seated over the rebar and filled with cement",
         alt_ceb:
-          "Upat ka litrato sa steel pipe sleeve bamboo connections: (a) steel clamp bands nga nagsiguro sa bamboo ngadto sa steel pipes ubos sa load testing, (b) steel base plate foundation connection nga may bamboo posts ug diagonal braces, (c) na-assemble nga bamboo space frame gamit ang steel sleeve connectors, (d) close-up sa steel sleeve clamp nga nag-apil sa duha ka bamboo culms",
-        caption: "Steel pipe sleeve connections — steel pipes and clamp bands create strong, reliable joints between bamboo members and foundations (source: MDPI Buildings)",
+          "Dayagram nga nagpakita sa sistema sa koneksyon sa kawayan ngadto sa pundasyon: concrete base nga may embedded rebar, patag nga bato nga moisture barrier nga may lungag para sa rebar, ug poste sa kawayan nga nakalingkod ibabaw sa rebar ug gipuno og semento",
+        caption: "Bamboo foundation connection — the complete system from concrete base to bamboo post, showing the stone moisture barrier that protects bamboo from ground moisture",
         caption_ceb:
-          "Steel pipe sleeve connections — ang steel pipes ug clamp bands naghimo og lig-on, kasaligan nga mga joints tali sa bamboo members ug foundations (tinubdan: MDPI Buildings)",
+          "Koneksyon sa pundasyon sa kawayan — ang kompleto nga sistema gikan sa concrete base hangtod sa poste sa kawayan, nagpakita sa stone moisture barrier nga nagpanalipod sa kawayan gikan sa moisture sa yuta",
+        size: "sm",
+        layout: "float-right",
+      },
+      {
+        type: "paragraph",
+        text: "The connection between your bamboo posts and their concrete foundations is the most critical detail in the entire building. Get it right and the building stands firm for decades. Get it wrong and you face moisture decay, wind uplift failure, or posts that slowly shift out of position. This lesson teaches the method used at Bamboo U — a proven, field-tested approach that uses a concrete base with embedded rebar, a natural stone moisture barrier, and a cement-filled bamboo post to create a strong, moisture-resistant, and long-lasting connection.",
+        text_ceb:
+          "Ang koneksyon tali sa imong mga poste sa kawayan ug ilang concrete foundations mao ang pinaka-kritikal nga detalye sa tibuok building. Kung sakto kini, ang building mobarog nga lig-on sulod sa mga dekada. Kung sayop, mag-atubang ka og moisture decay, wind uplift failure, o mga post nga hinay-hinay nga mausab sa posisyon. Kini nga leksyon nagtudlo sa pamaagi nga gigamit sa Bamboo U — usa ka napamatud-an, field-tested nga pamaagi nga naggamit og concrete base nga may embedded rebar, natural nga bato isip moisture barrier, ug cement-filled bamboo post aron maghimo og lig-on, moisture-resistant, ug malungtaron nga koneksyon.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why This Method Works",
+        text_ceb: "Ngano Molihok Kini nga Pamaagi",
+      },
+      {
+        type: "paragraph",
+        text: "Bamboo's greatest enemy is moisture at the base. When bamboo sits directly on concrete, water wicks upward through the porous concrete and rots the bamboo from the inside. The Bamboo U method solves this with three key principles: a rebar pin embedded in concrete provides structural anchorage and uplift resistance, a natural flat stone with a drilled hole acts as a moisture barrier between the concrete and the bamboo, and cement fill inside the bamboo bonds everything together into a rigid, permanent connection.",
+        text_ceb:
+          "Ang pinakadako nga kaaway sa kawayan mao ang moisture sa base. Kung ang kawayan molingkod direkta sa concrete, ang tubig mowick pataas pinaagi sa porous concrete ug modunot sa kawayan gikan sa sulod. Ang pamaagi sa Bamboo U nagsulbad niini gamit ang tulo ka yawe nga prinsipyo: ang rebar pin nga gibaon sa concrete naghatag og structural anchorage ug uplift resistance, ang natural nga patag nga bato nga may buho nagsilbi isip moisture barrier tali sa concrete ug kawayan, ug ang cement fill sa sulod sa kawayan nagsumpay sa tanan ngadto sa rigid, permanente nga koneksyon.",
+      },
+      {
+        type: "list",
+        items: [
+          "The stone breaks capillary action — moisture cannot wick from the concrete up through the stone into the bamboo",
+          "The rebar creates a positive mechanical bond — the post cannot lift off under typhoon wind uplift",
+          "The cement fill inside the bamboo transfers loads from the bamboo walls into the rebar and down to the concrete",
+          "The entire assembly is inspectable — you can see the stone-to-bamboo interface and check for moisture problems",
+          "Posts can be replaced if needed — the bamboo sits on the stone rather than being permanently cast into concrete",
+        ],
+        items_ceb: [
+          "Ang bato nagputol sa capillary action — ang moisture dili makawick gikan sa concrete pataas pinaagi sa bato ngadto sa kawayan",
+          "Ang rebar naghimo og positibo nga mechanical bond — ang poste dili maisa ubos sa wind uplift sa bagyo",
+          "Ang cement fill sa sulod sa kawayan nagbalhin sa mga load gikan sa mga bungbong sa kawayan ngadto sa rebar ug paubos sa concrete",
+          "Ang tibuok assembly ma-inspeksyon — makita nimo ang stone-to-bamboo interface ug masusi ang mga problema sa moisture",
+          "Ang mga poste mahimong mapulihan kung kinahanglan — ang kawayan naglingkod sa bato imbes nga permanente nga gi-cast sa concrete",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Materials You Need",
+        text_ceb: "Mga Materyales nga Imong Kinahanglan",
+      },
+      {
+        type: "list",
+        items: [
+          "Concrete pad footing or plinth (already cast per Lesson 1 — with rebar protruding vertically from the centre)",
+          "Rebar: 12 mm deformed bar, at least 400 mm long — 200 mm embedded in the concrete, 200 mm protruding above",
+          "Flat natural stone: a locally-sourced flat river stone or field stone, approximately 150–200 mm across, with a hole drilled through the centre (14–16 mm diameter to allow the rebar through)",
+          "Bamboo post: treated bamboo culm with the base internode cleared (diaphragms punched out to at least 250 mm depth)",
+          "Sand-cement mortar (3:1 mix) or flowable concrete for filling the bamboo interior around the rebar",
+        ],
+        items_ceb: [
+          "Concrete pad footing o plinth (gibuhat na sa Leksyon 1 — nga may rebar nga motaas gikan sa sentro)",
+          "Rebar: 12 mm deformed bar, labing menos 400 mm ang gitas-on — 200 mm gibaon sa concrete, 200 mm motaas ibabaw",
+          "Patag nga natural nga bato: usa ka lokal nga flat river stone o field stone, mga 150–200 mm ang gilapdon, nga may buho sa sentro (14–16 mm ang diametro aron makasulod ang rebar)",
+          "Poste sa kawayan: treated bamboo culm nga ang base internode gilimpyohan (mga diaphragm gipanusok hangtod sa 250 mm ang giladmon)",
+          "Sand-cement mortar (3:1 mix) o flowable concrete para sa pagpuno sa sulod sa kawayan palibot sa rebar",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Step-by-Step Assembly",
+        text_ceb: "Lakang-Lakang nga Pag-assemble",
       },
       {
         type: "step",
-        text: "Select a galvanized steel pipe with an outside diameter approximately 20–30 mm smaller than the bamboo post's interior diameter. For a 100 mm bamboo post, use a 75 mm pipe. Pipe length: 400 mm (200 mm cast into the concrete, 200 mm protruding above).",
+        text: "Cast the concrete base with embedded rebar. When pouring the pad footing or plinth, set a 12 mm rebar vertically in the centre of the wet concrete. Push it down at least 200 mm into the concrete. The rebar should protrude 200 mm above the top surface of the cured concrete. Make sure the rebar is perfectly vertical — check with a spirit level in two perpendicular directions. Allow the concrete to cure for at least 7 days.",
         text_ceb:
-          "Pagpili og galvanized steel pipe nga ang outside diameter mga 20–30 mm mas gamay kaysa sa interior diameter sa bamboo post. Para sa 100 mm bamboo post, gamita ang 75 mm pipe. Gitas-on sa pipe: 400 mm (200 mm gi-cast sa concrete, 200 mm motaas ibabaw).",
+          "I-cast ang concrete base nga may embedded rebar. Kung gibubo ang pad footing o plinth, ibutang ang 12 mm rebar nga patindog sa sentro sa basa nga concrete. Iduso kini paubos labing menos 200 mm sa concrete. Ang rebar kinahanglan motaas og 200 mm ibabaw sa ibabaw nga ibabaw sa nacure nga concrete. Siguroa nga ang rebar perpekto nga patindog — susiha gamit ang spirit level sa duha ka perpendicular nga direksyon. Tugoti ang concrete nga mag-cure sa labing menos 7 ka adlaw.",
       },
       {
         type: "step",
-        text: "Cast the pipe into the concrete plinth while the concrete is still wet. Ensure the pipe is perfectly vertical (check with a spirit level in two perpendicular directions) and centered on the footing.",
+        text: "Prepare the stone moisture barrier. Select a flat, dense natural stone (river stone or field stone) approximately 150–200 mm across and at least 30 mm thick. Drill a hole through the centre of the stone using a masonry drill bit — the hole should be 14–16 mm diameter to allow the rebar to pass through with a small clearance. A rotary hammer drill with a masonry bit makes this straightforward.",
         text_ceb:
-          "I-cast ang pipe ngadto sa concrete plinth samtang basa pa ang concrete. Siguroa nga ang pipe perpekto nga patindog (susiha gamit ang spirit level sa duha ka perpendicular nga direksyon) ug nakasentro sa footing.",
+          "Andama ang bato nga moisture barrier. Pagpili og patag, dense nga natural nga bato (river stone o field stone) mga 150–200 mm ang gilapdon ug labing menos 30 mm ang gibag-on. Buhoan ang sentro sa bato gamit ang masonry drill bit — ang buho kinahanglan 14–16 mm ang diametro aron ang rebar makasulod nga may gamay nga clearance. Ang rotary hammer drill nga may masonry bit makapasayon niini.",
       },
       {
         type: "step",
-        text: "After concrete cures (7+ days), prepare the bamboo post: drill out or punch through the internal diaphragms (node walls) in the base of the post to a depth of at least 250 mm so the pipe can enter.",
+        text: "Place the stone on the concrete base. Slide the drilled stone down over the protruding rebar so it rests flat on top of the concrete plinth. The stone should sit level and stable — if it rocks, use a thin bed of mortar on the concrete surface to level it before placing the stone. The stone is your moisture barrier: it physically separates the bamboo from the concrete and breaks capillary moisture transfer.",
         text_ceb:
-          "Pagkahuman og cure sa concrete (7+ ka adlaw), andama ang bamboo post: buhoan o tusoka ang internal diaphragms (node walls) sa base sa post hangtod sa giladmon nga labing menos 250 mm aron makasulod ang pipe.",
+          "Ibutang ang bato sa concrete base. Islid ang gibuhoan nga bato paubos ibabaw sa motaas nga rebar aron molingkod nga patag ibabaw sa concrete plinth. Ang bato kinahanglan lebel ug estable — kung motuyok kini, gamita ang nipis nga bed sa mortar sa ibabaw sa concrete aron i-level kini sa dili pa ibutang ang bato. Ang bato mao ang imong moisture barrier: kini pisikal nga nagbulag sa kawayan gikan sa concrete ug nagputol sa capillary moisture transfer.",
       },
       {
         type: "step",
-        text: "Apply a DPC membrane (bituminous strip) on the plinth top around the pipe. Slide the bamboo post over the pipe. Check plumb.",
+        text: "Prepare the bamboo post. Using a long steel rod or rebar offcut, punch through the internal diaphragms (node walls) inside the base of the bamboo post to a depth of at least 250 mm. This creates an open cavity that can receive the protruding rebar and be filled with cement. Clean out any debris from the punched cavity.",
         text_ceb:
-          "Magbutang og DPC membrane (bituminous strip) sa ibabaw sa plinth palibot sa pipe. Isuot ang bamboo post ibabaw sa pipe. Susiha ang plumb.",
+          "Andama ang poste sa kawayan. Gamit ang taas nga steel rod o rebar offcut, tusoka ang internal diaphragms (node walls) sa sulod sa base sa poste sa kawayan hangtod sa giladmon nga labing menos 250 mm. Kini naghimo og bukas nga cavity nga makadawat sa motaas nga rebar ug mapuno og semento. Limpyohi ang bisan unsa nga basura gikan sa gipanusok nga cavity.",
       },
       {
         type: "step",
-        text: "Fill the gap between the pipe and bamboo interior with sand-cement mortar (3:1). This locks the post in place and provides a solid bearing surface. Allow mortar to cure for 3 days before applying lateral loads.",
+        text: "Seat the bamboo post over the rebar and stone. Lower the bamboo post over the protruding rebar so that the rebar enters the cleared cavity inside the bamboo. The base of the bamboo post rests on the stone moisture barrier — not on the concrete. Check that the post is plumb (vertical) using a spirit level on two perpendicular faces. Temporarily brace the post to hold it in position while filling.",
         text_ceb:
-          "Pun-a ang gintang tali sa pipe ug sa sulod sa bamboo og sand-cement mortar (3:1). Kini ang molocking sa post sa lugar ug naghatag og solid bearing surface. Tugoti ang mortar nga mo-cure sulod sa 3 ka adlaw sa dili pa magbutang og lateral loads.",
+          "Ilingkod ang poste sa kawayan ibabaw sa rebar ug bato. Ipaubos ang poste sa kawayan ibabaw sa motaas nga rebar aron ang rebar mosulod sa gilimpyohan nga cavity sa sulod sa kawayan. Ang base sa poste sa kawayan molingkod sa bato nga moisture barrier — dili sa concrete. Susiha nga ang poste patindog (vertical) gamit ang spirit level sa duha ka perpendicular nga mga nawong. Temporaryo nga i-brace ang poste aron mahimutang samtang gipuno.",
+      },
+      {
+        type: "step",
+        text: "Fill the bamboo cavity with cement. Mix a sand-cement mortar (3:1) to a flowable consistency, or use a fine concrete mix. Pour the mortar into the bamboo cavity through the top, working it around the rebar to eliminate air pockets. Fill to a height of at least 200 mm above the stone. The cured cement bonds the bamboo wall to the rebar to the stone to the concrete — creating a continuous load path from post to foundation. Allow 7 days minimum for the mortar to cure before applying structural loads.",
+        text_ceb:
+          "Pun-a ang cavity sa kawayan og semento. Isagol ang sand-cement mortar (3:1) hangtod sa flowable consistency, o gamita ang pinong concrete mix. Ibubo ang mortar sa cavity sa kawayan pinaagi sa ibabaw, ipalibut kini sa rebar aron mawagtang ang air pockets. Pun-a hangtod sa gitas-on nga labing menos 200 mm ibabaw sa bato. Ang nacure nga semento nagsumpay sa bungbong sa kawayan ngadto sa rebar ngadto sa bato ngadto sa concrete — naghimo og padayon nga load path gikan sa poste ngadto sa pundasyon. Tugoti ang 7 ka adlaw minimum para mag-cure ang mortar sa dili pa magbutang og structural loads.",
       },
       {
         type: "tip",
-        text: "The pipe sleeve method has three advantages over every other method: the steel pipe resists uplift (critical in typhoon zones), the mortar fill creates a rigid post base, and the raised plinth plus DPC keeps moisture away from the bamboo. Use this method for all primary structural posts.",
+        text: "This method is taught at Bamboo U and used in professional bamboo buildings across Southeast Asia. The stone moisture barrier is the key innovation — it is simple, costs almost nothing (a flat rock), and it solves the biggest problem in bamboo construction: moisture at the post base. Every other bamboo foundation connection you see without a moisture barrier will eventually fail due to rot.",
         text_ceb:
-          "Ang pipe sleeve method adunay tulo ka bentaha kaysa sa bisan unsa nga pamaagi: ang steel pipe makaresist sa uplift (kritikal sa typhoon zones), ang mortar fill naghimo og rigid post base, ug ang raised plinth uban sa DPC nagpadayon sa moisture palayo sa bamboo. Gamita kini nga pamaagi para sa tanan nga primary structural posts.",
+          "Kini nga pamaagi gitudlo sa Bamboo U ug gigamit sa propesyonal nga mga bilding sa kawayan sa tibuok Southeast Asia. Ang bato nga moisture barrier mao ang yawe nga inobasyon — simple kini, halos walay gasto (usa ka patag nga bato), ug nagsulbad kini sa pinakadako nga problema sa konstruksyon sa kawayan: moisture sa base sa poste. Ang bisan unsa nga laing koneksyon sa pundasyon sa kawayan nga imong makita nga walay moisture barrier sa katapusan mapakyas tungod sa pagdunot.",
       },
       {
         type: "heading",
         level: 2,
-        text: "Anchor Bolt System",
-        text_ceb: "Anchor Bolt System",
-      },
-      {
-        type: "paragraph",
-        text: "A J-bolt (L-shaped threaded rod) is cast into the concrete plinth with the threaded end protruding upward. The bamboo post has its base internode filled with mortar, a hole is drilled through the mortar-filled base, and the post is bolted down onto the plinth.",
-        text_ceb:
-          "Usa ka J-bolt (L-shaped threaded rod) ang gi-cast sa concrete plinth nga ang threaded end motaas pataas. Ang bamboo post gipuno sa mortar ang base internode, gibuhoan og buho sa mortar-filled base, ug ang post gi-bolt paubos ngadto sa plinth.",
-      },
-      {
-        type: "list",
-        items: [
-          "J-bolt: 12 mm diameter threaded rod, bent into a J-shape with 100 mm hook embedded in the concrete",
-          "Protrusion: 150–200 mm above plinth top — enough to pass through the bamboo base and accept a washer and nut",
-          "Bamboo preparation: fill the base internode with mortar, cure 3 days, then drill a 14 mm hole through the mortar fill to accept the bolt",
-          "Assembly: DPC on plinth top, bamboo post over the bolt, large washer (50 mm) and nut tightened firmly on top",
-          "Advantage: simple, inexpensive, provides good uplift resistance",
-          "Limitation: less forgiving of post positioning errors than the pipe sleeve — the bolt position must be precise",
-        ],
-        items_ceb: [
-          "J-bolt: 12 mm diameter threaded rod, gi-bend sa J-shape nga may 100 mm hook nga gisulod sa concrete",
-          "Protrusion: 150–200 mm ibabaw sa plinth top — igo aron moagi sa bamboo base ug makadawat og washer ug nut",
-          "Bamboo preparation: pun-a og mortar ang base internode, i-cure 3 ka adlaw, dayon buhoan og 14 mm buho sa mortar fill aron madawat ang bolt",
-          "Assembly: DPC sa ibabaw sa plinth, bamboo post ibabaw sa bolt, dako nga washer (50 mm) ug nut nga gihugtan pag-ayo",
-          "Bentaha: simple, barato, naghatag og maayo nga uplift resistance",
-          "Limitasyon: dili kaayo mapasaylo sa mga sayop sa pagposisyon sa post kaysa sa pipe sleeve — ang posisyon sa bolt kinahanglan tukma",
-        ],
-      },
-      {
-        type: "heading",
-        level: 2,
-        text: "Raised Plinth with Cap Plate (Best for Engineered Structures)",
-        text_ceb: "Raised Plinth nga may Cap Plate (Pinakamaayo para sa Engineered Structures)",
-      },
-      {
-        type: "paragraph",
-        text: "For higher-end or engineered bamboo buildings, a steel cap plate is bolted to the plinth top. The cap plate has a raised edge or welded collar that the bamboo post sits into, plus bolt holes for through-bolting the post to the plate. This provides the most precise, adjustable, and strongest connection.",
-        text_ceb:
-          "Para sa mas taas nga kalidad o engineered bamboo buildings, usa ka steel cap plate ang gi-bolt sa ibabaw sa plinth. Ang cap plate adunay raised edge o welded collar diin ang bamboo post molingkod, dugang pa og mga bolt holes para sa through-bolting sa post ngadto sa plate. Kini naghatag sa pinakatukma, adjustable, ug pinakakusog nga koneksyon.",
-      },
-      {
-        type: "list",
-        items: [
-          "Cap plate: 6 mm steel plate, 200 × 200 mm, with a central collar (75 mm pipe stub) welded on",
-          "Bolted to plinth with 4 × anchor bolts cast into the concrete",
-          "Bamboo post slides over the collar, mortar-filled, and through-bolted to the plate",
-          "Allows precise leveling using shims between the plate and plinth",
-          "Most expensive option — justified for commercial or public buildings",
-        ],
-        items_ceb: [
-          "Cap plate: 6 mm steel plate, 200 × 200 mm, nga may central collar (75 mm pipe stub) nga gi-weld",
-          "Gi-bolt sa plinth gamit ang 4 × anchor bolts nga gi-cast sa concrete",
-          "Ang bamboo post mosulod ibabaw sa collar, gipuno og mortar, ug gi-through-bolt sa plate",
-          "Nagtugot sa tukma nga leveling gamit ang shims tali sa plate ug plinth",
-          "Pinakamahal nga opsyon — angay para sa komersyal o public buildings",
-        ],
-      },
-      {
-        type: "heading",
-        level: 2,
-        text: "Direct Embedment — Why NOT to Do This",
-        text_ceb: "Direct Embedment — Ngano DILI Kini Buhaton",
-      },
-      {
-        type: "paragraph",
-        text: "Direct embedment means setting the bamboo post directly into wet concrete at ground level or in a hole in the ground. This was once common practice but is now considered the worst possible bamboo-to-foundation connection.",
-        text_ceb:
-          "Ang direct embedment nagpasabot nga ibutang ang bamboo post direkta sa basa nga concrete sa ground level o sa buho sa yuta. Kini kaniadto kasagaran nga buhaton pero karon giisip na nga pinakadautan nga bamboo-to-foundation connection.",
+        text: "Common Mistakes to Avoid",
+        text_ceb: "Mga Kasagaran nga Sayop nga Likayan",
       },
       {
         type: "warning",
-        text: "Never embed bamboo directly in concrete or soil. Concrete is porous and wicks moisture into the bamboo by capillary action. The bamboo at the concrete interface remains permanently damp — the perfect environment for rot and termites. A directly embedded post will fail in 2–5 years even if it was chemically treated. Always elevate bamboo above concrete on a plinth with a DPC barrier.",
+        text: "Never skip the stone moisture barrier. Placing bamboo directly on concrete — even with rebar — allows moisture to wick from the concrete into the bamboo and cause rot within 2–5 years. The stone is what breaks capillary action and keeps the bamboo dry.",
         text_ceb:
-          "Ayaw gyud i-embed ang bamboo direkta sa concrete o yuta. Ang concrete porous ug magwick sa moisture ngadto sa bamboo pinaagi sa capillary action. Ang bamboo sa concrete interface magpabilin nga permanente nga basa — ang perpekto nga environment para sa pagdunot ug mga anay. Ang direkta nga gi-embed nga post mapakyas sulod sa 2–5 ka tuig bisan pa kung gi-chemically treated. Kanunay iisa ang bamboo ibabaw sa concrete sa usa ka plinth nga may DPC barrier.",
+          "Ayaw gyud kalimti ang bato nga moisture barrier. Ang pagbutang sa kawayan direkta sa concrete — bisan nga may rebar — nagtugot sa moisture nga mowick gikan sa concrete ngadto sa kawayan ug magpahinabo og pagdunot sulod sa 2–5 ka tuig. Ang bato mao ang nagputol sa capillary action ug nagpadayon sa kawayan nga uga.",
       },
       {
         type: "list",
         items: [
-          "Moisture wicking: concrete pulls ground moisture upward and transfers it to the bamboo — accelerating decay at the most critical structural point",
-          "No inspectability: the bamboo-concrete interface is hidden — you cannot see decay developing until the post fails",
-          "No replaceability: if the post base rots, you cannot remove and replace it without demolishing the foundation",
-          "No uplift resistance: the bamboo can lift straight out of the socket under wind uplift",
+          "Skipping the stone: this is the most common and most damaging mistake — bamboo on bare concrete will rot at the base",
+          "Rebar too short: if the rebar does not protrude at least 150 mm into the bamboo cavity, the cement fill cannot develop enough bond for uplift resistance",
+          "Not clearing diaphragms: if the bamboo's internal node walls are not punched out, cement cannot flow down around the rebar and the connection will be hollow",
+          "Under-filling with cement: fill the cavity generously — the cement is what bonds the bamboo to the rebar. A partially filled cavity has much lower strength",
+          "Not curing: loading the connection before the cement has cured (minimum 7 days) risks cracking the fill and weakening the bond",
+          "Using a porous or crumbly stone: the stone must be dense and weather-resistant. Soft sandstone or crumbly laterite will deteriorate and lose its moisture-barrier function",
         ],
         items_ceb: [
-          "Moisture wicking: ang concrete nagkuha sa ground moisture pataas ug nagbalhin niini ngadto sa bamboo — nagpadali sa pagdunot sa pinaka-kritikal nga structural point",
-          "Dili ma-inspeksyon: ang bamboo-concrete interface natago — dili nimo makita ang pagdunot nga nagalambo hangtod mapakyas ang post",
-          "Dili mapulihan: kung ang base sa post madunot, dili nimo kini matangtang ug mapulihan kung dili gub-on ang foundation",
-          "Walay uplift resistance: ang bamboo mahimong direkta nga maisa gikan sa socket ubos sa wind uplift",
-        ],
-      },
-      {
-        type: "heading",
-        level: 2,
-        text: "Choosing the Right Method",
-        text_ceb: "Pagpili sa Sakto nga Pamaagi",
-      },
-      {
-        type: "list",
-        items: [
-          "Budget residential projects: anchor bolt system — lowest cost, good performance when executed correctly",
-          "Standard residential and pavilion projects: steel pipe sleeve — best balance of cost, strength, and moisture protection",
-          "Commercial or public buildings: cap plate system — highest precision and strength, justified by the project scale",
-          "Never: direct embedment — regardless of project type or budget",
-        ],
-        items_ceb: [
-          "Budget residential projects: anchor bolt system — pinakababang gasto, maayo nga performance kung sakto ang pagbuhat",
-          "Standard residential ug pavilion projects: steel pipe sleeve — pinakamaayo nga balanse sa gasto, kalig-on, ug proteksyon sa moisture",
-          "Komersyal o public buildings: cap plate system — pinakataas nga katukma ug kalig-on, angay sa gidak-on sa proyekto",
-          "Ayaw gyud: direct embedment — bisag unsa pa nga klase sa proyekto o budget",
+          "Gipalabay ang bato: kini ang pinakakomun ug pinakadaot nga sayop — ang kawayan sa bare concrete madunot sa base",
+          "Rebar sobra ka-mubo: kung ang rebar dili motaas labing menos 150 mm sa cavity sa kawayan, ang cement fill dili makahimo og igo nga bond para sa uplift resistance",
+          "Wala gilimpyohan ang mga diaphragm: kung ang internal node walls sa kawayan wala gipanusok, ang semento dili moagay paubos palibot sa rebar ug ang koneksyon mahimong hollow",
+          "Kulang og puno sa semento: pun-a ang cavity nga daghan — ang semento mao ang nagsumpay sa kawayan ngadto sa rebar. Ang partially filled nga cavity mas huyang",
+          "Wala gi-cure: ang pag-load sa koneksyon sa dili pa nacure ang semento (minimum 7 ka adlaw) mahimong makabuak sa fill ug magpahuyang sa bond",
+          "Paggamit og porous o crumbly nga bato: ang bato kinahanglan dense ug weather-resistant. Ang humok nga sandstone o crumbly nga laterite madaot ug mawala ang function isip moisture-barrier",
         ],
       },
     ],
@@ -632,172 +603,185 @@ export const buildingModule5Lessons: Lesson[] = [
       {
         type: "overview",
         items: [
-          "Compare four floor systems: compacted earth, concrete slab, raised bamboo, and hybrid",
-          "Match floor type to site conditions and building use",
-          "Install moisture barriers and termite protection",
-          "Design raised bamboo floors for flood-prone areas",
+          "Build a concrete slab-on-grade — the only floor system we recommend for bamboo-ricecrete buildings",
+          "Install a continuous moisture barrier so concrete never touches bamboo or ricecrete",
+          "Design proper footings with rebar tie-ins to the slab",
+          "Understand why moisture isolation is the single most critical detail in the floor system",
         ],
         items_ceb: [
-          "Itandi ang upat ka sistema sa salog: compacted earth, concrete slab, raised bamboo, ug hybrid",
-          "Ipares ang klase sa salog sa kondisyon sa site ug paggamit sa building",
-          "Pag-install og moisture barriers ug termite protection",
-          "Pagdisenyo og raised bamboo floors para sa mga lugar nga prone sa baha",
+          "Pagtukod og concrete slab-on-grade — ang bugtong sistema sa salog nga among girekomenda para sa bamboo-ricecrete buildings",
+          "Pag-install og padayon nga moisture barrier aron ang concrete dili gyud modapit sa kawayan o ricecrete",
+          "Pagdisenyo og husto nga footings nga may rebar tie-ins ngadto sa slab",
+          "Pagsabot kung ngano ang moisture isolation mao ang pinaka-kritikal nga detalye sa sistema sa salog",
         ],
       },
       {
         type: "paragraph",
-        text: "The floor is the surface your occupants interact with every day, and in the Philippines it must handle moisture, flooding risk, termites, and tropical heat. This lesson covers the four main floor options for bamboo-ricecrete buildings and helps you choose the right system for your project conditions.",
+        text: "For bamboo-ricecrete buildings, we recommend one floor system: a concrete slab-on-grade with proper footings and a continuous moisture barrier. Other options — compacted earth, raised bamboo platforms — have their place in traditional construction, but for a permanent, durable building that protects both your bamboo structure and ricecrete walls, a well-built concrete slab is the right foundation.",
         text_ceb:
-          "Ang salog mao ang gabon nga makig-interact ang imong mga namuyo matag adlaw, ug sa Pilipinas kinahanglan kini makadumala sa moisture, risgo sa baha, anay, ug tropical nga kainit. Kini nga leksyon naglangkob sa upat ka pangunahing opsyon sa salog para sa bamboo-ricecrete buildings ug nagtabang kanimo sa pagpili sa sakto nga sistema para sa kondisyon sa imong proyekto.",
+          "Para sa bamboo-ricecrete buildings, usa ra ka sistema sa salog ang among girekomenda: concrete slab-on-grade nga may husto nga footings ug padayon nga moisture barrier. Ang ubang mga opsyon — compacted earth, raised bamboo platforms — adunay kaugalingon nga lugar sa tradisyonal nga konstruksyon, pero para sa permanente, lig-on nga building nga nagprotektar sa imong bamboo structure ug ricecrete walls, ang maayong pagkatukod nga concrete slab mao ang sakto nga pundasyon.",
+      },
+      {
+        type: "warning",
+        text: "Concrete must NEVER directly touch bamboo or ricecrete. Concrete wicks moisture continuously, and that moisture will rot bamboo and degrade ricecrete over time. Every point where concrete meets an organic material must have a moisture barrier — no exceptions.",
+        text_ceb:
+          "Ang concrete DILI GYUD direkta modapit sa kawayan o ricecrete. Ang concrete padayon nga nagwicks og moisture, ug ang maong moisture magdunot sa kawayan ug maguba sa ricecrete sa paglabay sa panahon. Ang matag punto diin ang concrete nagkita sa organic material kinahanglan adunay moisture barrier — walay exception.",
       },
       {
         type: "heading",
         level: 2,
-        text: "Compacted Earth with Lime Stabilization",
-        text_ceb: "Compacted Earth nga may Lime Stabilization",
+        text: "Why Concrete Slab-on-Grade",
+        text_ceb: "Ngano Concrete Slab-on-Grade",
       },
       {
         type: "paragraph",
-        text: "The simplest and lowest-cost floor option: compact the natural soil within the building footprint and add a lime-stabilized surface layer. This is the traditional Philippine bahay kubo floor approach, updated with modern stabilization for durability.",
+        text: "A concrete slab-on-grade gives you a hard, durable, moisture-proof surface that handles heavy traffic and is easy to clean. For bamboo-ricecrete buildings, the slab also serves as the foundation base on which the stem wall sits. It provides a consistent, level surface for your entire structure and acts as a termite barrier when properly detailed.",
         text_ceb:
-          "Ang pinakasimple ug pinakababang gasto nga opsyon sa salog: i-compact ang natural nga yuta sulod sa building footprint ug idugang ang lime-stabilized surface layer. Kini ang tradisyonal nga bahay kubo floor approach sa Pilipinas, gi-update gamit ang moderno nga stabilization para sa kadugayan.",
+          "Ang concrete slab-on-grade naghatag kanimo og tig-a, lig-on, moisture-proof nga gabon nga makaaatubang sa bug-at nga trapiko ug sayon limpyohan. Para sa bamboo-ricecrete buildings, ang slab nagsilbi usab isip foundation base diin ang stem wall molingkod. Naghatag kini og konsistente, lebel nga gabon para sa tibuok nimong istruktura ug nagsilbi isip termite barrier kung husto ang detalye.",
       },
       {
         type: "list",
         items: [
-          "Process: excavate topsoil, compact subgrade in 100 mm layers using a hand tamper or plate compactor, then apply a 50–75 mm finish layer of lime-stabilized earth (10% hydrated lime mixed with local soil)",
-          "Advantages: lowest cost, uses local materials, breathable floor surface, compatible with the natural building ethos",
-          "Disadvantages: susceptible to moisture in wet areas, requires re-compaction if water floods in, not suitable for areas with high water tables",
-          "Best for: dry inland areas, outdoor covered spaces (pavilions), utility rooms, and storage areas",
+          "Durable: handles any residential use — living rooms, kitchens, bathrooms, work areas",
+          "Moisture-proof: prevents ground moisture from reaching your bamboo and ricecrete",
+          "Termite barrier: termites cannot penetrate an intact concrete slab",
+          "Level base: provides the flat, consistent surface your stem wall and bamboo posts need",
+          "Low maintenance: no periodic re-treatment or replacement like bamboo floor slats",
         ],
         items_ceb: [
-          "Proseso: kalota ang topsoil, i-compact ang subgrade sa 100 mm layers gamit ang hand tamper o plate compactor, dayon ibutang ang 50–75 mm finish layer sa lime-stabilized earth (10% hydrated lime nga gisagol sa lokal nga yuta)",
-          "Mga bentaha: pinakababang gasto, naggamit og lokal nga materyales, breathable floor surface, angay sa natural building ethos",
-          "Mga disbentaha: madali mabasa sa mga basa nga lugar, nanginahanglan og pag-compact pag-usab kung mabaha, dili angay sa mga lugar nga taas ang water table",
-          "Pinakamaayo para sa: uga nga inland areas, outdoor covered spaces (pavilions), utility rooms, ug storage areas",
-        ],
-      },
-      {
-        type: "heading",
-        level: 2,
-        text: "Concrete Slab-on-Grade",
-        text_ceb: "Concrete Slab-on-Grade",
-      },
-      {
-        type: "paragraph",
-        text: "A concrete slab is the standard modern floor for Philippine construction. It provides a hard, durable, moisture-proof surface that handles heavy traffic and is easy to clean. For bamboo-ricecrete buildings, the slab also serves as the foundation base on which the stem wall and wall infill sit.",
-        text_ceb:
-          "Ang concrete slab mao ang standard moderno nga salog para sa Philippine construction. Naghatag kini og tig-a, dugay, moisture-proof nga gabon nga makaaatubang sa bug-at nga trapiko ug sayon limpyohan. Para sa bamboo-ricecrete buildings, ang slab nagsilbi usab isip foundation base diin ang stem wall ug wall infill molingkod.",
-      },
-      {
-        type: "list",
-        items: [
-          "Build-up: 100 mm compacted gravel, polyethylene moisture barrier (0.2 mm minimum), 100 mm concrete slab with welded wire mesh reinforcement",
-          "Thickened edges: increase slab thickness to 200–300 mm under wall lines to act as a combined slab and strip footing",
-          "Finish: steel trowel for a smooth hard surface, or leave slightly rough for later tile or screed application",
-          "Advantages: durable, moisture-proof, termite barrier, handles any use",
-          "Disadvantages: highest cost, heat-conducting (hot slab in tropical sun), zero insulation value",
-        ],
-        items_ceb: [
-          "Build-up: 100 mm compacted gravel, polyethylene moisture barrier (0.2 mm minimum), 100 mm concrete slab nga may welded wire mesh reinforcement",
-          "Gipabaga nga mga kilid: i-increase ang gibag-on sa slab ngadto sa 200–300 mm ubos sa mga linya sa bungbong aron ma-act isip combined slab ug strip footing",
-          "Finish: steel trowel para sa hamis nga lig-on nga gabon, o biyai og gamay nga rough para sa ulahi nga tile o screed application",
-          "Mga bentaha: lig-on, moisture-proof, termite barrier, makadala sa bisan unsa nga paggamit",
-          "Mga disbentaha: pinakataas nga gasto, heat-conducting (init nga slab sa tropical sun), zero insulation value",
+          "Lig-on: makaaatubang sa bisan unsa nga residential nga paggamit — sala, kusina, banyo, trabahoan",
+          "Moisture-proof: nagpugong sa moisture sa yuta nga moabot sa imong kawayan ug ricecrete",
+          "Termite barrier: ang mga anay dili makalusot sa intact nga concrete slab",
+          "Lebel nga base: naghatag sa patag, konsistente nga gabon nga gikinahanglan sa imong stem wall ug bamboo posts",
+          "Gamay nga maintenance: walay periodic re-treatment o pag-ilis sama sa bamboo floor slats",
         ],
       },
       {
         type: "heading",
         level: 2,
-        text: "Raised Bamboo Floor",
-        text_ceb: "Raised Bamboo Floor",
+        text: "The Moisture Barrier — The Most Critical Detail",
+        text_ceb: "Ang Moisture Barrier — Ang Pinaka-Kritikal nga Detalye",
       },
       {
         type: "paragraph",
-        text: "A raised floor elevates the living surface 600–1200 mm above the ground on bamboo or concrete posts. This is the traditional Philippine solution for flood-prone areas and provides excellent natural ventilation beneath the building. The floor surface is made from split bamboo or bamboo slats.",
+        text: "This is the detail that makes or breaks your building. Concrete wicks moisture from the ground continuously — even a slab that looks dry on top is pulling water up through capillary action. If that moisture reaches your bamboo posts or ricecrete walls, it will cause rot and degradation within a few years. The solution is a continuous polyethylene moisture barrier under the slab and a damp-proof course (DPC) at every point where concrete meets bamboo or ricecrete.",
         text_ceb:
-          "Ang raised floor nag-isa sa living surface 600–1200 mm ibabaw sa yuta gamit ang bamboo o concrete posts. Kini ang tradisyonal nga solusyon sa Pilipinas para sa mga lugar nga prone sa baha ug naghatag og maayo kaayo nga natural ventilation ilalom sa building. Ang gabon sa salog gihimo gikan sa split bamboo o bamboo slats.",
+          "Kini ang detalye nga nagbuhat o nagguba sa imong building. Ang concrete padayon nga nagwicks og moisture gikan sa yuta — bisan ang slab nga morag uga sa ibabaw padayon nga nagbira og tubig pinaagi sa capillary action. Kung ang maong moisture moabot sa imong bamboo posts o ricecrete walls, magcause kini og dunot ug degradation sulod sa pipila ka tuig. Ang solusyon mao ang padayon nga polyethylene moisture barrier ubos sa slab ug damp-proof course (DPC) sa matag punto diin ang concrete nagkita sa kawayan o ricecrete.",
       },
       {
         type: "list",
         items: [
-          "Substructure: bamboo or concrete floor posts at 1.2–1.5 m centres, connected by bamboo floor joists",
-          "Floor surface: split bamboo slats (Bambusa blumeana, 80–100 mm wide) laid across joists with 5–10 mm gaps for ventilation",
-          "Advantages: flood-resilient (water passes below), cool underfloor ventilation, lightweight, traditional aesthetic",
-          "Disadvantages: gaps in floor can be uncomfortable for some uses, requires periodic replacement of bamboo slats (5–10 year cycle even with treatment), not suitable for heavy loads or wheeled equipment",
-          "Height above ground: minimum 600 mm for ventilation benefit; 1200 mm or higher in flood zones (design to local flood level data)",
+          "Under-slab barrier: lay 0.2 mm (200 micron) polyethylene sheeting over the compacted gravel base before pouring concrete. Overlap all seams by 200 mm minimum and tape them. Turn the barrier up at the edges to meet the stem wall DPC",
+          "Stem wall DPC: lay a strip of polyethylene or bituminous DPC on top of the stem wall before any ricecrete or bamboo touches it. This prevents the stem wall from wicking moisture into the wall above",
+          "Post bases: every bamboo post must sit on a moisture barrier — never directly on concrete. Use a flat stone, a bituminous pad, or a polyethylene separator between the concrete footing and the bamboo",
+          "Continuity: the under-slab barrier, the edge turn-up, and the stem wall DPC must form one continuous moisture break. Any gap in this system becomes the weak point where moisture enters",
         ],
         items_ceb: [
-          "Substructure: bamboo o concrete floor posts sa 1.2–1.5 m centres, konektado pinaagi sa bamboo floor joists",
-          "Gabon sa salog: split bamboo slats (Bambusa blumeana, 80–100 mm lapad) gibutang tabok sa joists nga may 5–10 mm gaps para sa ventilation",
-          "Mga bentaha: flood-resilient (ang tubig moagi sa ubos), bugnaw nga underfloor ventilation, gaan, tradisyonal nga itsura",
-          "Mga disbentaha: ang mga gaps sa salog dili komportable para sa ubang paggamit, nanginahanglan og periodic replacement sa bamboo slats (5–10 ka tuig nga siklo bisan may treatment), dili angay para sa bug-at nga load o wheeled equipment",
-          "Gitas-on ibabaw sa yuta: minimum 600 mm para sa benepisyo sa ventilation; 1200 mm o mas taas sa flood zones (ibase sa lokal nga flood level data)",
+          "Under-slab barrier: ibutang ang 0.2 mm (200 micron) polyethylene sheeting ibabaw sa compacted gravel base sa dili pa mag-bubo og concrete. I-overlap ang tanan nga seams og 200 mm minimum ug i-tape. Ibali ang barrier pataas sa mga kilid aron makameet sa stem wall DPC",
+          "Stem wall DPC: ibutang ang strip sa polyethylene o bituminous DPC ibabaw sa stem wall sa dili pa ang bisan unsa nga ricecrete o kawayan modapit niini. Nagpugong kini sa stem wall nga magwicks og moisture ngadto sa bungbong sa ibabaw",
+          "Post bases: matag bamboo post kinahanglan molingkod sa moisture barrier — dili gyud direkta sa concrete. Gamita ang patag nga bato, bituminous pad, o polyethylene separator tali sa concrete footing ug kawayan",
+          "Pagkapadayon: ang under-slab barrier, ang edge turn-up, ug ang stem wall DPC kinahanglan magporma og usa ka padayon nga moisture break. Bisan unsa nga gap niini nga sistema mahimong weak point diin mosulod ang moisture",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Proper Footings with Rebar Tie-Ins",
+        text_ceb: "Husto nga Footings nga may Rebar Tie-Ins",
+      },
+      {
+        type: "paragraph",
+        text: "The slab is not just a flat sheet of concrete — it needs thickened footings under every wall line and post location. These footings carry the building loads down to the soil and are tied into the slab with rebar so the entire system works as one monolithic structure.",
+        text_ceb:
+          "Ang slab dili lang patag nga sheet sa concrete — nanginahanglan kini og gipabaga nga footings ubos sa matag linya sa bungbong ug lokasyon sa poste. Kini nga mga footings nagdala sa mga load sa building paubos sa yuta ug gi-tie-in ngadto sa slab gamit ang rebar aron ang tibuok sistema magtrabaho isip usa ka monolithic structure.",
+      },
+      {
+        type: "step",
+        text: "Excavate footings along all wall lines and at post locations. Footings should be a minimum of 300 mm wide and 300 mm deep below the bottom of the slab. In weak or sandy soil, increase to 400 mm wide and 400 mm deep.",
+        text_ceb:
+          "Kalota ang mga footings sa tanan nga linya sa bungbong ug sa mga lokasyon sa poste. Ang mga footings kinahanglan minimum 300 mm lapad ug 300 mm giladmon ubos sa ilalom sa slab. Sa maluya o buhanginon nga yuta, i-increase ngadto sa 400 mm lapad ug 400 mm giladmon.",
+      },
+      {
+        type: "step",
+        text: "Place rebar in every footing. Use 10 mm or 12 mm deformed rebar. Lay two continuous bars along the bottom of the footing, supported on 50 mm concrete spacers (biscuits) to maintain proper cover. Add stirrups or ties at 300 mm spacing.",
+        text_ceb:
+          "Ibutang ang rebar sa matag footing. Gamita ang 10 mm o 12 mm deformed rebar. Ibutang ang duha ka padayon nga bars sa ilalom sa footing, gisuportahan sa 50 mm concrete spacers (biscuits) aron mapadayon ang husto nga cover. Idugang ang mga stirrups o ties sa 300 mm spacing.",
+      },
+      {
+        type: "step",
+        text: "Tie the footing rebar into the slab mesh. The slab should have welded wire mesh (6 mm wire, 200 x 200 mm grid) or rebar grid (10 mm at 300 mm centres each way). Use tie wire to connect the slab reinforcement to the footing rebar so the slab and footings act together as one unit.",
+        text_ceb:
+          "I-tie ang footing rebar ngadto sa slab mesh. Ang slab kinahanglan adunay welded wire mesh (6 mm wire, 200 x 200 mm grid) o rebar grid (10 mm sa 300 mm centres matag direksyon). Gamita ang tie wire aron ikonektar ang slab reinforcement ngadto sa footing rebar aron ang slab ug footings magtrabaho isip usa ka unit.",
+      },
+      {
+        type: "step",
+        text: "At post locations, cast vertical rebar stubs (dowels) into the footing — these will connect to the bamboo post base connection (as covered in Lesson 2). The dowels should extend at least 300 mm above the finished slab level.",
+        text_ceb:
+          "Sa mga lokasyon sa poste, i-cast ang vertical rebar stubs (dowels) ngadto sa footing — kini magkonektar sa bamboo post base connection (sama sa gihisgutan sa Lesson 2). Ang mga dowels kinahanglan mogawas og labing menos 300 mm ibabaw sa nahuman nga slab level.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Slab Build-Up — Layer by Layer",
+        text_ceb: "Slab Build-Up — Layer by Layer",
+      },
+      {
+        type: "paragraph",
+        text: "Build the slab from the bottom up in the correct sequence. Every layer serves a purpose — skipping one compromises the whole system.",
+        text_ceb:
+          "Tukura ang slab gikan sa ubos pataas sa husto nga pagkasunod. Matag layer adunay katuyoan — ang pagskip sa usa makompromiso ang tibuok sistema.",
+      },
+      {
+        type: "list",
+        items: [
+          "1. Compacted subgrade: compact the natural soil in 100 mm layers using a hand tamper or plate compactor until firm and level",
+          "2. Gravel base: spread 100 mm of compacted gravel (Class A or equivalent) — this provides drainage and a stable base for the moisture barrier",
+          "3. Moisture barrier: lay 0.2 mm polyethylene sheeting over the gravel. Overlap seams 200 mm, tape all joints, and turn up at the edges",
+          "4. Rebar and mesh: set the footing rebar and slab mesh on 50 mm spacers. Tie all connections with wire. Check that vertical post dowels are plumb",
+          "5. Concrete pour: pour 100 mm of concrete (3000 PSI / 20 MPa minimum) over the entire area. Vibrate or tamp to remove air pockets. Use a screed bar to level",
+          "6. Finish: steel trowel for a smooth hard surface. Slightly rough finish if you plan to tile or add a ricecrete screed topping later",
+          "7. Cure: keep the slab moist for 7 days minimum — cover with polyethylene or wet burlap. Do not allow it to dry out in the first week",
+        ],
+        items_ceb: [
+          "1. Compacted subgrade: i-compact ang natural nga yuta sa 100 mm layers gamit ang hand tamper o plate compactor hangtod lig-on ug lebel",
+          "2. Gravel base: ibuklad ang 100 mm sa compacted gravel (Class A o katumbas) — naghatag kini og drainage ug stable base para sa moisture barrier",
+          "3. Moisture barrier: ibutang ang 0.2 mm polyethylene sheeting ibabaw sa gravel. I-overlap ang seams 200 mm, i-tape ang tanan nga joints, ug ibali pataas sa mga kilid",
+          "4. Rebar ug mesh: ibutang ang footing rebar ug slab mesh sa 50 mm spacers. I-tie ang tanan nga koneksyon gamit ang wire. Susiha nga ang vertical post dowels patindog",
+          "5. Pag-bubo sa concrete: ibubo ang 100 mm sa concrete (3000 PSI / 20 MPa minimum) sa tibuok lugar. I-vibrate o i-tamp aron matangtang ang air pockets. Gamita ang screed bar aron malebel",
+          "6. Finish: steel trowel para sa hamis nga lig-on nga gabon. Gamay nga rough finish kung magplano ka og tile o magdugang og ricecrete screed topping sa ulahi",
+          "7. Pag-cure: ipadayon ang slab nga basa sulod sa 7 ka adlaw minimum — taboni og polyethylene o basa nga burlap. Ayaw tugoti nga mamala sa unang semana",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common Mistakes to Avoid",
+        text_ceb: "Kasagaran nga mga Sayop nga Likayan",
+      },
+      {
+        type: "list",
+        items: [
+          "Skipping the moisture barrier: this is the number one failure in natural building floors. Without it, ground moisture wicks up through the concrete and rots every organic material it touches. Non-negotiable — always install the barrier",
+          "Letting bamboo posts sit directly on concrete: even with a moisture barrier under the slab, the top surface of the slab or footing still wicks moisture. Every bamboo post needs its own moisture separator — a flat stone, bituminous pad, or polyethylene layer",
+          "Casting ricecrete directly against concrete: ricecrete will wick moisture from the concrete and degrade. Always place a DPC between any concrete surface and any ricecrete",
+          "No rebar tie-ins: a slab without tied footings can crack along the wall lines where loads are concentrated. The rebar connections make the slab and footings work as one structure",
+          "Pouring concrete on soft ground: if the subgrade is not compacted, the slab will settle unevenly and crack. Take the time to compact properly in layers",
+          "Forgetting post dowels: if you do not cast the vertical rebar dowels into the footing while the concrete is wet, you will have to drill and epoxy them later — which is more expensive and weaker. Plan post locations before the pour",
+        ],
+        items_ceb: [
+          "Pagskip sa moisture barrier: kini ang number one failure sa natural building floors. Kung wala kini, ang moisture sa yuta modagayday pinaagi sa concrete ug magdunot sa matag organic material nga madapit niini. Dili nego-negotiable — kanunay i-install ang barrier",
+          "Pagpatindog og bamboo posts direkta sa concrete: bisan may moisture barrier ubos sa slab, ang ibabaw nga gabon sa slab o footing padayon nga nagwicks og moisture. Matag bamboo post nanginahanglan og kaugalingon nga moisture separator — patag nga bato, bituminous pad, o polyethylene layer",
+          "Pag-cast og ricecrete direkta batok sa concrete: ang ricecrete magwicks og moisture gikan sa concrete ug mabungkag. Kanunay ibutang ang DPC tali sa bisan unsa nga concrete surface ug bisan unsa nga ricecrete",
+          "Walay rebar tie-ins: ang slab nga walay gi-tie nga footings mahimo mabuak sa mga linya sa bungbong diin nakonsentrar ang mga load. Ang rebar connections naghimo sa slab ug footings nga magtrabaho isip usa ka structure",
+          "Pag-bubo og concrete sa maluya nga yuta: kung ang subgrade dili compacted, ang slab malubog nga dili pareho ug mabuak. Hugoti ang oras sa pag-compact sa husto pinaagi sa layers",
+          "Pagkalimot sa post dowels: kung dili ka mag-cast sa vertical rebar dowels ngadto sa footing samtang basa pa ang concrete, kinahanglan ka mag-drill ug mag-epoxy sa ulahi — nga mas mahal ug mas maluya. Planoa ang mga lokasyon sa poste sa dili pa ang pag-bubo",
         ],
       },
       {
         type: "tip",
-        text: "In flood-prone Philippine locations (many lowland municipalities), a raised bamboo floor is the safest choice. Design the floor height to the 50-year flood level for your area, available from your municipal engineering office or PAGASA flood maps.",
+        text: "Think of the moisture barrier system like a bathtub sitting under your building. The polyethylene under the slab is the bottom of the tub. The edge turn-ups are the sides. The DPC on the stem wall is the rim. If there is any gap, water gets in. Make it continuous and overlap generously.",
         text_ceb:
-          "Sa mga lugar sa Pilipinas nga prone sa baha (daghang lowland municipalities), ang raised bamboo floor mao ang pinakaluwas nga pagpili. Idesign ang gitas-on sa salog sa 50-year flood level para sa imong lugar, makuha gikan sa imong municipal engineering office o PAGASA flood maps.",
-      },
-      {
-        type: "heading",
-        level: 2,
-        text: "Ricecrete Screed over Concrete",
-        text_ceb: "Ricecrete Screed ibabaw sa Concrete",
-      },
-      {
-        type: "paragraph",
-        text: "A ricecrete screed is a thin layer (30–50 mm) of ricecrete applied over a concrete slab to add insulation, acoustic dampening, and a warmer feel underfoot. It is essentially a ricecrete topping coat, and it dramatically improves the comfort of a concrete floor in hot weather.",
-        text_ceb:
-          "Ang ricecrete screed usa ka nipis nga layer (30–50 mm) sa ricecrete nga gibutang ibabaw sa concrete slab aron idugang ang insulation, acoustic dampening, ug mas komportable nga gibati sa tiil. Usa kini ka ricecrete topping coat, ug grabe ang pag-improve sa comfort sa concrete floor sa mainit nga panahon.",
-      },
-      {
-        type: "list",
-        items: [
-          "Mix: same ricecrete mix ratio (8:1:1.5) but with finer rice husk particles — sieve through a 10 mm mesh for a smoother screed",
-          "Application: pour over a clean, roughened concrete surface that has been moistened with water. Level with a straight edge and trowel smooth",
-          "Thickness: 30–50 mm — thicker provides more insulation but adds load",
-          "Curing: same as wall ricecrete — allow 2–4 weeks to dry before applying lime or tile finish",
-          "Advantages: adds insulation (noticeably cooler floor surface), acoustic dampening, compatible with lime or tile finishes",
-          "Disadvantages: not as hard as concrete — avoid in areas with heavy wheeled traffic",
-        ],
-        items_ceb: [
-          "Mix: pareho nga ricecrete mix ratio (8:1:1.5) pero mas pino nga rice husk particles — i-sieve pinaagi sa 10 mm mesh para sa mas hamis nga screed",
-          "Application: ibubo ibabaw sa limpyo, gi-roughened concrete surface nga gibasa og tubig. Patagon gamit ang straight edge ug trowel og hamis",
-          "Gibag-on: 30–50 mm — mas baga naghatag og mas daghan nga insulation pero nagdugang og load",
-          "Curing: pareho sa wall ricecrete — tugoti og 2–4 ka semana nga magmala sa dili pa ibutang ang lime o tile finish",
-          "Mga bentaha: nagdugang og insulation (mapansin nga mas bugnaw nga gabon sa salog), acoustic dampening, angay sa lime o tile finishes",
-          "Mga disbentaha: dili kaayo tig-a kaysa concrete — likayi sa mga lugar nga may bug-at nga wheeled traffic",
-        ],
-      },
-      {
-        type: "heading",
-        level: 2,
-        text: "Choosing the Right Floor for Philippine Conditions",
-        text_ceb: "Pagpili sa Sakto nga Salog para sa Philippine Conditions",
-      },
-      {
-        type: "list",
-        items: [
-          "Urban or suburban, no flood risk: concrete slab with optional ricecrete screed — best durability and comfort",
-          "Rural, dry inland area: compacted earth with lime stabilization — lowest cost, adequate for residential use",
-          "Flood-prone lowland: raised bamboo floor — proven flood-resilient solution used for generations",
-          "Mixed use: combine systems — concrete slab in living areas, raised bamboo floor on a rear veranda, compacted earth in a covered outdoor kitchen",
-        ],
-        items_ceb: [
-          "Urban o suburban, walay risgo sa baha: concrete slab nga may opsyonal nga ricecrete screed — pinakamaayo nga kadugayan ug comfort",
-          "Rural, uga nga inland area: compacted earth nga may lime stabilization — pinakababang gasto, igo para sa residential nga paggamit",
-          "Lowland nga prone sa baha: raised bamboo floor — napamatuod nga flood-resilient solusyon nga gigamit sulod sa mga henerasyon",
-          "Mixed use: i-combine ang mga sistema — concrete slab sa living areas, raised bamboo floor sa rear veranda, compacted earth sa covered outdoor kitchen",
-        ],
-      },
-      {
-        type: "warning",
-        text: "Never build directly on untreated ground without a moisture barrier. Ground moisture damages both bamboo structures (termites, rot) and ricecrete walls (wicking). At minimum, lay a polyethylene sheet under any ground-contact floor, and always maintain the stem wall and DPC at wall bases.",
-        text_ceb:
-          "Ayaw gyud tukod direkta sa wala gitratado nga yuta kung walay moisture barrier. Ang moisture sa yuta makadaot sa bamboo structures (anay, dunot) ug ricecrete walls (wicking). Sa minimum, ibutang ang polyethylene sheet ubos sa bisan unsa nga ground-contact floor, ug kanunay ipadayon ang stem wall ug DPC sa base sa mga bungbong.",
+          "Hunahunaa ang moisture barrier system sama sa bathtub nga naglingkod ubos sa imong building. Ang polyethylene ubos sa slab mao ang ilalom sa tub. Ang edge turn-ups mao ang mga kilid. Ang DPC sa stem wall mao ang rim. Kung adunay bisan unsa nga gap, mosulod ang tubig. Buhata kini nga padayon ug i-overlap og daghan.",
       },
     ],
   },
@@ -1080,9 +1064,9 @@ export const buildingModule5Lessons: Lesson[] = [
       },
       {
         type: "step",
-        text: "Design the concrete plinth at each post: specify height (minimum 200 mm above finished grade), cross-section (200 × 200 mm), reinforcement (4 × 10 mm vertical rebar with 6 mm ties at 150 mm spacing), and the bamboo-to-concrete connection method (recommend steel pipe sleeve for primary posts).",
+        text: "Design the concrete plinth at each post: specify height (minimum 200 mm above finished grade), cross-section (200 × 200 mm), reinforcement (4 × 10 mm vertical rebar with 6 mm ties at 150 mm spacing), and the bamboo-to-concrete connection method (recommend rebar-and-stone method with stone moisture barrier for all posts).",
         text_ceb:
-          "Idesign ang concrete plinth sa matag post: ispecify ang gitas-on (minimum 200 mm ibabaw sa nahuman nga grade), cross-section (200 × 200 mm), reinforcement (4 × 10 mm vertical rebar nga may 6 mm ties sa 150 mm spacing), ug ang bamboo-to-concrete connection method (girekomenda ang steel pipe sleeve para sa primary posts).",
+          "Idesign ang concrete plinth sa matag post: ispecify ang gitas-on (minimum 200 mm ibabaw sa nahuman nga grade), cross-section (200 × 200 mm), reinforcement (4 × 10 mm vertical rebar nga may 6 mm ties sa 150 mm spacing), ug ang bamboo-to-concrete connection method (girekomenda ang rebar-and-stone method nga may stone moisture barrier para sa tanan nga posts).",
       },
       {
         type: "step",
@@ -1101,7 +1085,7 @@ export const buildingModule5Lessons: Lesson[] = [
         items: [
           "Concrete: calculate total volume for pad footings, plinths, and stem walls. Estimate in m³ and number of 40 kg cement bags (at 1:2:4 mix ratio)",
           "Rebar: 10 mm for pads and plinths, 6 mm for ties — calculate total length in meters",
-          "Steel pipe sleeves: quantity and diameter (one per post — 8–10 total)",
+          "Flat stones for moisture barriers: one per post (8–10 total), drilled with 14–16 mm centre hole",
           "DPC membrane: calculate total length in meters (perimeter of building × number of wall lines)",
           "Polyethylene moisture barrier: building footprint area in m² (for under the floor slab if applicable)",
           "Gravel: sub-base volume for footings and floor",
@@ -1109,7 +1093,7 @@ export const buildingModule5Lessons: Lesson[] = [
         items_ceb: [
           "Concrete: i-calculate ang total volume para sa pad footings, plinths, ug stem walls. I-estimate sa m³ ug gidaghanon sa 40 kg cement bags (sa 1:2:4 mix ratio)",
           "Rebar: 10 mm para sa pads ug plinths, 6 mm para sa ties — i-calculate ang total length sa metros",
-          "Steel pipe sleeves: gidaghanon ug dayametra (usa sa matag post — 8–10 ka total)",
+          "Patag nga mga bato para sa moisture barriers: usa sa matag post (8–10 ka total), gibuhoan og 14–16 mm centre hole",
           "DPC membrane: i-calculate ang total length sa metros (perimeter sa building × gidaghanon sa wall lines)",
           "Polyethylene moisture barrier: building footprint area sa m² (para sa ubos sa floor slab kung angay)",
           "Gravel: sub-base volume para sa footings ug floor",
@@ -1125,13 +1109,13 @@ export const buildingModule5Lessons: Lesson[] = [
         type: "list",
         items: [
           "Day 1: Excavate footing pits and foundation trenches",
-          "Day 2: Tie rebar, set pipe sleeves, pour concrete (all pads and stem walls in one pour if possible)",
+          "Day 2: Tie rebar, set vertical rebar pins at each post location, pour concrete (all pads and stem walls in one pour if possible)",
           "Days 3–9: Cure concrete (7 days minimum). During this time, prepare bamboo posts and beams.",
           "Day 10: Install DPC, erect bamboo posts on plinths, begin beam installation",
         ],
         items_ceb: [
           "Adlaw 1: Pagkalot sa footing pits ug foundation trenches",
-          "Adlaw 2: Paghigot sa rebar, pagbutang sa pipe sleeves, pagbubo sa concrete (tanang pads ug stem walls sa usa ka bubo kung mahimo)",
+          "Adlaw 2: Paghigot sa rebar, pagbutang sa vertical rebar pins sa matag lokasyon sa post, pagbubo sa concrete (tanang pads ug stem walls sa usa ka bubo kung mahimo)",
           "Adlaw 3–9: Pagcure sa concrete (7 ka adlaw minimum). Niining panahona, andama ang bamboo posts ug beams.",
           "Adlaw 10: I-install ang DPC, itindog ang bamboo posts sa plinths, sugdi ang pag-install sa beam",
         ],
@@ -1154,7 +1138,7 @@ export const buildingModule5Lessons: Lesson[] = [
           "Cement (approximately 15–20 bags at ₱250–₱300 each): ₱3,750–₱6,000",
           "Gravel and sand: ₱2,000–₱4,000",
           "Rebar and tie wire: ₱2,000–₱3,500",
-          "Steel pipe sleeves (8–10 pcs): ₱1,500–₱2,500",
+          "Flat stones for moisture barriers (8–10 pcs, locally sourced): ₱0–₱500",
           "DPC membrane: ₱500–₱1,000",
           "Labor (if hiring, 2 workers × 3 days): ₱3,000–₱5,000",
           "Estimated total foundation cost: ₱12,750–₱22,000",
@@ -1163,7 +1147,7 @@ export const buildingModule5Lessons: Lesson[] = [
           "Semento (mga 15–20 ka sako sa ₱250–₱300 matag usa): ₱3,750–₱6,000",
           "Gravel ug balas: ₱2,000–₱4,000",
           "Rebar ug tie wire: ₱2,000–₱3,500",
-          "Steel pipe sleeves (8–10 ka pirasong): ₱1,500–₱2,500",
+          "Patag nga mga bato para sa moisture barriers (8–10 ka piraso, lokal nga gikuha): ₱0–₱500",
           "DPC membrane: ₱500–₱1,000",
           "Labor (kung magpasweldo, 2 ka trabahante × 3 ka adlaw): ₱3,000–₱5,000",
           "Estimated total foundation cost: ₱12,750–₱22,000",
@@ -1179,7 +1163,7 @@ export const buildingModule5Lessons: Lesson[] = [
         type: "list",
         items: [
           "Foundation plan sketch with dimensions and post locations",
-          "Plinth detail drawing showing height, steel pipe sleeve, DPC, and bamboo connection",
+          "Plinth detail drawing showing height, rebar pin, stone moisture barrier, and bamboo connection",
           "Stem wall detail showing relationship to ricecrete infill above",
           "Complete materials list with quantities and local unit prices",
           "Construction sequence with timeline (days)",
@@ -1187,7 +1171,7 @@ export const buildingModule5Lessons: Lesson[] = [
         ],
         items_ceb: [
           "Foundation plan sketch nga may mga dimensyon ug lokasyon sa post",
-          "Plinth detail drawing nga nagpakita sa gitas-on, steel pipe sleeve, DPC, ug bamboo connection",
+          "Plinth detail drawing nga nagpakita sa gitas-on, rebar pin, bato nga moisture barrier, ug bamboo connection",
           "Stem wall detail nga nagpakita sa relasyon ngadto sa ricecrete infill sa ibabaw",
           "Kompleto nga lista sa materyales nga may gidaghanon ug lokal nga unit prices",
           "Sunod-sunod sa konstruksyon nga may timeline (mga adlaw)",

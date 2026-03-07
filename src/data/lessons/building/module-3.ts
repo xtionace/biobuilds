@@ -575,6 +575,14 @@ const existingLessons: Lesson[] = [
         text_ceb:
           "Sa tropical humidity sa Pilipinas, mas paspas ang curing kaysa sa temperate climates. Susiha ang katig-a sa bungbong sa 2 ka semana — basin andam na kini para sa render og mas sayo.",
       },
+      {
+        type: "image",
+        src: "/images/lessons/building/b-m3/ricecrete-bamboo-model.webp",
+        alt: "Scale model of a bamboo frame wall with ricecrete infill panels, showing the bamboo post-and-beam structure with packed ricecrete between formwork",
+        alt_ceb: "Scale model sa bamboo frame wall nga may ricecrete infill panels, nagpakita sa bamboo post-and-beam structure nga may giputos nga ricecrete tali sa formwork",
+        caption: "Ricecrete wall cross-section model — bamboo frame with packed rice-husk-lime infill between plywood formwork",
+        caption_ceb: "Ricecrete wall cross-section model — bamboo frame nga may giputos nga rice-husk-lime infill tali sa plywood formwork",
+      },
     ],
   },
 ]
@@ -696,12 +704,6 @@ const placeholderLessons: Lesson[] = [
         text_ceb: "Ang Squeeze Test",
       },
       {
-        type: "paragraph",
-        text: "The GreenHome Institute video shows this essential field test: grab a handful of mixed ricecrete and squeeze it firmly in your fist. When you open your hand, the mix should hold its shape as a solid clump — it should not crumble or fall apart. But your hand should not be wet or have a film of water on it. If it crumbles, add a little more water. If your hand is wet, add more aggregate. Do this test on every batch.",
-        text_ceb:
-          "Ang GreenHome Institute video nagpakita niini nga esensyal nga field test: kuha og usa ka kumkom sa sinagol nga ricecrete ug pisla og maayo sa imong kumo. Pag-abli nimo sa imong kamot, ang mix kinahanglan moporta sa iyang dagway isip solido nga tipak — dili kini kinahanglan mabungkag o mabuak. Pero ang imong kamot dili kinahanglan basa o adunay film sa tubig. Kung mabungkag, dugangan og gamay nga tubig. Kung basa ang imong kamot, dugangan og aggregate. Buhata kini nga test sa matag batch.",
-      },
-      {
         type: "image",
         src: "/images/lessons/building/b-m3/squeeze-test-natural-building.jpg",
         alt: "Hempcrete being mixed by hand, showing the loose bio-aggregate texture and consistency that should be achieved before packing into formwork",
@@ -710,6 +712,14 @@ const placeholderLessons: Lesson[] = [
         caption: "Mixing bio-aggregate by hand — the squeeze test for ricecrete is the same: grab a handful, squeeze firmly, and check that it holds its shape with a dry hand (image: Building Renewable)",
         caption_ceb:
           "Pagsagol og bio-aggregate pinaagi sa kamot — ang squeeze test para sa ricecrete pareho: kuha og usa ka kumkom, pisla og maayo, ug susiha nga moporta sa dagway nga may mala nga kamot (imahe: Building Renewable)",
+        size: "sm",
+        layout: "float-right",
+      },
+      {
+        type: "paragraph",
+        text: "The GreenHome Institute video shows this essential field test: grab a handful of mixed ricecrete and squeeze it firmly in your fist. When you open your hand, the mix should hold its shape as a solid clump — it should not crumble or fall apart. But your hand should not be wet or have a film of water on it. If it crumbles, add a little more water. If your hand is wet, add more aggregate. Do this test on every batch.",
+        text_ceb:
+          "Ang GreenHome Institute video nagpakita niini nga esensyal nga field test: kuha og usa ka kumkom sa sinagol nga ricecrete ug pisla og maayo sa imong kumo. Pag-abli nimo sa imong kamot, ang mix kinahanglan moporta sa iyang dagway isip solido nga tipak — dili kini kinahanglan mabungkag o mabuak. Pero ang imong kamot dili kinahanglan basa o adunay film sa tubig. Kung mabungkag, dugangan og gamay nga tubig. Kung basa ang imong kamot, dugangan og aggregate. Buhata kini nga test sa matag batch.",
       },
       {
         type: "heading",
@@ -754,11 +764,12 @@ const placeholderLessons: Lesson[] = [
       },
       {
         type: "youtube",
-        videoId: "oVxk2rZbsRk",
-        title: "Suggested Video: How To Apply Tadelakt — Lime Plaster Tutorial",
-        title_ceb: "Gisugyot nga Video: Giunsa Pag-apply ang Tadelakt — Lime Plaster Tutorial",
-        caption: "Tadelakt Workshop shows the full lime plaster finishing process — the same material used to render ricecrete walls. Demonstrates application technique, burnishing, and final polish.",
-        caption_ceb: "Gipakita sa Tadelakt Workshop ang tibuok proseso sa pag-finish sa lime plaster — pareho nga materyales ang gigamit sa pag-render sa mga bungbong sa ricecrete. Gipakita ang teknik sa pag-apply, pagpahining, ug katapusang polish.",
+        videoId: "Bw8X40mDgVg",
+        startTime: 380,
+        title: "Suggested Video: Tadelakt: A How To",
+        title_ceb: "Gisugyot nga Video: Tadelakt: Giunsa Kini Buhaton",
+        caption: "The Nito Project demonstrates the full tadelakt lime plaster process — the same finishing material used to render ricecrete walls. Shows application technique, burnishing with a stone, and final polish.",
+        caption_ceb: "Gipakita sa The Nito Project ang tibuok proseso sa tadelakt lime plaster — pareho nga finishing material ang gigamit sa pag-render sa mga bungbong sa ricecrete. Gipakita ang teknik sa pag-apply, pagpahining gamit og bato, ug katapusang polish.",
       },
       {
         type: "paragraph",
@@ -837,6 +848,16 @@ const placeholderLessons: Lesson[] = [
         text_ceb: "Pag-Apply og Lime Render",
       },
       {
+        type: "image",
+        src: "/images/lessons/building/b-m3/lime-render-three-coat.jpg",
+        alt: "Illustration of the three-coat lime render system showing scratch coat and finish coat layers applied to a wall",
+        alt_ceb: "Ilustrasyon sa three-coat lime render system nga nagpakita sa scratch coat ug finish coat nga mga layer nga gi-apply sa bungbong",
+        caption: "Lime render application — scratch coat provides a keyed surface for the finish coat to bond to",
+        caption_ceb: "Pag-apply sa lime render — ang scratch coat naghatag og keyed surface aron magunitan sa finish coat",
+        size: "sm",
+        layout: "float-right",
+      },
+      {
         type: "paragraph",
         text: "The video emphasizes that lime render is the only appropriate finish for hempcrete — and the same applies to ricecrete. Lime render (lime putty + sand + water) is vapor-open, bonds chemically with the lime in the wall, and is self-healing — tiny cracks close as exposed lime re-carbonates. Apply in two coats:",
         text_ceb:
@@ -853,14 +874,6 @@ const placeholderLessons: Lesson[] = [
         text: "Finish coat: a 5–8 mm top coat applied to the cured scratch coat (wait at least 3 days). Smooth with a sponge float for a natural texture, or trowel for a polished look.",
         text_ceb:
           "Finish coat: 5–8 mm nga top coat gi-apply sa nacure na nga scratch coat (hulata og labing menos 3 ka adlaw). Hamisa gamit og sponge float para sa natural texture, o trowel para sa polished look.",
-      },
-      {
-        type: "image",
-        src: "/images/lessons/building/b-m3/placeholder-lime-render-application.png",
-        alt: "Photo showing the two-coat lime render application process on a ricecrete wall",
-        alt_ceb: "Litrato nga nagpakita sa duha ka coat nga lime render application process sa ricecrete wall",
-        caption: "Lime render application: scratch coat (left) and finish coat (right)",
-        caption_ceb: "Pag-apply og lime render: scratch coat (wala) ug finish coat (tuo)",
       },
       {
         type: "step",
@@ -1047,11 +1060,13 @@ const placeholderLessons: Lesson[] = [
       },
       {
         type: "image",
-        src: "/images/lessons/building/b-m3/placeholder-wall-bay-dimensions.png",
-        alt: "Diagram showing wall bay dimensions: 3m wide x 2.7m high x 250mm thick with window opening",
-        alt_ceb: "Dayagram nga nagpakita sa mga dimensyon sa wall bay: 3m ang gilapdon x 2.7m ang gihabogon x 250mm ang gibag-on nga may bintana nga abot",
-        caption: "Wall bay dimensions for the module project",
-        caption_ceb: "Mga dimensyon sa wall bay para sa proyekto sa module",
+        src: "/images/lessons/building/b-m3/hempcrete-wall-section.webp",
+        alt: "Hempcrete wall section showing wall bay construction with bio-aggregate infill between structural framing members",
+        alt_ceb: "Hempcrete wall section nga nagpakita sa wall bay construction nga may bio-aggregate infill taliwala sa structural framing members",
+        caption: "Bio-aggregate wall construction — a ricecrete wall bay follows the same principles, with rice husk aggregate cast between bamboo framing",
+        caption_ceb: "Bio-aggregate wall construction — ang ricecrete wall bay nagsunod sa parehas nga prinsipyo, nga may rice husk aggregate nga gi-cast taliwala sa bamboo framing",
+        size: "sm",
+        layout: "float-right",
       },
       {
         type: "heading",

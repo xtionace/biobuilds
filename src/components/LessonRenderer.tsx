@@ -96,13 +96,26 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
         </div>
       )
 
-    case "warning":
+    case "warning": {
+      const warningAlt = getText(block, "alt", lang)
       return (
-        <div className="my-6 flex gap-3 rounded-lg border border-warning-border bg-warning-bg p-4">
-          <AlertTriangle className="mt-0.5 size-5 shrink-0 text-warning-icon" />
-          <p className="text-sm leading-6 text-warning-text">{getText(block, "text", lang)}</p>
+        <div className="my-6 rounded-lg border border-warning-border bg-warning-bg p-4">
+          <div className="flex gap-3">
+            <AlertTriangle className="mt-0.5 size-5 shrink-0 text-warning-icon" />
+            <p className="text-sm leading-6 text-warning-text">{getText(block, "text", lang)}</p>
+          </div>
+          {block.src && (
+            <img
+              src={block.src}
+              alt={warningAlt ?? "Warning illustration"}
+              loading="lazy"
+              decoding="async"
+              className="mx-auto mt-4 max-w-sm rounded-lg border border-warning-border object-contain"
+            />
+          )}
         </div>
       )
+    }
 
     case "step":
       return (
@@ -140,7 +153,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
             <div className="aspect-video overflow-hidden rounded-xl">
               <iframe
                 className="size-full"
-                src={`https://www.youtube-nocookie.com/embed/${block.videoId}?rel=0&modestbranding=1`}
+                src={`https://www.youtube-nocookie.com/embed/${block.videoId}?rel=0&modestbranding=1${block.startTime ? `&start=${block.startTime}` : ""}`}
                 title={title ?? `Lesson video ${blockIndex + 1}`}
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
@@ -159,6 +172,30 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
     case "image": {
       const alt = getText(block, "alt", lang)
       const caption = getText(block, "caption", lang)
+      const sizeClass = block.size === "sm" ? "max-w-xs" : block.size === "md" ? "max-w-lg" : "w-full"
+
+      if (block.layout === "float-right" || block.layout === "float-left") {
+        const floatClass = block.layout === "float-right"
+          ? "sm:float-right sm:clear-right sm:ml-6 sm:mb-4"
+          : "sm:float-left sm:clear-left sm:mr-6 sm:mb-4"
+        return (
+          <figure className={cn("my-4 w-full sm:w-auto", sizeClass, floatClass)}>
+            <img
+              src={block.src}
+              alt={alt ?? "Lesson illustration"}
+              loading="lazy"
+              decoding="async"
+              className="w-full rounded-xl border object-contain"
+            />
+            {caption && (
+              <figcaption className="mt-2 text-center text-xs text-muted-foreground italic">
+                {caption}
+              </figcaption>
+            )}
+          </figure>
+        )
+      }
+
       return (
         <figure className="my-8">
           <img
@@ -166,7 +203,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
             alt={alt ?? "Lesson illustration"}
             loading="lazy"
             decoding="async"
-            className="w-full rounded-xl border object-cover"
+            className={cn(block.size !== "full" && sizeClass, block.size !== "full" && "mx-auto", "rounded-xl border object-contain", block.size === "full" && "w-full")}
           />
           {caption && (
             <figcaption className="mt-2 text-center text-sm text-muted-foreground italic">

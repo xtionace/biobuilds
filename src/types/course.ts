@@ -28,6 +28,7 @@ export interface LessonContent {
   level?: 2 | 3 | 4
   // youtube block — use "TODO_<description>" as videoId for placeholder state
   videoId?: string
+  startTime?: number
   title?: string
   title_ceb?: string
   caption?: string
@@ -36,6 +37,8 @@ export interface LessonContent {
   src?: string
   alt?: string
   alt_ceb?: string
+  size?: "sm" | "md" | "full"
+  layout?: "float-right" | "float-left"
   // callout block
   variant?: "info" | "key-concept" | "remember" | "example"
   // numbered-steps block — a group of sequential steps rendered as a visual timeline
