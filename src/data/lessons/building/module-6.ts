@@ -27,12 +27,6 @@ export const buildingModule6Lessons: Lesson[] = [
         ],
       },
       {
-        type: "paragraph",
-        text: "This case study covers a two-bedroom family home combining a bamboo structural frame with cast-in-place ricecrete infill walls — the full bamboo + ricecrete system this course teaches you to design. Watch the video below showing a hempcrete home construction (the same system, different aggregate).",
-        text_ceb:
-          "Kini nga case study naglakip sa duha ka kwarto nga balay sa pamilya nga nagkombinar sa bamboo structural frame ug cast-in-place ricecrete infill walls — ang tibuok bamboo + ricecrete system nga gitudlo niini nga kurso. Tan-awa ang video sa ubos nga nagpakita sa hempcrete home construction (pareho nga sistema, lahi lang ang aggregate).",
-      },
-      {
         type: "youtube",
         videoId: "9d_wsoZS6j0",
         title: "Hempcrete House Build — Cast-in-Place Natural Wall Construction",
@@ -41,6 +35,12 @@ export const buildingModule6Lessons: Lesson[] = [
           "Cast-in-place hempcrete home construction — the same system as ricecrete. Watch for formwork assembly, mix preparation, wall casting, and stripping. Search 'hempcrete house build' on YouTube.",
         caption_ceb:
           "Cast-in-place hempcrete home construction — pareho nga sistema sa ricecrete. Bantayi ang formwork assembly, pagpangandam sa mix, wall casting, ug pagtangtang. Pangitaa ang 'hempcrete house build' sa YouTube.",
+      },
+      {
+        type: "paragraph",
+        text: "This case study covers a two-bedroom family home combining a bamboo structural frame with cast-in-place ricecrete infill walls — the full bamboo + ricecrete system this course teaches you to design. Watch the video below showing a hempcrete home construction (the same system, different aggregate).",
+        text_ceb:
+          "Kini nga case study naglakip sa duha ka kwarto nga balay sa pamilya nga nagkombinar sa bamboo structural frame ug cast-in-place ricecrete infill walls — ang tibuok bamboo + ricecrete system nga gitudlo niini nga kurso. Tan-awa ang video sa ubos nga nagpakita sa hempcrete home construction (pareho nga sistema, lahi lang ang aggregate).",
       },
       {
         type: "heading",
@@ -120,12 +120,6 @@ export const buildingModule6Lessons: Lesson[] = [
         ],
       },
       {
-        type: "paragraph",
-        text: "Grid-shell pavilions are among the most dramatic bamboo structures — curved surfaces made from a woven lattice of bamboo laths. Watch the video below for an example of bamboo grid-shell construction, then read the design analysis.",
-        text_ceb:
-          "Ang grid-shell pavilions usa sa pinakanindot nga bamboo structures — mga curved surface nga gihimo gikan sa hinabi nga lattice sa bamboo laths. Tan-awa ang video sa ubos para sa ehemplo sa bamboo grid-shell construction, dayon basaha ang design analysis.",
-      },
-      {
         type: "youtube",
         videoId: "xEUNAif5394",
         title: "Bamboo Grid-Shell Pavilion — Design and Construction",
@@ -134,6 +128,12 @@ export const buildingModule6Lessons: Lesson[] = [
           "Bamboo grid-shell structure construction. Search 'bamboo grid shell construction' or 'bamboo lattice dome' on YouTube.",
         caption_ceb:
           "Bamboo grid-shell structure construction. Pangitaa ang 'bamboo grid shell construction' o 'bamboo lattice dome' sa YouTube.",
+      },
+      {
+        type: "paragraph",
+        text: "Grid-shell pavilions are among the most dramatic bamboo structures — curved surfaces made from a woven lattice of bamboo laths. Watch the video below for an example of bamboo grid-shell construction, then read the design analysis.",
+        text_ceb:
+          "Ang grid-shell pavilions usa sa pinakanindot nga bamboo structures — mga curved surface nga gihimo gikan sa hinabi nga lattice sa bamboo laths. Tan-awa ang video sa ubos para sa ehemplo sa bamboo grid-shell construction, dayon basaha ang design analysis.",
       },
       {
         type: "heading",
@@ -194,12 +194,6 @@ export const buildingModule6Lessons: Lesson[] = [
         ],
       },
       {
-        type: "paragraph",
-        text: "Completing this course gives you a solid foundation in bamboo and ricecrete building materials, structural systems, and construction techniques. Here are the best next steps to deepen your building knowledge and start practicing.",
-        text_ceb:
-          "Ang pagkompleto niini nga kurso naghatag nimo og lig-on nga pundasyon sa bamboo ug ricecrete building materials, structural systems, ug construction techniques. Ania ang pinakamaayo nga sunod nga mga lakang aron palalomon ang imong kahibalo sa pagtukod ug magsugod sa pagpraktis.",
-      },
-      {
         type: "youtube",
         videoId: "FlmgpmDXaSI",
         title: "Bamboo U — Learning Bamboo Construction and Design",
@@ -208,6 +202,12 @@ export const buildingModule6Lessons: Lesson[] = [
           "Bamboo U offers online and in-person courses on bamboo construction going well beyond what this course covers. Visit bamboou.com or search 'Bamboo U' on YouTube.",
         caption_ceb:
           "Ang Bamboo U nagtanyag og online ug in-person nga mga kurso sa bamboo construction nga mas lalim pa kaysa niini nga kurso. Bisitaha ang bamboou.com o pangitaa ang 'Bamboo U' sa YouTube.",
+      },
+      {
+        type: "paragraph",
+        text: "Completing this course gives you a solid foundation in bamboo and ricecrete building materials, structural systems, and construction techniques. Here are the best next steps to deepen your building knowledge and start practicing.",
+        text_ceb:
+          "Ang pagkompleto niini nga kurso naghatag nimo og lig-on nga pundasyon sa bamboo ug ricecrete building materials, structural systems, ug construction techniques. Ania ang pinakamaayo nga sunod nga mga lakang aron palalomon ang imong kahibalo sa pagtukod ug magsugod sa pagpraktis.",
       },
       {
         type: "heading",

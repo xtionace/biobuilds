@@ -26,6 +26,14 @@ export const buildingModule5Lessons: Lesson[] = [
         ],
       },
       {
+        type: "youtube",
+        videoId: "TlfZ2LOZ8uA",
+        title: "Suggested Video: Bamboo Foundations for Bamboo Buildings",
+        title_ceb: "Gisugyot nga Video: Mga Pundasyon sa Kawayan para sa mga Bilding sa Kawayan",
+        caption: "Homesteadin' Hawai'i demonstrates practical foundation systems designed specifically for bamboo buildings, including concrete pad footings and plinth details.",
+        caption_ceb: "Gipakita sa Homesteadin' Hawai'i ang praktikal nga mga sistema sa pundasyon nga gidisenyo piho para sa mga bilding sa kawayan, lakip ang concrete pad footings ug mga detalye sa plinth.",
+      },
+      {
         type: "paragraph",
         text: "The foundation is where your bamboo building meets the earth, and getting this interface right determines how long the structure lasts. Bamboo's greatest vulnerability is moisture — ground contact causes rapid decay. Every foundation system in bamboo construction must accomplish two things: transfer building loads safely into the soil, and keep the bamboo well above ground moisture. This lesson covers the five foundation types used for bamboo buildings in the Philippines and how to choose between them.",
         text_ceb:
@@ -813,6 +821,14 @@ export const buildingModule5Lessons: Lesson[] = [
           "I-ruta ang plumbing aron malikayan ang pagpenetrate sa ricecrete kung mahimo",
           "Pagdisenyo og natural ventilation strategies para sa tropical comfort",
         ],
+      },
+      {
+        type: "youtube",
+        videoId: "WTfd2_MoNxI",
+        title: "Suggested Video: Electrical and Plumbing in a Natural Building",
+        title_ceb: "Gisugyot nga Video: Elektrikal ug Plumbing sa Natural Building",
+        caption: "This Cob House shows how to integrate electrical conduit, junction boxes, and plumbing into natural building walls — the same planning principles apply to ricecrete construction.",
+        caption_ceb: "Gipakita sa This Cob House kung giunsa pag-integrate ang electrical conduit, junction boxes, ug plumbing sa mga bungbong sa natural building — pareho nga mga prinsipyo sa pagplano ang magamit sa ricecrete construction.",
       },
       {
         type: "paragraph",

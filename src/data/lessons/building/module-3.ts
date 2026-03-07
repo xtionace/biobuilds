@@ -26,6 +26,16 @@ const existingLessons: Lesson[] = [
         ],
       },
       {
+        type: "youtube",
+        videoId: "yIldL6QRtLo",
+        title: "Introduction to Natural Hempcrete Construction Methods — GreenHome Institute",
+        title_ceb: "Pasiuna sa Natural Hempcrete Construction Methods — GreenHome Institute",
+        caption:
+          "Comprehensive hempcrete construction overview by GreenHome Institute — the same cast-in-place technique used for ricecrete. Everywhere you see hemp hurd, picture rice husks.",
+        caption_ceb:
+          "Komprehensibo nga hempcrete construction overview sa GreenHome Institute — pareho nga cast-in-place technique ang gigamit sa ricecrete. Sa matag makita nimo ang hemp hurd, hunahunaa og tahop sa humay.",
+      },
+      {
         type: "paragraph",
         text: "BioBuilds works with rice husk — the papery outer shell of rice grains removed during milling. The Philippines produces over 19 million metric tons of rice per year, generating enormous volumes of husk that is often burned in open fields. Ricecrete turns this waste stream into a building material.",
         text_ceb:
@@ -36,16 +46,6 @@ const existingLessons: Lesson[] = [
         text: "Ricecrete is closely related to hempcrete — both are natural aggregate (rice husk or hemp hurd) mixed with a lime binder. The construction technique is identical. The video below shows hempcrete being made and used; everywhere you see hemp hurd, picture rice husks.",
         text_ceb:
           "Ang ricecrete suod kaayo og relasyon sa hempcrete — pareho natural aggregate (tahop sa humay o hemp hurd) nga gisagol og lime binder. Pareho ang construction technique. Ang video sa ubos nagpakita sa hempcrete nga gihimo ug gigamit; sa matag makita nimo ang hemp hurd, hunahunaa og tahop sa humay.",
-      },
-      {
-        type: "youtube",
-        videoId: "yIldL6QRtLo",
-        title: "Introduction to Natural Hempcrete Construction Methods — GreenHome Institute",
-        title_ceb: "Pasiuna sa Natural Hempcrete Construction Methods — GreenHome Institute",
-        caption:
-          "Comprehensive hempcrete construction overview by GreenHome Institute — the same cast-in-place technique used for ricecrete. Everywhere you see hemp hurd, picture rice husks.",
-        caption_ceb:
-          "Komprehensibo nga hempcrete construction overview sa GreenHome Institute — pareho nga cast-in-place technique ang gigamit sa ricecrete. Sa matag makita nimo ang hemp hurd, hunahunaa og tahop sa humay.",
       },
       {
         type: "heading",
@@ -239,12 +239,6 @@ const existingLessons: Lesson[] = [
         ],
       },
       {
-        type: "paragraph",
-        text: "Cast-in-place ricecrete is directly analogous to hempcrete — a mixture of natural aggregate (rice husks instead of hemp hurd), lime binder, and water that is packed into temporary formwork to form walls. The process, tools, and structural logic are nearly identical. The video below shows hempcrete being built; everywhere you see hemp hurd, picture rice husks.",
-        text_ceb:
-          "Ang cast-in-place ricecrete direkta nga analohiya sa hempcrete — usa ka sagol sa natural aggregate (tahop sa humay imbis hemp hurd), lime binder, ug tubig nga gi-pack ngadto sa temporaryo nga formwork aron magtukod og mga bungbong. Ang proseso, mga gamit, ug structural logic halos pareho. Ang video sa ubos nagpakita sa hempcrete nga ginatukod; sa matag makita nimo ang hemp hurd, hunahunaa og tahop sa humay.",
-      },
-      {
         type: "youtube",
         videoId: "fYnHnrw20WY",
         title: "Hempcrete After Rain and Hail — Sergiy Kovalenkov, Hemp Building Workshop Lithuania 2024",
@@ -253,6 +247,12 @@ const existingLessons: Lesson[] = [
           "Hempcrete holding up after rain and hail — demonstrating the durability and weather resistance of lime-aggregate walls. Ricecrete behaves the same way thanks to its vapor-permeable, lime-bound structure.",
         caption_ceb:
           "Hempcrete nagpakita og kalig-on human sa ulan ug ulan-yelo — nagpakita sa durability ug weather resistance sa lime-aggregate walls. Ang ricecrete naglihok sa pareho nga paagi tungod sa vapor-permeable, lime-bound structure niini.",
+      },
+      {
+        type: "paragraph",
+        text: "Cast-in-place ricecrete is directly analogous to hempcrete — a mixture of natural aggregate (rice husks instead of hemp hurd), lime binder, and water that is packed into temporary formwork to form walls. The process, tools, and structural logic are nearly identical. The video below shows hempcrete being built; everywhere you see hemp hurd, picture rice husks.",
+        text_ceb:
+          "Ang cast-in-place ricecrete direkta nga analohiya sa hempcrete — usa ka sagol sa natural aggregate (tahop sa humay imbis hemp hurd), lime binder, ug tubig nga gi-pack ngadto sa temporaryo nga formwork aron magtukod og mga bungbong. Ang proseso, mga gamit, ug structural logic halos pareho. Ang video sa ubos nagpakita sa hempcrete nga ginatukod; sa matag makita nimo ang hemp hurd, hunahunaa og tahop sa humay.",
       },
       {
         type: "heading",
@@ -602,6 +602,14 @@ const placeholderLessons: Lesson[] = [
         ],
       },
       {
+        type: "youtube",
+        videoId: "uKClQPxXWCs",
+        title: "Suggested Video: How to Mix Hempcrete — Salem HempKings Tutorial",
+        title_ceb: "Gisugyot nga Video: Giunsa Pagsagol ang Hempcrete — Salem HempKings Tutorial",
+        caption: "Salem HempKings demonstrates the hempcrete mixing process step by step — the same lime-aggregate technique applies directly to ricecrete using rice husks instead of hemp hurd.",
+        caption_ceb: "Gipakita sa Salem HempKings ang proseso sa pagsagol sa hempcrete lakang-lakang — pareho nga lime-aggregate technique ang magamit direkta sa ricecrete gamit ang tahop sa humay imbes hemp hurd.",
+      },
+      {
         type: "paragraph",
         text: "Getting the mix right is the most critical hands-on skill in ricecrete construction. As the GreenHome Institute hempcrete video demonstrates, the same principles apply: the right aggregate-to-binder ratio, the right water content, and consistent batch-to-batch quality determine whether your wall will be strong, insulating, and durable — or weak and crumbly.",
         text_ceb:
@@ -743,6 +751,14 @@ const placeholderLessons: Lesson[] = [
           "I-apply ang lime render sa duha ka coat: scratch coat ug finish coat",
           "Pagpili og angay nga surface finishes para sa klima sa Pilipinas",
         ],
+      },
+      {
+        type: "youtube",
+        videoId: "oVxk2rZbsRk",
+        title: "Suggested Video: How To Apply Tadelakt — Lime Plaster Tutorial",
+        title_ceb: "Gisugyot nga Video: Giunsa Pag-apply ang Tadelakt — Lime Plaster Tutorial",
+        caption: "Tadelakt Workshop shows the full lime plaster finishing process — the same material used to render ricecrete walls. Demonstrates application technique, burnishing, and final polish.",
+        caption_ceb: "Gipakita sa Tadelakt Workshop ang tibuok proseso sa pag-finish sa lime plaster — pareho nga materyales ang gigamit sa pag-render sa mga bungbong sa ricecrete. Gipakita ang teknik sa pag-apply, pagpahining, ug katapusang polish.",
       },
       {
         type: "paragraph",
@@ -909,6 +925,14 @@ const placeholderLessons: Lesson[] = [
         ],
       },
       {
+        type: "youtube",
+        videoId: "aPzxkJ3fiU0",
+        title: "Suggested Video: Hempcrete Fire Resistance Test",
+        title_ceb: "Gisugyot nga Video: Test sa Fire Resistance sa Hempcrete",
+        caption: "Watch a hempcrete wall put to the flame — see how it holds up",
+        caption_ceb: "Tan-awa ang hempcrete wall nga gisulayan sa kalayo — tan-awa kung unsa ka lig-on",
+      },
+      {
         type: "paragraph",
         text: "Understanding how ricecrete performs in real buildings helps you build with confidence and explain the benefits to clients. The GreenHome Institute video covers key performance metrics for hempcrete — thermal, moisture, fire, and acoustic — all of which transfer directly to ricecrete.",
         text_ceb:
@@ -937,14 +961,6 @@ const placeholderLessons: Lesson[] = [
         text: "The video explains that hempcrete walls act as a 'humidity buffer' — they absorb excess moisture from indoor air when humidity is high and release it when humidity drops. Ricecrete behaves identically. In the Philippines' high-humidity climate, this is a major comfort and health advantage over sealed concrete buildings where mold thrives because moisture has nowhere to go.",
         text_ceb:
           "Ang video nagpasabot nga ang hempcrete walls naglihok isip 'humidity buffer' — nag-absorb og sobra nga moisture gikan sa indoor air kung taas ang humidity ug nagbuhi niini kung muubos ang humidity. Ang ricecrete naglihok sa pareho gyud. Sa taas nga humidity climate sa Pilipinas, kini dakong bentaha sa comfort ug kahimsog batok sa sealed concrete buildings diin ang amag nagtubo tungod kay ang moisture walay agianan.",
-      },
-      {
-        type: "youtube",
-        videoId: "aPzxkJ3fiU0",
-        title: "Suggested Video: Hempcrete Fire Resistance Test",
-        title_ceb: "Gisugyot nga Video: Test sa Fire Resistance sa Hempcrete",
-        caption: "Watch a hempcrete wall put to the flame — see how it holds up",
-        caption_ceb: "Tan-awa ang hempcrete wall nga gisulayan sa kalayo — tan-awa kung unsa ka lig-on",
       },
       {
         type: "heading",

@@ -1,0 +1,1356 @@
+{
+  "generatedAt": "2026-03-07T00:38:39.538633+00:00",
+  "totalVideos": 258,
+  "relevantVideos": 211,
+  "lessons": [
+    {
+      "lessonKey": "building/module-1/lesson-1",
+      "module": 1,
+      "lessonNum": 1,
+      "lessonTitle": "Understanding Bamboo as a Building Material",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 30.6,
+          "videoId": "3q2LvtWSaK4",
+          "title": "How Modular Bamboo Construction Works: The Back-of-House Project at the Kul Kul Farm",
+          "channel": "Bamboo U",
+          "duration": "3:54",
+          "tags": [
+            "bamboo",
+            "joinery",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=3q2LvtWSaK4"
+        },
+        {
+          "score": 27.6,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        },
+        {
+          "score": 25.2,
+          "videoId": "VuILJrlFrc8",
+          "title": "What We’re Building in December 2024!",
+          "channel": "Bamboo U",
+          "duration": "17:10",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=VuILJrlFrc8"
+        },
+        {
+          "score": 25.2,
+          "videoId": "4XTo7eW5z7c",
+          "title": "Bamboo Pegs vs. Bolts vs. Lashing: When To Use What",
+          "channel": "Homesteadin' Hawai'i",
+          "duration": "9:01",
+          "tags": [
+            "bamboo",
+            "joinery",
+            "treatment"
+          ],
+          "url": "https://www.youtube.com/watch?v=4XTo7eW5z7c"
+        },
+        {
+          "score": 24.6,
+          "videoId": "2ihk-VCyLFY",
+          "title": "Bamboo as alternative building material for housing | The Final Word",
+          "channel": "NewsWatch Plus PH",
+          "duration": "5:46",
+          "tags": [
+            "bamboo",
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=2ihk-VCyLFY"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-1/lesson-2",
+      "module": 1,
+      "lessonNum": 2,
+      "lessonTitle": "Key Design Principles for Bamboo Structures",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 24.0,
+          "videoId": "nretFJeHH9M",
+          "title": "Exploring Bamboo Structural Systems",
+          "channel": "Bamboo U",
+          "duration": "17:17",
+          "tags": [
+            "bamboo",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=nretFJeHH9M"
+        },
+        {
+          "score": 21.6,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        },
+        {
+          "score": 18.6,
+          "videoId": "5qMxpb3mU3U",
+          "title": "Bali's Bamboo Revolution is Shaping the Future of Architecture",
+          "channel": "VICE Asia",
+          "duration": "3:49",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=5qMxpb3mU3U"
+        },
+        {
+          "score": 18.0,
+          "videoId": "Dt1qv1O3sxc",
+          "title": "Building a Bamboo Structure in 5 DAYS!",
+          "channel": "Bamboo U",
+          "duration": "5:54",
+          "tags": [
+            "bamboo",
+            "roofing",
+            "wall systems"
+          ],
+          "url": "https://www.youtube.com/watch?v=Dt1qv1O3sxc"
+        },
+        {
+          "score": 17.4,
+          "videoId": "VuILJrlFrc8",
+          "title": "What We’re Building in December 2024!",
+          "channel": "Bamboo U",
+          "duration": "17:10",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=VuILJrlFrc8"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-1/lesson-3",
+      "module": 1,
+      "lessonNum": 3,
+      "lessonTitle": "Bamboo Species Selection for Builders",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 19.8,
+          "videoId": "3q2LvtWSaK4",
+          "title": "How Modular Bamboo Construction Works: The Back-of-House Project at the Kul Kul Farm",
+          "channel": "Bamboo U",
+          "duration": "3:54",
+          "tags": [
+            "bamboo",
+            "joinery",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=3q2LvtWSaK4"
+        },
+        {
+          "score": 13.2,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        },
+        {
+          "score": 13.2,
+          "videoId": "5qMxpb3mU3U",
+          "title": "Bali's Bamboo Revolution is Shaping the Future of Architecture",
+          "channel": "VICE Asia",
+          "duration": "3:49",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=5qMxpb3mU3U"
+        },
+        {
+          "score": 13.2,
+          "videoId": "2ihk-VCyLFY",
+          "title": "Bamboo as alternative building material for housing | The Final Word",
+          "channel": "NewsWatch Plus PH",
+          "duration": "5:46",
+          "tags": [
+            "bamboo",
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=2ihk-VCyLFY"
+        },
+        {
+          "score": 13.2,
+          "videoId": "Dt1qv1O3sxc",
+          "title": "Building a Bamboo Structure in 5 DAYS!",
+          "channel": "Bamboo U",
+          "duration": "5:54",
+          "tags": [
+            "bamboo",
+            "roofing",
+            "wall systems"
+          ],
+          "url": "https://www.youtube.com/watch?v=Dt1qv1O3sxc"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-1/lesson-4",
+      "module": 1,
+      "lessonNum": 4,
+      "lessonTitle": "Bamboo Treatment and Preservation",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 33.6,
+          "videoId": "V9nKLpUdzD0",
+          "title": "Bamboo Treatment Process for Building Construction",
+          "channel": "Pinay Arkitek",
+          "duration": "5:51",
+          "tags": [
+            "bamboo",
+            "foundation",
+            "treatment"
+          ],
+          "url": "https://www.youtube.com/watch?v=V9nKLpUdzD0"
+        },
+        {
+          "score": 17.4,
+          "videoId": "4XTo7eW5z7c",
+          "title": "Bamboo Pegs vs. Bolts vs. Lashing: When To Use What",
+          "channel": "Homesteadin' Hawai'i",
+          "duration": "9:01",
+          "tags": [
+            "bamboo",
+            "joinery",
+            "treatment"
+          ],
+          "url": "https://www.youtube.com/watch?v=4XTo7eW5z7c"
+        },
+        {
+          "score": 11.4,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        },
+        {
+          "score": 11.4,
+          "videoId": "5qMxpb3mU3U",
+          "title": "Bali's Bamboo Revolution is Shaping the Future of Architecture",
+          "channel": "VICE Asia",
+          "duration": "3:49",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=5qMxpb3mU3U"
+        },
+        {
+          "score": 11.4,
+          "videoId": "2ihk-VCyLFY",
+          "title": "Bamboo as alternative building material for housing | The Final Word",
+          "channel": "NewsWatch Plus PH",
+          "duration": "5:46",
+          "tags": [
+            "bamboo",
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=2ihk-VCyLFY"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-1/lesson-5",
+      "module": 1,
+      "lessonNum": 5,
+      "lessonTitle": "Bamboo Grading and Quality Control",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 13.2,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        },
+        {
+          "score": 13.2,
+          "videoId": "5qMxpb3mU3U",
+          "title": "Bali's Bamboo Revolution is Shaping the Future of Architecture",
+          "channel": "VICE Asia",
+          "duration": "3:49",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=5qMxpb3mU3U"
+        },
+        {
+          "score": 13.2,
+          "videoId": "2ihk-VCyLFY",
+          "title": "Bamboo as alternative building material for housing | The Final Word",
+          "channel": "NewsWatch Plus PH",
+          "duration": "5:46",
+          "tags": [
+            "bamboo",
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=2ihk-VCyLFY"
+        },
+        {
+          "score": 13.2,
+          "videoId": "Dt1qv1O3sxc",
+          "title": "Building a Bamboo Structure in 5 DAYS!",
+          "channel": "Bamboo U",
+          "duration": "5:54",
+          "tags": [
+            "bamboo",
+            "roofing",
+            "wall systems"
+          ],
+          "url": "https://www.youtube.com/watch?v=Dt1qv1O3sxc"
+        },
+        {
+          "score": 13.2,
+          "videoId": "VuILJrlFrc8",
+          "title": "What We’re Building in December 2024!",
+          "channel": "Bamboo U",
+          "duration": "17:10",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=VuILJrlFrc8"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-2/lesson-1",
+      "module": 2,
+      "lessonNum": 1,
+      "lessonTitle": "Bamboo Structural Systems Deep Dive",
+      "priority": "P2",
+      "topMatches": [
+        {
+          "score": 40.8,
+          "videoId": "nretFJeHH9M",
+          "title": "Exploring Bamboo Structural Systems",
+          "channel": "Bamboo U",
+          "duration": "17:17",
+          "tags": [
+            "bamboo",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=nretFJeHH9M"
+        },
+        {
+          "score": 31.2,
+          "videoId": "Dt1qv1O3sxc",
+          "title": "Building a Bamboo Structure in 5 DAYS!",
+          "channel": "Bamboo U",
+          "duration": "5:54",
+          "tags": [
+            "bamboo",
+            "roofing",
+            "wall systems"
+          ],
+          "url": "https://www.youtube.com/watch?v=Dt1qv1O3sxc"
+        },
+        {
+          "score": 22.8,
+          "videoId": "3q2LvtWSaK4",
+          "title": "How Modular Bamboo Construction Works: The Back-of-House Project at the Kul Kul Farm",
+          "channel": "Bamboo U",
+          "duration": "3:54",
+          "tags": [
+            "bamboo",
+            "joinery",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=3q2LvtWSaK4"
+        },
+        {
+          "score": 16.8,
+          "videoId": "5qMxpb3mU3U",
+          "title": "Bali's Bamboo Revolution is Shaping the Future of Architecture",
+          "channel": "VICE Asia",
+          "duration": "3:49",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=5qMxpb3mU3U"
+        },
+        {
+          "score": 16.8,
+          "videoId": "VuILJrlFrc8",
+          "title": "What We’re Building in December 2024!",
+          "channel": "Bamboo U",
+          "duration": "17:10",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=VuILJrlFrc8"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-2/lesson-3",
+      "module": 2,
+      "lessonNum": 3,
+      "lessonTitle": "Load Paths in Bamboo Frames",
+      "priority": "P2",
+      "topMatches": [
+        {
+          "score": 17.4,
+          "videoId": "nretFJeHH9M",
+          "title": "Exploring Bamboo Structural Systems",
+          "channel": "Bamboo U",
+          "duration": "17:17",
+          "tags": [
+            "bamboo",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=nretFJeHH9M"
+        },
+        {
+          "score": 15.6,
+          "videoId": "3q2LvtWSaK4",
+          "title": "How Modular Bamboo Construction Works: The Back-of-House Project at the Kul Kul Farm",
+          "channel": "Bamboo U",
+          "duration": "3:54",
+          "tags": [
+            "bamboo",
+            "joinery",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=3q2LvtWSaK4"
+        },
+        {
+          "score": 12.9,
+          "videoId": "o2JohMJNCR8",
+          "title": "🌿 Introducing Cement-Bamboo Frame Technology (CBFT) - the future of sustainable housing! 🏠✅",
+          "channel": "Green Bamboo Creation",
+          "duration": "1:07",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=o2JohMJNCR8"
+        },
+        {
+          "score": 11.4,
+          "videoId": "4XTo7eW5z7c",
+          "title": "Bamboo Pegs vs. Bolts vs. Lashing: When To Use What",
+          "channel": "Homesteadin' Hawai'i",
+          "duration": "9:01",
+          "tags": [
+            "bamboo",
+            "joinery",
+            "treatment"
+          ],
+          "url": "https://www.youtube.com/watch?v=4XTo7eW5z7c"
+        },
+        {
+          "score": 9.6,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-2/lesson-4",
+      "module": 2,
+      "lessonNum": 4,
+      "lessonTitle": "Roof Framing for Bamboo Structures",
+      "priority": "P2",
+      "topMatches": [
+        {
+          "score": 15.6,
+          "videoId": "Dt1qv1O3sxc",
+          "title": "Building a Bamboo Structure in 5 DAYS!",
+          "channel": "Bamboo U",
+          "duration": "5:54",
+          "tags": [
+            "bamboo",
+            "roofing",
+            "wall systems"
+          ],
+          "url": "https://www.youtube.com/watch?v=Dt1qv1O3sxc"
+        },
+        {
+          "score": 9.6,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        },
+        {
+          "score": 9.6,
+          "videoId": "5qMxpb3mU3U",
+          "title": "Bali's Bamboo Revolution is Shaping the Future of Architecture",
+          "channel": "VICE Asia",
+          "duration": "3:49",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=5qMxpb3mU3U"
+        },
+        {
+          "score": 9.6,
+          "videoId": "2ihk-VCyLFY",
+          "title": "Bamboo as alternative building material for housing | The Final Word",
+          "channel": "NewsWatch Plus PH",
+          "duration": "5:46",
+          "tags": [
+            "bamboo",
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=2ihk-VCyLFY"
+        },
+        {
+          "score": 9.6,
+          "videoId": "VuILJrlFrc8",
+          "title": "What We’re Building in December 2024!",
+          "channel": "Bamboo U",
+          "duration": "17:10",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=VuILJrlFrc8"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-2/lesson-6",
+      "module": 2,
+      "lessonNum": 6,
+      "lessonTitle": "Module Project: Plan a Bamboo Pavilion Build",
+      "priority": "P3",
+      "topMatches": [
+        {
+          "score": 29.4,
+          "videoId": "3q2LvtWSaK4",
+          "title": "How Modular Bamboo Construction Works: The Back-of-House Project at the Kul Kul Farm",
+          "channel": "Bamboo U",
+          "duration": "3:54",
+          "tags": [
+            "bamboo",
+            "joinery",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=3q2LvtWSaK4"
+        },
+        {
+          "score": 21.6,
+          "videoId": "VuILJrlFrc8",
+          "title": "What We’re Building in December 2024!",
+          "channel": "Bamboo U",
+          "duration": "17:10",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=VuILJrlFrc8"
+        },
+        {
+          "score": 18.0,
+          "videoId": "4XTo7eW5z7c",
+          "title": "Bamboo Pegs vs. Bolts vs. Lashing: When To Use What",
+          "channel": "Homesteadin' Hawai'i",
+          "duration": "9:01",
+          "tags": [
+            "bamboo",
+            "joinery",
+            "treatment"
+          ],
+          "url": "https://www.youtube.com/watch?v=4XTo7eW5z7c"
+        },
+        {
+          "score": 15.0,
+          "videoId": "tT_OLq1iWt0",
+          "title": "Building a Community-Centered Pavilion in Bamboo with Augmented Reality (AR) Technology",
+          "channel": "Bamboo U",
+          "duration": "9:03",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=tT_OLq1iWt0"
+        },
+        {
+          "score": 13.2,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-3/lesson-3",
+      "module": 3,
+      "lessonNum": 3,
+      "lessonTitle": "Ricecrete Mix Design and Testing",
+      "priority": "P2",
+      "topMatches": [
+        {
+          "score": 22.8,
+          "videoId": "9d_wsoZS6j0",
+          "title": "Building with Hemp – An Incredible Natural Insulation & Sustainable Material",
+          "channel": "Exploring Alternatives",
+          "duration": "7:53",
+          "tags": [
+            "hempcrete",
+            "insulation",
+            "lime",
+            "natural building"
+          ],
+          "url": "https://www.youtube.com/watch?v=9d_wsoZS6j0"
+        },
+        {
+          "score": 7.8,
+          "videoId": "oVxk2rZbsRk",
+          "title": "EP 06 - How To Apply Tadelakt | Tadelakt Plaster | Tutorial Using Lime Plaster",
+          "channel": "Tadelakt Workshop",
+          "duration": "8:01",
+          "tags": [
+            "lime"
+          ],
+          "url": "https://www.youtube.com/watch?v=oVxk2rZbsRk"
+        },
+        {
+          "score": 6.0,
+          "videoId": "TUAPO8otVrY",
+          "title": "DIY Concrete Countertops Build and Install - Complete Guide",
+          "channel": "DIY PETE",
+          "duration": "23:18",
+          "tags": [],
+          "url": "https://www.youtube.com/watch?v=TUAPO8otVrY"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-3/lesson-4",
+      "module": 3,
+      "lessonNum": 4,
+      "lessonTitle": "Curing, Drying, and Finishing Ricecrete",
+      "priority": "P2",
+      "topMatches": [
+        {
+          "score": 60.0,
+          "videoId": "oVxk2rZbsRk",
+          "title": "EP 06 - How To Apply Tadelakt | Tadelakt Plaster | Tutorial Using Lime Plaster",
+          "channel": "Tadelakt Workshop",
+          "duration": "8:01",
+          "tags": [
+            "lime"
+          ],
+          "url": "https://www.youtube.com/watch?v=oVxk2rZbsRk"
+        },
+        {
+          "score": 18.0,
+          "videoId": "23x_fKDNt4g",
+          "title": "Simple and Cheap Way to Refinish/Stain a Fence",
+          "channel": "Nathan Nagele",
+          "duration": "6:00",
+          "tags": [],
+          "url": "https://www.youtube.com/watch?v=23x_fKDNt4g"
+        },
+        {
+          "score": 18.0,
+          "videoId": "GH3kJwQ7mxM",
+          "title": "How Fast is React SSR? (Server-side Rendering with JavaScript Frameworks)",
+          "channel": "Firebase",
+          "duration": "8:27",
+          "tags": [],
+          "url": "https://www.youtube.com/watch?v=GH3kJwQ7mxM"
+        },
+        {
+          "score": 18.0,
+          "videoId": "duhudXkHRf4",
+          "title": "ReactCasts #13 - Server Side Rendering: Data Fetching & Routing",
+          "channel": "Zen of Coding",
+          "duration": "19:03",
+          "tags": [],
+          "url": "https://www.youtube.com/watch?v=duhudXkHRf4"
+        },
+        {
+          "score": 15.6,
+          "videoId": "9d_wsoZS6j0",
+          "title": "Building with Hemp – An Incredible Natural Insulation & Sustainable Material",
+          "channel": "Exploring Alternatives",
+          "duration": "7:53",
+          "tags": [
+            "hempcrete",
+            "insulation",
+            "lime",
+            "natural building"
+          ],
+          "url": "https://www.youtube.com/watch?v=9d_wsoZS6j0"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-3/lesson-6",
+      "module": 3,
+      "lessonNum": 6,
+      "lessonTitle": "Module Project: Plan a Ricecrete Wall",
+      "priority": "P3",
+      "topMatches": [
+        {
+          "score": 7.8,
+          "videoId": "9d_wsoZS6j0",
+          "title": "Building with Hemp – An Incredible Natural Insulation & Sustainable Material",
+          "channel": "Exploring Alternatives",
+          "duration": "7:53",
+          "tags": [
+            "hempcrete",
+            "insulation",
+            "lime",
+            "natural building"
+          ],
+          "url": "https://www.youtube.com/watch?v=9d_wsoZS6j0"
+        },
+        {
+          "score": 5.4,
+          "videoId": "TzZhIsGFL6g",
+          "title": "Mark Rober Debunked - You can't fool a HW4 Tesla using FSD!",
+          "channel": "Kyle Paul",
+          "duration": "6:53",
+          "tags": [],
+          "url": "https://www.youtube.com/watch?v=TzZhIsGFL6g"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-4/lesson-2",
+      "module": 4,
+      "lessonNum": 2,
+      "lessonTitle": "Wall Openings: Doors and Windows",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 7.8,
+          "videoId": "9d_wsoZS6j0",
+          "title": "Building with Hemp – An Incredible Natural Insulation & Sustainable Material",
+          "channel": "Exploring Alternatives",
+          "duration": "7:53",
+          "tags": [
+            "hempcrete",
+            "insulation",
+            "lime",
+            "natural building"
+          ],
+          "url": "https://www.youtube.com/watch?v=9d_wsoZS6j0"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-4/lesson-3",
+      "module": 4,
+      "lessonNum": 3,
+      "lessonTitle": "Building Formwork Panels",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 7.8,
+          "videoId": "9d_wsoZS6j0",
+          "title": "Building with Hemp – An Incredible Natural Insulation & Sustainable Material",
+          "channel": "Exploring Alternatives",
+          "duration": "7:53",
+          "tags": [
+            "hempcrete",
+            "insulation",
+            "lime",
+            "natural building"
+          ],
+          "url": "https://www.youtube.com/watch?v=9d_wsoZS6j0"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-4/lesson-4",
+      "module": 4,
+      "lessonNum": 4,
+      "lessonTitle": "Reinforcement in Ricecrete Walls",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 7.8,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        },
+        {
+          "score": 7.8,
+          "videoId": "5qMxpb3mU3U",
+          "title": "Bali's Bamboo Revolution is Shaping the Future of Architecture",
+          "channel": "VICE Asia",
+          "duration": "3:49",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=5qMxpb3mU3U"
+        },
+        {
+          "score": 7.8,
+          "videoId": "2ihk-VCyLFY",
+          "title": "Bamboo as alternative building material for housing | The Final Word",
+          "channel": "NewsWatch Plus PH",
+          "duration": "5:46",
+          "tags": [
+            "bamboo",
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=2ihk-VCyLFY"
+        },
+        {
+          "score": 7.8,
+          "videoId": "Dt1qv1O3sxc",
+          "title": "Building a Bamboo Structure in 5 DAYS!",
+          "channel": "Bamboo U",
+          "duration": "5:54",
+          "tags": [
+            "bamboo",
+            "roofing",
+            "wall systems"
+          ],
+          "url": "https://www.youtube.com/watch?v=Dt1qv1O3sxc"
+        },
+        {
+          "score": 7.8,
+          "videoId": "VuILJrlFrc8",
+          "title": "What We’re Building in December 2024!",
+          "channel": "Bamboo U",
+          "duration": "17:10",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=VuILJrlFrc8"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-4/lesson-5",
+      "module": 4,
+      "lessonNum": 5,
+      "lessonTitle": "Cast-in-Place Construction Sequence",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 9.0,
+          "videoId": "9d_wsoZS6j0",
+          "title": "Building with Hemp – An Incredible Natural Insulation & Sustainable Material",
+          "channel": "Exploring Alternatives",
+          "duration": "7:53",
+          "tags": [
+            "hempcrete",
+            "insulation",
+            "lime",
+            "natural building"
+          ],
+          "url": "https://www.youtube.com/watch?v=9d_wsoZS6j0"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-4/lesson-6",
+      "module": 4,
+      "lessonNum": 6,
+      "lessonTitle": "Module Project: Build a Sample Wall Panel",
+      "priority": "P3",
+      "topMatches": [
+        {
+          "score": 7.2,
+          "videoId": "TzZhIsGFL6g",
+          "title": "Mark Rober Debunked - You can't fool a HW4 Tesla using FSD!",
+          "channel": "Kyle Paul",
+          "duration": "6:53",
+          "tags": [],
+          "url": "https://www.youtube.com/watch?v=TzZhIsGFL6g"
+        },
+        {
+          "score": 6.0,
+          "videoId": "fbNV826qYis",
+          "title": "What is your favorite home wall design? 7 Unique Wall Decor Ideas You Can Try 💡🤩",
+          "channel": "Mohamed Mahmoud Art",
+          "duration": "30:58",
+          "tags": [],
+          "url": "https://www.youtube.com/watch?v=fbNV826qYis"
+        },
+        {
+          "score": 6.0,
+          "videoId": "osUTMnDFV30",
+          "title": "My GIANT wall painting robot",
+          "channel": "Stuff Made Here",
+          "duration": "23:24",
+          "tags": [],
+          "url": "https://www.youtube.com/watch?v=osUTMnDFV30"
+        },
+        {
+          "score": 6.0,
+          "videoId": "4p-GG5eenUk",
+          "title": "VAN TOUR | Tons of Smart Ideas in this Spectacular Conversion | Our VANLIFE Tiny Home",
+          "channel": "Exploring Alternatives",
+          "duration": "21:22",
+          "tags": [
+            "natural building",
+            "roofing"
+          ],
+          "url": "https://www.youtube.com/watch?v=4p-GG5eenUk"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-5/lesson-1",
+      "module": 5,
+      "lessonNum": 1,
+      "lessonTitle": "Foundation Systems for Bamboo Buildings",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 19.2,
+          "videoId": "2ihk-VCyLFY",
+          "title": "Bamboo as alternative building material for housing | The Final Word",
+          "channel": "NewsWatch Plus PH",
+          "duration": "5:46",
+          "tags": [
+            "bamboo",
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=2ihk-VCyLFY"
+        },
+        {
+          "score": 19.2,
+          "videoId": "V9nKLpUdzD0",
+          "title": "Bamboo Treatment Process for Building Construction",
+          "channel": "Pinay Arkitek",
+          "duration": "5:51",
+          "tags": [
+            "bamboo",
+            "foundation",
+            "treatment"
+          ],
+          "url": "https://www.youtube.com/watch?v=V9nKLpUdzD0"
+        },
+        {
+          "score": 9.6,
+          "videoId": "VuILJrlFrc8",
+          "title": "What We’re Building in December 2024!",
+          "channel": "Bamboo U",
+          "duration": "17:10",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=VuILJrlFrc8"
+        },
+        {
+          "score": 9.6,
+          "videoId": "3q2LvtWSaK4",
+          "title": "How Modular Bamboo Construction Works: The Back-of-House Project at the Kul Kul Farm",
+          "channel": "Bamboo U",
+          "duration": "3:54",
+          "tags": [
+            "bamboo",
+            "joinery",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=3q2LvtWSaK4"
+        },
+        {
+          "score": 9.6,
+          "videoId": "nretFJeHH9M",
+          "title": "Exploring Bamboo Structural Systems",
+          "channel": "Bamboo U",
+          "duration": "17:17",
+          "tags": [
+            "bamboo",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=nretFJeHH9M"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-5/lesson-2",
+      "module": 5,
+      "lessonNum": 2,
+      "lessonTitle": "Bamboo-to-Concrete Connections",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 10.8,
+          "videoId": "2ihk-VCyLFY",
+          "title": "Bamboo as alternative building material for housing | The Final Word",
+          "channel": "NewsWatch Plus PH",
+          "duration": "5:46",
+          "tags": [
+            "bamboo",
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=2ihk-VCyLFY"
+        },
+        {
+          "score": 10.8,
+          "videoId": "V9nKLpUdzD0",
+          "title": "Bamboo Treatment Process for Building Construction",
+          "channel": "Pinay Arkitek",
+          "duration": "5:51",
+          "tags": [
+            "bamboo",
+            "foundation",
+            "treatment"
+          ],
+          "url": "https://www.youtube.com/watch?v=V9nKLpUdzD0"
+        },
+        {
+          "score": 9.0,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        },
+        {
+          "score": 9.0,
+          "videoId": "5qMxpb3mU3U",
+          "title": "Bali's Bamboo Revolution is Shaping the Future of Architecture",
+          "channel": "VICE Asia",
+          "duration": "3:49",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=5qMxpb3mU3U"
+        },
+        {
+          "score": 9.0,
+          "videoId": "Dt1qv1O3sxc",
+          "title": "Building a Bamboo Structure in 5 DAYS!",
+          "channel": "Bamboo U",
+          "duration": "5:54",
+          "tags": [
+            "bamboo",
+            "roofing",
+            "wall systems"
+          ],
+          "url": "https://www.youtube.com/watch?v=Dt1qv1O3sxc"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-5/lesson-3",
+      "module": 5,
+      "lessonNum": 3,
+      "lessonTitle": "Hybrid Bamboo-Ricecrete Wall Systems",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 10.8,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        },
+        {
+          "score": 10.8,
+          "videoId": "2ihk-VCyLFY",
+          "title": "Bamboo as alternative building material for housing | The Final Word",
+          "channel": "NewsWatch Plus PH",
+          "duration": "5:46",
+          "tags": [
+            "bamboo",
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=2ihk-VCyLFY"
+        },
+        {
+          "score": 10.8,
+          "videoId": "Dt1qv1O3sxc",
+          "title": "Building a Bamboo Structure in 5 DAYS!",
+          "channel": "Bamboo U",
+          "duration": "5:54",
+          "tags": [
+            "bamboo",
+            "roofing",
+            "wall systems"
+          ],
+          "url": "https://www.youtube.com/watch?v=Dt1qv1O3sxc"
+        },
+        {
+          "score": 10.8,
+          "videoId": "VuILJrlFrc8",
+          "title": "What We’re Building in December 2024!",
+          "channel": "Bamboo U",
+          "duration": "17:10",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=VuILJrlFrc8"
+        },
+        {
+          "score": 10.8,
+          "videoId": "V9nKLpUdzD0",
+          "title": "Bamboo Treatment Process for Building Construction",
+          "channel": "Pinay Arkitek",
+          "duration": "5:51",
+          "tags": [
+            "bamboo",
+            "foundation",
+            "treatment"
+          ],
+          "url": "https://www.youtube.com/watch?v=V9nKLpUdzD0"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-5/lesson-4",
+      "module": 5,
+      "lessonNum": 4,
+      "lessonTitle": "Floor Systems and Slabs",
+      "priority": "P1",
+      "topMatches": [
+        {
+          "score": 11.4,
+          "videoId": "3q2LvtWSaK4",
+          "title": "How Modular Bamboo Construction Works: The Back-of-House Project at the Kul Kul Farm",
+          "channel": "Bamboo U",
+          "duration": "3:54",
+          "tags": [
+            "bamboo",
+            "joinery",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=3q2LvtWSaK4"
+        },
+        {
+          "score": 10.8,
+          "videoId": "5qMxpb3mU3U",
+          "title": "Bali's Bamboo Revolution is Shaping the Future of Architecture",
+          "channel": "VICE Asia",
+          "duration": "3:49",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=5qMxpb3mU3U"
+        },
+        {
+          "score": 10.8,
+          "videoId": "Dt1qv1O3sxc",
+          "title": "Building a Bamboo Structure in 5 DAYS!",
+          "channel": "Bamboo U",
+          "duration": "5:54",
+          "tags": [
+            "bamboo",
+            "roofing",
+            "wall systems"
+          ],
+          "url": "https://www.youtube.com/watch?v=Dt1qv1O3sxc"
+        },
+        {
+          "score": 10.8,
+          "videoId": "nretFJeHH9M",
+          "title": "Exploring Bamboo Structural Systems",
+          "channel": "Bamboo U",
+          "duration": "17:17",
+          "tags": [
+            "bamboo",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=nretFJeHH9M"
+        },
+        {
+          "score": 9.6,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-5/lesson-5",
+      "module": 5,
+      "lessonNum": 5,
+      "lessonTitle": "Utilities and Services Integration",
+      "priority": "P2",
+      "topMatches": [
+        {
+          "score": 9.0,
+          "videoId": "mPVc25wQc30",
+          "title": "Building Relationship with Bamboo",
+          "channel": "Alhibe Farm",
+          "duration": "17:21",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=mPVc25wQc30"
+        },
+        {
+          "score": 9.0,
+          "videoId": "2ihk-VCyLFY",
+          "title": "Bamboo as alternative building material for housing | The Final Word",
+          "channel": "NewsWatch Plus PH",
+          "duration": "5:46",
+          "tags": [
+            "bamboo",
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=2ihk-VCyLFY"
+        },
+        {
+          "score": 9.0,
+          "videoId": "Dt1qv1O3sxc",
+          "title": "Building a Bamboo Structure in 5 DAYS!",
+          "channel": "Bamboo U",
+          "duration": "5:54",
+          "tags": [
+            "bamboo",
+            "roofing",
+            "wall systems"
+          ],
+          "url": "https://www.youtube.com/watch?v=Dt1qv1O3sxc"
+        },
+        {
+          "score": 9.0,
+          "videoId": "VuILJrlFrc8",
+          "title": "What We’re Building in December 2024!",
+          "channel": "Bamboo U",
+          "duration": "17:10",
+          "tags": [
+            "bamboo"
+          ],
+          "url": "https://www.youtube.com/watch?v=VuILJrlFrc8"
+        },
+        {
+          "score": 9.0,
+          "videoId": "V9nKLpUdzD0",
+          "title": "Bamboo Treatment Process for Building Construction",
+          "channel": "Pinay Arkitek",
+          "duration": "5:51",
+          "tags": [
+            "bamboo",
+            "foundation",
+            "treatment"
+          ],
+          "url": "https://www.youtube.com/watch?v=V9nKLpUdzD0"
+        }
+      ]
+    },
+    {
+      "lessonKey": "building/module-5/lesson-6",
+      "module": 5,
+      "lessonNum": 6,
+      "lessonTitle": "Module Project: Design a Hybrid Foundation",
+      "priority": "P3",
+      "topMatches": [
+        {
+          "score": 18.6,
+          "videoId": "2ihk-VCyLFY",
+          "title": "Bamboo as alternative building material for housing | The Final Word",
+          "channel": "NewsWatch Plus PH",
+          "duration": "5:46",
+          "tags": [
+            "bamboo",
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=2ihk-VCyLFY"
+        },
+        {
+          "score": 18.6,
+          "videoId": "V9nKLpUdzD0",
+          "title": "Bamboo Treatment Process for Building Construction",
+          "channel": "Pinay Arkitek",
+          "duration": "5:51",
+          "tags": [
+            "bamboo",
+            "foundation",
+            "treatment"
+          ],
+          "url": "https://www.youtube.com/watch?v=V9nKLpUdzD0"
+        },
+        {
+          "score": 10.8,
+          "videoId": "3q2LvtWSaK4",
+          "title": "How Modular Bamboo Construction Works: The Back-of-House Project at the Kul Kul Farm",
+          "channel": "Bamboo U",
+          "duration": "3:54",
+          "tags": [
+            "bamboo",
+            "joinery",
+            "structural"
+          ],
+          "url": "https://www.youtube.com/watch?v=3q2LvtWSaK4"
+        },
+        {
+          "score": 9.5,
+          "videoId": "TwYMb7tFnFo",
+          "title": "A Different View of the LA Wildfires",
+          "channel": "Corridor Crew",
+          "duration": "24:18",
+          "tags": [
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=TwYMb7tFnFo"
+        },
+        {
+          "score": 9.5,
+          "videoId": "MI_qqT69PMQ",
+          "title": "Paul McBeth Had to Change His Form For This Reason? | The Trevor Staub Show Episode 30",
+          "channel": "Foundation Podcasts",
+          "duration": "35:26",
+          "tags": [
+            "foundation"
+          ],
+          "url": "https://www.youtube.com/watch?v=MI_qqT69PMQ"
+        }
+      ]
+    }
+  ]
+}

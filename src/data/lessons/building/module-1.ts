@@ -30,6 +30,14 @@ export const buildingModule1Lessons: Lesson[] = [
         ],
       },
       {
+        type: "youtube",
+        videoId: "mPVc25wQc30",
+        title: "Suggested Video: Building Relationship with Bamboo",
+        title_ceb: "Gisugyot nga Video: Pagtukod og Relasyon sa Kawayan",
+        caption: "Alhibe Farm explores the deep connection between bamboo and traditional building practices, showing how understanding the material leads to better construction.",
+        caption_ceb: "Gisusi sa Alhibe Farm ang lawom nga koneksyon tali sa kawayan ug tradisyonal nga pamaagi sa pagtukod, nagpakita kung giunsa ang pagsabot sa materyales modala sa mas maayong konstruksyon.",
+      },
+      {
         type: "paragraph",
         text: "Before you design with bamboo, you need to understand what makes it special — and what makes it challenging. Bamboo is not just 'tropical wood.' It's a grass with structural properties that rival steel in tension and hardwood in compression, but it behaves very differently in a building.",
         text_ceb:
@@ -168,6 +176,14 @@ export const buildingModule1Lessons: Lesson[] = [
           "I-design ang connections para sa kusog samtang gidumala ang kahuyang sa kawayan sa pagkabiyak",
           "Planoha ang moisture protection strategies gikan sa pundasyon hangtod sa atop",
         ],
+      },
+      {
+        type: "youtube",
+        videoId: "5qMxpb3mU3U",
+        title: "Suggested Video: Bali's Bamboo Revolution is Shaping the Future of Architecture",
+        title_ceb: "Gisugyot nga Video: Ang Bamboo Revolution sa Bali Nag-umol sa Umaabot nga Arkitektura",
+        caption: "VICE Asia visits Ibuku and Green School in Bali to see how bamboo design principles create world-class structures using traditional and modern techniques.",
+        caption_ceb: "Gibisitahan sa VICE Asia ang Ibuku ug Green School sa Bali aron makita kung giunsa ang mga prinsipyo sa disenyo sa kawayan naghimo og world-class nga mga istruktura gamit ang tradisyonal ug modernong mga teknik.",
       },
       {
         type: "paragraph",
@@ -348,6 +364,14 @@ export const buildingModule1Lessons: Lesson[] = [
           "Gamita ang field identification techniques para maberifikar ang species",
           "Sabta ang presyo ug availability sa merkado sa Pilipinas",
         ],
+      },
+      {
+        type: "youtube",
+        videoId: "fr7U0ADSP_g",
+        title: "Suggested Video: Bamboo Farming and Species Selection",
+        title_ceb: "Gisugyot nga Video: Pagpanguma sa Kawayan ug Pagpili og Species",
+        caption: "Bambu Batu provides a comprehensive guide to bamboo species identification and selection for construction, covering key characteristics that determine structural suitability.",
+        caption_ceb: "Naghatag ang Bambu Batu og komprehensibong giya sa pag-ila ug pagpili sa species sa kawayan para sa konstruksyon, naglakip sa mga importante nga kinaiya nga nagdeterminar sa structural suitability.",
       },
       {
         type: "paragraph",
@@ -571,6 +595,14 @@ export const buildingModule1Lessons: Lesson[] = [
         ],
       },
       {
+        type: "youtube",
+        videoId: "V9nKLpUdzD0",
+        title: "Suggested Video: Bamboo Treatment Process for Building Construction",
+        title_ceb: "Gisugyot nga Video: Proseso sa Pagtambal sa Kawayan para sa Konstruksyon",
+        caption: "Pinay Arkitek demonstrates the complete bamboo treatment process used in Philippine building construction, from harvesting to preservation with borax-boric acid solution.",
+        caption_ceb: "Gipakita sa Pinay Arkitek ang kompleto nga proseso sa pagtambal sa kawayan nga gigamit sa konstruksyon sa Pilipinas, gikan sa pag-ani hangtod sa preservasyon gamit ang borax-boric acid solution.",
+      },
+      {
         type: "paragraph",
         text: "Untreated bamboo in contact with weather and insects lasts 1–3 years before it becomes structurally compromised. Properly treated bamboo lasts 15–25 years or more — even in the Philippines' harsh tropical conditions. Treatment is not optional for any structural application. This lesson covers the most effective and accessible preservation methods, with step-by-step instructions for borax-boric acid treatment — the gold standard for small to medium building projects.",
         text_ceb:
@@ -762,6 +794,14 @@ export const buildingModule1Lessons: Lesson[] = [
           "Buhata ang tap, thumbnail, flex, ug weight field tests",
           "Establisaha ang accept/reject thresholds para sa structural members",
         ],
+      },
+      {
+        type: "youtube",
+        videoId: "UqU0x3axOaU",
+        title: "Suggested Video: Testing Bamboo as Building Material",
+        title_ceb: "Gisugyot nga Video: Pag-test sa Kawayan isip Materyales sa Pagtukod",
+        caption: "Voice of America reports on bamboo testing and quality assessment methods used to evaluate bamboo for structural building applications.",
+        caption_ceb: "Nagreport ang Voice of America bahin sa mga pamaagi sa pag-test ug pagsusi sa kalidad sa kawayan nga gigamit aron i-evaluate ang kawayan para sa structural building applications.",
       },
       {
         type: "paragraph",
@@ -967,6 +1007,14 @@ export const buildingModule1Lessons: Lesson[] = [
         ],
       },
       {
+        type: "youtube",
+        videoId: "wXcmtHM-ueg",
+        title: "Suggested Video: Visiting a Bamboo Source — What to Look For",
+        title_ceb: "Gisugyot nga Video: Pagbisita sa Tinubdan sa Kawayan — Unsa ang Pangitaon",
+        caption: "A walkthrough of a typical bamboo sourcing visit",
+        caption_ceb: "Usa ka walkthrough sa kasagaran nga pagbisita sa pagpangita sa kawayan",
+      },
+      {
         type: "paragraph",
         text: "In this project you will put the knowledge from this module into practice by identifying local bamboo sources, visiting them, evaluating available species and quality, and producing a sourcing plan for a small building project. This is the essential groundwork that every bamboo builder must do before starting construction.",
         text_ceb:
@@ -983,14 +1031,6 @@ export const buildingModule1Lessons: Lesson[] = [
         text: "Find at least two sources of bamboo within 50 km of your building site. Sources may include commercial bamboo farms, roadside bamboo stands, farmers selling from their property, or construction supply yards. Ask at local hardware stores, municipal agriculture offices, or farmer cooperatives for leads.",
         text_ceb:
           "Pangitaa og labing menos duha ka tinubdan sa kawayan sulod sa 50 km gikan sa imong building site. Ang mga tinubdan posible maglakip sa commercial bamboo farms, roadside bamboo stands, mga mag-uuma nga nagbaligya gikan sa ilang propiyedad, o construction supply yards. Pangutana sa mga lokal nga hardware stores, municipal agriculture offices, o farmer cooperatives para sa mga lead.",
-      },
-      {
-        type: "youtube",
-        videoId: "wXcmtHM-ueg",
-        title: "Suggested Video: Visiting a Bamboo Source — What to Look For",
-        title_ceb: "Gisugyot nga Video: Pagbisita sa Tinubdan sa Kawayan — Unsa ang Pangitaon",
-        caption: "A walkthrough of a typical bamboo sourcing visit",
-        caption_ceb: "Usa ka walkthrough sa kasagaran nga pagbisita sa pagpangita sa kawayan",
       },
       {
         type: "step",

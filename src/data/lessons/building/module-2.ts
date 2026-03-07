@@ -26,6 +26,14 @@ const existingLessons: Lesson[] = [
         ],
       },
       {
+        type: "youtube",
+        videoId: "nretFJeHH9M",
+        title: "Suggested Video: Exploring Bamboo Structural Systems",
+        title_ceb: "Gisugyot nga Video: Pagsusi sa mga Structural Systems sa Kawayan",
+        caption: "Bamboo U provides an in-depth look at multiple bamboo structural systems, comparing post-and-beam, space frames, and grid-shell approaches used in modern bamboo architecture.",
+        caption_ceb: "Naghatag ang Bamboo U og lawom nga pagtan-aw sa daghang structural systems sa kawayan, nagtandi sa post-and-beam, space frames, ug grid-shell nga mga pamaagi nga gigamit sa modernong arkitektura sa kawayan.",
+      },
+      {
         type: "paragraph",
         text: "Before you start building with bamboo, you need to understand how bamboo structures actually stand up. This lesson covers the main structural systems used in bamboo architecture — post-and-beam, grid-shell, and hybrid frames — and how to recognize which system suits your project.",
         text_ceb: "Sa dili pa ka magsugod og tukod gamit ang kawayan, kinahanglan nimong masabtan kung giunsa pagbarog ang mga istruktura sa kawayan. Kini nga leksyon naglakip sa mga nag-unang structural system nga gigamit sa arkitektura sa kawayan — post-and-beam, grid-shell, ug hybrid nga mga frame — ug kung unsaon pag-ila kung asa nga sistema ang angay sa imong proyekto.",
@@ -135,11 +143,6 @@ const placeholderLessons: Lesson[] = [
         ],
       },
       {
-        type: "paragraph",
-        text: "Joinery is where bamboo construction succeeds or fails. Unlike timber, you cannot simply drive a nail into bamboo — it will split instantly. Every joint must be designed to work with bamboo's hollow, cylindrical, tapered geometry. In this lesson you will learn the four essential joint types used in Philippine bamboo building: fish-mouth joints, lashed joints, through-bolt connections, and steel ring connectors.",
-        text_ceb: "Ang joinery mao ang punto kung asa molampos o mapakyas ang konstruksyon sa kawayan. Lahi sa kahoy, dili nimo mahimo nga i-lansang lang ang kawayan — mabuak dayon kini. Ang matag joint kinahanglang gidisenyo aron motrabaho sa hollow, cylindrical, ug tapered nga porma sa kawayan. Niini nga leksyon matun-an nimo ang upat ka esensyal nga tipo sa joint nga gigamit sa konstruksyon sa kawayan sa Pilipinas: fish-mouth joints, lashed joints, through-bolt connections, ug steel ring connectors.",
-      },
-      {
         type: "youtube",
         videoId: "pV97IVB5rbM",
         title: "Bamboo Construction: Making Fishmouth Joints",
@@ -148,6 +151,11 @@ const placeholderLessons: Lesson[] = [
           "Homesteadin' Hawai'i walks through the process of making fishmouth joints — one of the most important connection techniques in bamboo construction.",
         caption_ceb:
           "Gipakita ni Homesteadin' Hawai'i ang proseso sa paghimo og fishmouth joints — usa sa pinakahinungdanon nga teknik sa connection sa konstruksyon sa kawayan.",
+      },
+      {
+        type: "paragraph",
+        text: "Joinery is where bamboo construction succeeds or fails. Unlike timber, you cannot simply drive a nail into bamboo — it will split instantly. Every joint must be designed to work with bamboo's hollow, cylindrical, tapered geometry. In this lesson you will learn the four essential joint types used in Philippine bamboo building: fish-mouth joints, lashed joints, through-bolt connections, and steel ring connectors.",
+        text_ceb: "Ang joinery mao ang punto kung asa molampos o mapakyas ang konstruksyon sa kawayan. Lahi sa kahoy, dili nimo mahimo nga i-lansang lang ang kawayan — mabuak dayon kini. Ang matag joint kinahanglang gidisenyo aron motrabaho sa hollow, cylindrical, ug tapered nga porma sa kawayan. Niini nga leksyon matun-an nimo ang upat ka esensyal nga tipo sa joint nga gigamit sa konstruksyon sa kawayan sa Pilipinas: fish-mouth joints, lashed joints, through-bolt connections, ug steel ring connectors.",
       },
       {
         type: "heading",
@@ -335,6 +343,14 @@ const placeholderLessons: Lesson[] = [
           "Ilhi ang lima ka pinakakomun nga failure modes ug unsaon pagpugong kanila",
           "Mag-design para sa kondisyon sa bagyo sa Pilipinas gamit ang NSCP wind zones",
         ],
+      },
+      {
+        type: "youtube",
+        videoId: "3q2LvtWSaK4",
+        title: "Suggested Video: How Modular Bamboo Construction Works",
+        title_ceb: "Gisugyot nga Video: Giunsa Pagtrabaho ang Modular Bamboo Construction",
+        caption: "Bamboo U explains how modular bamboo construction at the Kul Kul Farm demonstrates load paths and structural connections in a real building project.",
+        caption_ceb: "Gipasabot sa Bamboo U kung giunsa ang modular bamboo construction sa Kul Kul Farm nagpakita sa load paths ug structural connections sa tinuod nga building project.",
       },
       {
         type: "paragraph",
@@ -554,6 +570,14 @@ const placeholderLessons: Lesson[] = [
         ],
       },
       {
+        type: "youtube",
+        videoId: "Dt1qv1O3sxc",
+        title: "Suggested Video: Building a Bamboo Structure in 5 DAYS!",
+        title_ceb: "Gisugyot nga Video: Pagtukod og Istruktura sa Kawayan sa 5 ka ADLAW!",
+        caption: "Bamboo U documents a complete bamboo building raised in just five days, showing roof framing, truss connections, and roofing installation on a real project.",
+        caption_ceb: "Gidokumento sa Bamboo U ang usa ka kompleto nga bilding sa kawayan nga gitukod sa lima lang ka adlaw, nagpakita sa roof framing, truss connections, ug pag-instalar sa atop sa tinuod nga proyekto.",
+      },
+      {
         type: "paragraph",
         text: "The roof is the most complex structural assembly in a bamboo building — and also the most critical for typhoon survival. In this lesson you will learn the framing principles and construction details for the two most common roof forms (gable and hip), proper pitch selection for the Philippines, eave overhang sizing, and how to tie the roof down to resist wind uplift.",
         text_ceb: "Ang atop mao ang pinakacomplex nga structural assembly sa bilding nga kawayan — ug ang pinakakritical usab para sa pagsukol sa bagyo. Niini nga leksyon matun-an nimo ang mga prinsipyo sa framing ug mga detalye sa konstruksyon para sa duha ka pinakakomun nga porma sa atop (gable ug hip), hustong pagpili sa pitch para sa Pilipinas, pagsukat sa eave overhang, ug unsaon pag-tie-down sa atop aron mosukol sa wind uplift.",
@@ -770,17 +794,17 @@ const placeholderLessons: Lesson[] = [
         ],
       },
       {
-        type: "paragraph",
-        text: "This lesson is a complete construction walkthrough — from clearing the site to installing the roof frame. It ties together all the structural concepts, joinery techniques, and load path principles from this module into a practical, step-by-step sequence for building a bamboo post-and-beam frame.",
-        text_ceb: "Kini nga leksyon usa ka kompleto nga walkthrough sa konstruksyon — gikan sa pag-clear sa site ngadto sa pag-install sa frame sa atop. Gihiusa niini ang tanan nga structural concepts, teknik sa joinery, ug mga prinsipyo sa load path gikan niini nga module ngadto sa praktikal, step-by-step nga sunod-sunod para sa pagtukod og bamboo post-and-beam frame.",
-      },
-      {
         type: "youtube",
         videoId: "4TVhGZlZtKg",
         title: "Suggested Video: Base Bahay Innovation Center Virtual Tour",
         title_ceb: "Gisugyot nga Video: Virtual Tour sa Base Bahay Innovation Center",
         caption: "Tour the Base Bahay training center where bamboo frame construction is taught in the Philippines",
         caption_ceb: "Bisitaha ang Base Bahay training center diin gitudloan ang bamboo frame construction sa Pilipinas",
+      },
+      {
+        type: "paragraph",
+        text: "This lesson is a complete construction walkthrough — from clearing the site to installing the roof frame. It ties together all the structural concepts, joinery techniques, and load path principles from this module into a practical, step-by-step sequence for building a bamboo post-and-beam frame.",
+        text_ceb: "Kini nga leksyon usa ka kompleto nga walkthrough sa konstruksyon — gikan sa pag-clear sa site ngadto sa pag-install sa frame sa atop. Gihiusa niini ang tanan nga structural concepts, teknik sa joinery, ug mga prinsipyo sa load path gikan niini nga module ngadto sa praktikal, step-by-step nga sunod-sunod para sa pagtukod og bamboo post-and-beam frame.",
       },
       {
         type: "heading",

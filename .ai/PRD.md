@@ -375,7 +375,8 @@ Create a comprehensive digital design course landing page at `/learn` teaching u
 - [ ] **Testing** — Route navigation (/, /learn), anchor links, cross-page links, browser back/forward, production build validation
 - [ ] **PRD update** — Add Phase 4 to Implementation Phases section (this item)
 - [ ] **Documentation** — Create unhiding instructions in `.ai/notes/` for future public launch
-- [ ] **Fill YouTube video IDs** — Replace TODO_ placeholder video IDs with real YouTube embeds across all 6 modules (Module 5 already complete). One module per pass — see individual plans in `.ai/plans/fill-video-ids-module-{1,2,3,4,6}.md`. **All videos MUST be in English** — verify channel language via `noembed.com` before confirming. Module 2 complete.
+- [x] **Fill YouTube video IDs (Phase 1)** — Replace TODO_ placeholder video IDs with real YouTube embeds. All TODO_ placeholders resolved. Building course: 10 videos across 6 modules. Design course: inherited from shared modules + 1 dedicated. Module 2 complete.
+- [ ] **Enrich YouTube video coverage (Phase 2)** — Many lessons still lack video content (building M5 has zero, M1/M4 have only 1 each). Use the YouTube Data API to fetch the owner's **liked videos** as a curated source of bamboo/hempcrete/ricecrete/natural-building content, then match relevant videos to lessons that currently have no video blocks. See `.ai/plans/enrich-youtube-videos.md` for implementation plan. Rules: English-only, no Shorts, standard YouTube videos only.
 
 **Course Focus**: Digital design for bamboo structures and cast-in-place ricecrete/ecocrete using free tools
 **Target Audience**: General public, DIY enthusiasts, small-scale builders

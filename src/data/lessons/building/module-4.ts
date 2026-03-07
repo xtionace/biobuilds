@@ -26,12 +26,6 @@ const existingLessons: Lesson[] = [
         ],
       },
       {
-        type: "paragraph",
-        text: "Formwork is the temporary mold that holds wet ricecrete in shape while it cures. Good formwork design is the single biggest factor in a successful cast-in-place wall. Watch the video below to see how professional hempcrete builders set up, fill, and strip formwork — the same process applies to ricecrete.",
-        text_ceb:
-          "Ang formwork mao ang temporaryo nga molde nga naggunitan sa basa nga ricecrete samtang nagacure kini. Ang maayo nga disenyo sa formwork mao ang pinakadako nga hinungdan sa malampuson nga cast-in-place wall. Tan-awa ang video sa ubos aron makita kung giunsa sa propesyonal nga hempcrete builders ang pag-setup, pagpuno, ug pagtangtang sa formwork — pareho nga proseso ang magamit sa ricecrete.",
-      },
-      {
         type: "youtube",
         videoId: "RVW8jS8whUE",
         title: "Hempcrete Formwork: Assembly, Packing, and Stripping",
@@ -39,6 +33,12 @@ const existingLessons: Lesson[] = [
         caption: "Hempcrete formwork and wall casting process. The technique is identical for ricecrete walls.",
         caption_ceb:
           "Hempcrete formwork ug wall casting process. Pareho ang teknik para sa ricecrete walls.",
+      },
+      {
+        type: "paragraph",
+        text: "Formwork is the temporary mold that holds wet ricecrete in shape while it cures. Good formwork design is the single biggest factor in a successful cast-in-place wall. Watch the video below to see how professional hempcrete builders set up, fill, and strip formwork — the same process applies to ricecrete.",
+        text_ceb:
+          "Ang formwork mao ang temporaryo nga molde nga naggunitan sa basa nga ricecrete samtang nagacure kini. Ang maayo nga disenyo sa formwork mao ang pinakadako nga hinungdan sa malampuson nga cast-in-place wall. Tan-awa ang video sa ubos aron makita kung giunsa sa propesyonal nga hempcrete builders ang pag-setup, pagpuno, ug pagtangtang sa formwork — pareho nga proseso ang magamit sa ricecrete.",
       },
       {
         type: "heading",
@@ -242,6 +242,14 @@ const placeholderLessons: Lesson[] = [
           "Pagtukod og stiffened panels gamit ang battens ug tie rod system",
           "Pag-apply og release agents ug pagmintinar sa panels para sa 20+ ka pagbalik-gamit",
         ],
+      },
+      {
+        type: "youtube",
+        videoId: "w9tgILK8TH0",
+        title: "Suggested Video: DIY Hempcrete Wall System Tutorial",
+        title_ceb: "Gisugyot nga Video: DIY Hempcrete Wall System Tutorial",
+        caption: "The Off Grid Guru walks through building a complete hempcrete formwork system from scratch — panel construction, bracing, and setup. The same formwork approach works for ricecrete.",
+        caption_ceb: "Gipakita sa The Off Grid Guru ang pagtukod og kompleto nga hempcrete formwork system gikan sa wala — panel construction, bracing, ug setup. Pareho nga formwork approach ang magamit sa ricecrete.",
       },
       {
         type: "paragraph",
@@ -484,6 +492,14 @@ const placeholderLessons: Lesson[] = [
         ],
       },
       {
+        type: "youtube",
+        videoId: "NicHGf1jByc",
+        title: "Suggested Video: No Bricks, No Problem — Building Strong Walls with Hemp and Lime",
+        title_ceb: "Gisugyot nga Video: Walay Brick, Walay Problema — Pagtukod og Lig-on nga Bungbong gamit ang Hemp ug Lime",
+        caption: "The Low Carbon Project shows how hemp-lime walls are reinforced and constructed in a timber frame — demonstrating the same reinforcement principles used in ricecrete walls.",
+        caption_ceb: "Gipakita sa The Low Carbon Project kung giunsa ang hemp-lime walls gi-reinforce ug gitukod sulod sa timber frame — nagpakita sa parehong reinforcement principles nga gigamit sa ricecrete walls.",
+      },
+      {
         type: "paragraph",
         text: "Ricecrete is an infill material — it insulates and encloses, but on its own it has very low tensile strength. In most of your wall, the bamboo frame handles all structural loads and the ricecrete simply fills the space between posts. However, certain locations in the wall need additional reinforcement to prevent cracking, improve connection to the frame, and handle localized stresses. This lesson covers when, where, and how to add reinforcement to your ricecrete walls.",
         text_ceb:
@@ -677,6 +693,14 @@ const placeholderLessons: Lesson[] = [
           "Dumala ang curing conditions sulod sa 4–6 ka semana hangtod full strength",
           "Likayi ang unom ka pinakakomun nga sayop sa casting",
         ],
+      },
+      {
+        type: "youtube",
+        videoId: "cm23l_VLyp4",
+        title: "Suggested Video: Hemp Concrete Walls (R30 + Fireproof) — Matt Risinger",
+        title_ceb: "Gisugyot nga Video: Hemp Concrete Walls (R30 + Fireproof) — Matt Risinger",
+        caption: "Builder Matt Risinger documents a full cast-in-place hempcrete wall construction from formwork setup through mixing, packing, stripping, and finishing — the complete construction sequence.",
+        caption_ceb: "Gidokumento sa builder nga si Matt Risinger ang tibuok cast-in-place hempcrete wall construction gikan sa formwork setup hangtod sa pagsagol, pag-pack, pagtangtang, ug pag-finish — ang kompleto nga construction sequence.",
       },
       {
         type: "paragraph",
