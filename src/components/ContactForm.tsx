@@ -8,7 +8,10 @@ import { CopyTextButton } from "@/components/CopyTextButton"
 import { BASE_URL } from "@/lib/base-url"
 
 const SALES_EMAIL = "sales@biobuildsystems.com"
+const NAME_MAX = 100
+const EMAIL_MAX = 254
 const COMPANY_MAX = 120
+const MESSAGE_MAX = 5000
 const DELIVERY_ERROR =
   "That didn't go through. Please email us directly at sales@biobuildsystems.com."
 
@@ -45,10 +48,12 @@ export function ContactForm() {
     const website = String(data.get("website") ?? "").trim()
 
     const nextErrors: FieldErrors = {}
-    if (!name) nextErrors.name = "Please add your name."
-    if (!/^\S+@\S+\.\S+$/.test(email)) nextErrors.email = "Please enter a valid email."
+    if (!name || name.length > NAME_MAX) nextErrors.name = "Please add your name."
+    if (!/^\S+@\S+\.\S+$/.test(email) || email.length > EMAIL_MAX) {
+      nextErrors.email = "Please enter a valid email."
+    }
     if (company.length > COMPANY_MAX) nextErrors.company = "Company name is too long."
-    if (!message) nextErrors.message = "Please add a message."
+    if (!message || message.length > MESSAGE_MAX) nextErrors.message = "Please add a message."
 
     setErrors(nextErrors)
     if (Object.keys(nextErrors).length > 0) {
@@ -173,6 +178,7 @@ export function ContactForm() {
               id="contact-name"
               name="name"
               autoComplete="name"
+              maxLength={NAME_MAX}
               placeholder="Your name"
               aria-invalid={Boolean(errors.name)}
               className="h-11"
@@ -189,6 +195,7 @@ export function ContactForm() {
               name="email"
               type="email"
               autoComplete="email"
+              maxLength={EMAIL_MAX}
               placeholder="you@email.com"
               aria-invalid={Boolean(errors.email)}
               className="h-11"
@@ -235,6 +242,7 @@ export function ContactForm() {
             id="contact-message"
             name="message"
             rows={5}
+            maxLength={MESSAGE_MAX}
             placeholder="A few sentences is plenty."
             aria-invalid={Boolean(errors.message)}
             disabled={pending}

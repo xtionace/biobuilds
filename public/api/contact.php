@@ -16,6 +16,7 @@ error_reporting(E_ALL);
 
 // Fixed config path — never derived from request input.
 const CONTACT_CONFIG_PATH_SUFFIX = '/biobuilds-contact-config.php';
+const CONTACT_PRIVATE_DIR_SUFFIX = '/biobuilds-contact-private';
 
 /** Easy to see / extend for local tests (override via config 'allowed_origins'). */
 const CONTACT_DEFAULT_ALLOWED_ORIGINS = [
@@ -30,15 +31,40 @@ const CONTACT_COMPANY_MAX = 120;
 const CONTACT_MESSAGE_MAX = 5000;
 const CONTACT_MIN_SUBMIT_MS = 3000;
 const CONTACT_RATE_LIMIT_MAX = 5;
+const CONTACT_RATE_LIMIT_GLOBAL_MAX = 30;
 const CONTACT_RATE_LIMIT_WINDOW_SEC = 3600;
 const CONTACT_CURL_TIMEOUT_SEC = 10;
 const CONTACT_SOURCE = 'biobuildsystems.com/contact';
 
-$logDir = sys_get_temp_dir() . '/biobuilds-contact-logs';
-if (!is_dir($logDir)) {
-    @mkdir($logDir, 0700, true);
+/**
+ * Private state next to the config file: dirname(DOCUMENT_ROOT)/biobuilds-contact-private
+ * (logs + rate-limit files). Never under the web root.
+ */
+function contact_private_base(): string
+{
+    $documentRoot = $_SERVER['DOCUMENT_ROOT'] ?? '';
+    if (!is_string($documentRoot) || $documentRoot === '') {
+        return '';
+    }
+    return dirname($documentRoot) . CONTACT_PRIVATE_DIR_SUFFIX;
 }
-ini_set('error_log', $logDir . '/php-errors.log');
+
+function contact_ensure_dir(string $path): bool
+{
+    if ($path === '') {
+        return false;
+    }
+    if (is_dir($path)) {
+        return true;
+    }
+    return @mkdir($path, 0700, true) || is_dir($path);
+}
+
+$privateBase = contact_private_base();
+$logDir = $privateBase !== '' ? ($privateBase . '/logs') : '';
+if ($logDir !== '' && contact_ensure_dir($logDir)) {
+    ini_set('error_log', $logDir . '/php-errors.log');
+}
 
 header('Content-Type: application/json; charset=utf-8');
 header('X-Content-Type-Options: nosniff');
@@ -52,19 +78,9 @@ function contact_json(int $status, array $body): void
     exit;
 }
 
+/** REMOTE_ADDR only — never trust X-Forwarded-For / X-Real-IP (spoofable). */
 function contact_client_ip(): string
 {
-    $forwarded = $_SERVER['HTTP_X_FORWARDED_FOR'] ?? '';
-    if (is_string($forwarded) && $forwarded !== '') {
-        $first = trim(explode(',', $forwarded)[0]);
-        if ($first !== '') {
-            return $first;
-        }
-    }
-    $real = $_SERVER['HTTP_X_REAL_IP'] ?? '';
-    if (is_string($real) && trim($real) !== '') {
-        return trim($real);
-    }
     $remote = $_SERVER['REMOTE_ADDR'] ?? 'unknown';
     return is_string($remote) && $remote !== '' ? $remote : 'unknown';
 }
@@ -87,6 +103,28 @@ function contact_strip_control_and_crlf(string $value): string
     // Remove CR/LF (header-injection style) and other C0 controls except tab.
     $cleaned = preg_replace('/[\x00-\x08\x0A-\x1F\x7F]/u', '', $value);
     return is_string($cleaned) ? $cleaned : '';
+}
+
+/**
+ * Test-only: getenv('CONTACT_ALLOW_HTTP_WEBHOOK') === '1' permits http:// mock webhooks.
+ * Never read from the config file — production config cannot enable this by accident.
+ */
+function contact_allow_http_webhook(): bool
+{
+    return getenv('CONTACT_ALLOW_HTTP_WEBHOOK') === '1';
+}
+
+function contact_webhook_url_allowed(string $url): bool
+{
+    $scheme = parse_url($url, PHP_URL_SCHEME);
+    if (!is_string($scheme)) {
+        return false;
+    }
+    $scheme = strtolower($scheme);
+    if ($scheme === 'https') {
+        return true;
+    }
+    return $scheme === 'http' && contact_allow_http_webhook();
 }
 
 function contact_load_config(): array
@@ -169,19 +207,39 @@ function contact_origin_allowed(array $allowedOrigins): bool
     return in_array($refOrigin, $allowedOrigins, true);
 }
 
+/**
+ * File-based rate limit with flock. Tracks per-IP and a global bucket.
+ */
 function contact_rate_limit_ok(string $ip): bool
 {
-    $base = sys_get_temp_dir() . '/biobuilds-contact-ratelimit';
-    if (!is_dir($base)) {
-        @mkdir($base, 0700, true);
+    $base = contact_private_base();
+    if ($base === '') {
+        return false;
     }
-    $file = $base . '/ip-' . hash('sha256', $ip) . '.json';
+    $dir = $base . '/ratelimit';
+    if (!contact_ensure_dir($dir)) {
+        return false;
+    }
+
     $now = time();
     $windowStart = $now - CONTACT_RATE_LIMIT_WINDOW_SEC;
 
+    $ipFile = $dir . '/ip-' . hash('sha256', $ip) . '.json';
+    $globalFile = $dir . '/global.json';
+
+    if (!contact_rate_bucket_ok($ipFile, $windowStart, $now, CONTACT_RATE_LIMIT_MAX)) {
+        return false;
+    }
+    if (!contact_rate_bucket_ok($globalFile, $windowStart, $now, CONTACT_RATE_LIMIT_GLOBAL_MAX)) {
+        return false;
+    }
+    return true;
+}
+
+function contact_rate_bucket_ok(string $file, int $windowStart, int $now, int $max): bool
+{
     $fh = @fopen($file, 'c+');
     if ($fh === false) {
-        // Fail closed if we cannot persist rate-limit state.
         return false;
     }
 
@@ -205,7 +263,7 @@ function contact_rate_limit_ok(string $ip): bool
             }
         }
 
-        if (count($hits) >= CONTACT_RATE_LIMIT_MAX) {
+        if (count($hits) >= $max) {
             rewind($fh);
             ftruncate($fh, 0);
             fwrite($fh, json_encode($hits, JSON_UNESCAPED_SLASHES));
@@ -316,7 +374,12 @@ if (!contact_rate_limit_ok($ip)) {
 if ($config['url'] === '' || $config['key'] === '') {
     // Fail closed — never log the key.
     error_log('[contact] webhook config missing (url or key unset)');
-    contact_json(503, ['ok' => false, 'error' => 'Delivery unavailable.']);
+    contact_json(503, ['ok' => false, 'error' => 'not configured']);
+}
+
+if (!contact_webhook_url_allowed($config['url'])) {
+    error_log('[contact] webhook URL rejected (https required unless CONTACT_ALLOW_HTTP_WEBHOOK=1)');
+    contact_json(503, ['ok' => false, 'error' => 'not configured']);
 }
 
 $receivedAt = gmdate('c');
@@ -339,6 +402,11 @@ if ($ch === false) {
     contact_json(502, ['ok' => false, 'error' => 'Delivery failed.']);
 }
 
+$curlProtocols = CURLPROTO_HTTPS;
+if (contact_allow_http_webhook()) {
+    $curlProtocols = CURLPROTO_HTTPS | CURLPROTO_HTTP;
+}
+
 curl_setopt_array($ch, [
     CURLOPT_POST => true,
     CURLOPT_HTTPHEADER => [
@@ -352,7 +420,7 @@ curl_setopt_array($ch, [
     CURLOPT_SSL_VERIFYPEER => true,
     CURLOPT_SSL_VERIFYHOST => 2,
     CURLOPT_FOLLOWLOCATION => false,
-    CURLOPT_PROTOCOLS => CURLPROTO_HTTPS | CURLPROTO_HTTP,
+    CURLOPT_PROTOCOLS => $curlProtocols,
     CURLOPT_REDIR_PROTOCOLS => 0,
 ]);
 

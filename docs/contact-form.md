@@ -7,9 +7,13 @@ Production is a static Vite build on DreamHost (Apache + PHP). The React form po
 | Item | Value |
 |------|--------|
 | Path | `dirname($_SERVER['DOCUMENT_ROOT']) . '/biobuilds-contact-config.php'` |
-| Typical absolute path | `/home/xtionace/biobuilds-contact-config.php` (when the site root is `/home/xtionace/biobuildsystems.com`) |
+| Example | If `DOCUMENT_ROOT` is `/home/<account>/biobuildsystems.com`, the file is `/home/<account>/biobuilds-contact-config.php` |
 | Permissions | `chmod 640` or `600`; owned by the site user; **not** world-readable |
 | Must not live under | the web root / `public/` / anything Apache serves |
+
+Private runtime state (rate-limit + PHP error logs) lives beside the config, outside the web root:
+
+`dirname(DOCUMENT_ROOT) . '/biobuilds-contact-private/'` (created `0700` on first use)
 
 Copy from [`deploy/contact-config.example.php`](../deploy/contact-config.example.php) and replace the placeholders:
 
@@ -23,6 +27,8 @@ return [
 ];
 ```
 
+The webhook URL **must** be `https://`. Plain `http://` is refused with **503** (`not configured`) unless the process env `CONTACT_ALLOW_HTTP_WEBHOOK=1` is set (local `php -S` tests only — never read from the config file).
+
 ### Environment fallbacks
 
 If a key is missing from the PHP file, the endpoint reads:
@@ -30,7 +36,7 @@ If a key is missing from the PHP file, the endpoint reads:
 - `CONTACT_WEBHOOK_URL`
 - `CONTACT_WEBHOOK_KEY`
 
-If either URL or key is still empty after file + env → **503** fail-closed.
+If either URL or key is still empty after file + env → **503** fail-closed (`not configured`).
 
 ## Webhook forward shape
 
