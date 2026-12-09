@@ -1,0 +1,77 @@
+# Dev-only automerge.
+# Squash-merges a pull request into `dev` when BOTH are true:
+#   1. the PR's base branch is exactly `dev`, and
+#   2. the `approved` label is currently on the PR and was applied by xtionace.
+# It never acts on PRs targeting master or any other branch.
+#
+# Uses pull_request_target so the workflow definition always comes from the base
+# branch. It never checks out or runs PR code.
+name: Dev automerge
+
+on:
+  pull_request_target:
+    types: [labeled, synchronize, reopened]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: dev-automerge-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  automerge:
+    if: github.event.pull_request.base.ref == 'dev'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      PR: ${{ github.event.pull_request.number }}
+    steps:
+      - name: Check base branch and approved label
+        id: check
+        run: |
+          set -euo pipefail
+          pr_json=$(gh api "repos/$REPO/pulls/$PR")
+          base=$(jq -r '.base.ref' <<<"$pr_json")
+          state=$(jq -r '.state' <<<"$pr_json")
+          head_sha=$(jq -r '.head.sha' <<<"$pr_json")
+          has_label=$(jq -r '[.labels[].name] | index("approved") != null' <<<"$pr_json")
+          echo "PR #$PR base=$base state=$state approved_label=$has_label"
+
+          if [ "$base" != "dev" ] || [ "$state" != "open" ] || [ "$has_label" != "true" ]; then
+            echo "Not eligible (needs open PR with base 'dev' and label 'approved'). Skipping."
+            echo "eligible=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          # Who most recently applied the `approved` label?
+          labeler=$(gh api --paginate "repos/$REPO/issues/$PR/events" \
+            --jq '[.[] | select(.event == "labeled" and .label.name == "approved")] | last | .actor.login // ""')
+          echo "approved label last applied by: ${labeler:-<unknown>}"
+          if [ "$labeler" != "xtionace" ]; then
+            echo "Label was not applied by xtionace. Skipping."
+            echo "eligible=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          echo "head_sha=$head_sha" >> "$GITHUB_OUTPUT"
+          echo "eligible=true" >> "$GITHUB_OUTPUT"
+
+      - name: Squash-merge into dev
+        id: merge
+        if: steps.check.outputs.eligible == 'true'
+        run: |
+          set -euo pipefail
+          # --match-head-commit guards against the head changing between check and merge.
+          gh pr merge "$PR" --repo "$REPO" --squash --match-head-commit "${{ steps.check.outputs.head_sha }}"
+          echo "merged=true" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger Pages preview for dev
+        if: steps.merge.outputs.merged == 'true'
+        run: |
+          set -euo pipefail
+          # Merges made with GITHUB_TOKEN do not trigger `push` workflows, so dispatch explicitly.
+          gh workflow run pages-preview.yml --repo "$REPO" --ref dev
