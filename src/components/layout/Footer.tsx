@@ -1,7 +1,10 @@
 import { Link } from "react-router-dom"
 import { MapPin, Phone, Mail } from "lucide-react"
 import { Logo } from "@/components/Logo"
+import { CopyTextButton } from "@/components/CopyTextButton"
 import { withBase } from "@/lib/base-url"
+
+const SALES_EMAIL = "sales@biobuildsystems.com"
 
 const routeLinks = [
   { label: "Home", to: "/" },
@@ -92,18 +95,23 @@ export function Footer() {
                   +1 (701) 581-7578
                 </a>
               </li>
-              <li className="flex items-center gap-2">
+              <li className="flex flex-wrap items-center gap-2">
                 <Mail className="size-4 shrink-0" />
                 <a
-                  href="mailto:sales@biobuildsystems.com"
+                  href={withBase("/#contact")}
                   className="rounded-sm py-2 transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
                 >
-                  sales@biobuildsystems.com
+                  {SALES_EMAIL}
                 </a>
+                <CopyTextButton
+                  text={SALES_EMAIL}
+                  variant="ghost"
+                  className="h-7 text-footer-muted hover:text-footer-foreground"
+                />
               </li>
               <li className="flex items-center gap-2">
                 <MapPin className="size-4 shrink-0" />
-                <span>San Carlos City, Negros Occidental</span>
+                <span>San Carlos City, Negros Occidental, Philippines</span>
               </li>
             </ul>
             {/* Social links — hidden until real URLs are provided

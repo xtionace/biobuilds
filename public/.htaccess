@@ -1,3 +1,22 @@
+# Deny indexing and sensitive file patterns
+Options -Indexes
+
+<FilesMatch "(?i)^(\.env.*|\.git.*|.*\.(env|ini|log)|config.*\.php|.*\.example\.php)$">
+  Require all denied
+</FilesMatch>
+
+# Force HTTPS + HSTS (no www↔apex redirect — keep DreamHost SSL/www panel settings)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+</IfModule>
+
 # Gzip Compression
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css
@@ -17,7 +36,7 @@
   ExpiresByType font/woff2 "access plus 1 year"
 </IfModule>
 
-# SPA Routing (React Router)
+# SPA Routing (React Router) — real files like api/contact.php still served
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
