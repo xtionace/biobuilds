@@ -65,9 +65,12 @@ function Layout() {
   )
 }
 
+// Vite BASE_URL ends with "/"; BrowserRouter basename must not.
+const routerBasename = import.meta.env.BASE_URL.replace(/\/$/, "") || "/"
+
 export function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={routerBasename}>
       <ScrollToTop />
       <Routes>
         <Route element={<Layout />}>

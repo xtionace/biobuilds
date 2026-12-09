@@ -6,12 +6,14 @@ const routeLinks = [
   { label: "Home", to: "/" },
 ] as const
 
+const pagesBase = import.meta.env.BASE_URL.replace(/\/$/, "") || ""
+
 const hashLinks = [
-  { label: "Benefits", href: "/#benefits" },
-  { label: "Product", href: "/#product" },
-  { label: "Why Rice Husks", href: "/#why-rice" },
-  { label: "About", href: "/#about" },
-  { label: "Contact", href: "/#contact" },
+  { label: "Benefits", href: `${pagesBase}/#benefits` },
+  { label: "Product", href: `${pagesBase}/#product` },
+  { label: "Why Rice Husks", href: `${pagesBase}/#why-rice` },
+  { label: "About", href: `${pagesBase}/#about` },
+  { label: "Contact", href: `${pagesBase}/#contact` },
 ] as const
 
 const courseLinks = [
