@@ -286,7 +286,6 @@ export const module6Lessons: Lesson[] = [
         type: "list",
         items: [
           "Email: sales@biobuildsystems.com — for pricing, availability, and project consultations",
-          "Phone: (701) 581-7578",
           "BioBuilds supplies eco blocks and can advise on ricecrete mix ratios for the Philippine climate",
           "Share your project with us — we feature student projects on our website and social media",
         ],
