@@ -10,6 +10,8 @@
 // ─── Photos (WebP, max 1920px wide) ────────────────────────────────────────
 // Imported via Vite — produces hashed URLs for cache-busting.
 
+import { withBase } from "@/lib/base-url";
+
 export { default as photo01 } from "@/assets/images/photo-01.webp";
 export { default as photo04 } from "@/assets/images/photo-04.webp";
 export { default as photo17 } from "@/assets/images/photo-17.webp";
@@ -31,9 +33,9 @@ export { default as clip11Poster } from "@/assets/images/clip-11-poster.webp";
 //   <VideoCard src="/videos/fire-test-demo.mp4" poster={fireTestPoster} />
 //
 export const videos = {
-  heroFireTest: "/videos/hero-fire-test.mp4",
-  fireTestDemo: "/videos/fire-test-demo.mp4",
-  clip08: "/videos/clip-08.mp4",
-  clip10: "/videos/clip-10.mp4",
-  clip11: "/videos/clip-11.mp4",
+  heroFireTest: withBase("/videos/hero-fire-test.mp4"),
+  fireTestDemo: withBase("/videos/fire-test-demo.mp4"),
+  clip08: withBase("/videos/clip-08.mp4"),
+  clip10: withBase("/videos/clip-10.mp4"),
+  clip11: withBase("/videos/clip-11.mp4"),
 } as const;

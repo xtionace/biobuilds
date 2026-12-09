@@ -3,6 +3,7 @@ import { Info, AlertTriangle, Video, BookOpen, Lightbulb, Bookmark, FileText } f
 import { cn } from "@/lib/utils"
 import type { LessonContent, CourseLanguage } from "@/types/course"
 import { LanguageContext } from "@/lib/language-context"
+import { withBase } from "@/lib/base-url"
 import { t } from "@/data/i18n"
 import { getText, getItems, makeHeadingId } from "@/lib/lesson-utils"
 
@@ -106,7 +107,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
           </div>
           {block.src && (
             <img
-              src={block.src}
+              src={withBase(block.src)}
               alt={warningAlt ?? "Warning illustration"}
               loading="lazy"
               decoding="async"
@@ -129,7 +130,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
           <div className="pb-6">
             <p className="text-sm leading-7">{getText(block, "text", lang)}</p>
             {block.src && (
-              <img src={block.src} alt={getText(block, "alt", lang) ?? "Step illustration"} loading="lazy" decoding="async" className="mt-3 w-full rounded-lg border" />
+              <img src={withBase(block.src)} alt={getText(block, "alt", lang) ?? "Step illustration"} loading="lazy" decoding="async" className="mt-3 w-full rounded-lg border" />
             )}
           </div>
         </div>
@@ -181,7 +182,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
         return (
           <figure className={cn("my-4 w-full sm:w-auto", sizeClass, floatClass)}>
             <img
-              src={block.src}
+              src={withBase(block.src)}
               alt={alt ?? "Lesson illustration"}
               loading="lazy"
               decoding="async"
@@ -199,7 +200,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
       return (
         <figure className="my-8">
           <img
-            src={block.src}
+            src={withBase(block.src)}
             alt={alt ?? "Lesson illustration"}
             loading="lazy"
             decoding="async"
@@ -261,7 +262,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
                 <div className="pb-8 last:pb-0">
                   <p className="text-sm leading-7">{stepText}</p>
                   {step.image && (
-                    <img src={step.image} alt={`Step ${i + 1} illustration`} loading="lazy" decoding="async" className="mt-3 max-w-sm rounded-lg border" />
+                    <img src={withBase(step.image)} alt={`Step ${i + 1} illustration`} loading="lazy" decoding="async" className="mt-3 max-w-sm rounded-lg border" />
                   )}
                 </div>
               </div>

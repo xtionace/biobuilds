@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate, Outlet, useLocation } from "rea
 import { Header } from "@/components/layout/Header"
 import { Footer } from "@/components/layout/Footer"
 import { ScrollToTop } from "@/components/ScrollToTop"
+import { routerBasename } from "@/lib/base-url"
 import { ScrollToTopButton } from "@/components/ui/scroll-to-top"
 import { HomePage } from "@/pages/HomePage"
 
@@ -67,7 +68,7 @@ function Layout() {
 
 export function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={routerBasename}>
       <ScrollToTop />
       <Routes>
         <Route element={<Layout />}>

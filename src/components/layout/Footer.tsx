@@ -1,17 +1,18 @@
 import { Link } from "react-router-dom"
 import { MapPin, Phone, Mail } from "lucide-react"
 import { Logo } from "@/components/Logo"
+import { withBase } from "@/lib/base-url"
 
 const routeLinks = [
   { label: "Home", to: "/" },
 ] as const
 
 const hashLinks = [
-  { label: "Benefits", href: "/#benefits" },
-  { label: "Product", href: "/#product" },
-  { label: "Why Rice Husks", href: "/#why-rice" },
-  { label: "About", href: "/#about" },
-  { label: "Contact", href: "/#contact" },
+  { label: "Benefits", href: withBase("/#benefits") },
+  { label: "Product", href: withBase("/#product") },
+  { label: "Why Rice Husks", href: withBase("/#why-rice") },
+  { label: "About", href: withBase("/#about") },
+  { label: "Contact", href: withBase("/#contact") },
 ] as const
 
 const courseLinks = [

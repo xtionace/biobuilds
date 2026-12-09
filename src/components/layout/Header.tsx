@@ -7,6 +7,7 @@ import { ThemeToggle } from "@/components/ThemeToggle"
 import { suppressScrollReset } from "@/components/ScrollToTop"
 import { useActiveSection } from "@/hooks/useActiveSection"
 import { cn } from "@/lib/utils"
+import { withBase } from "@/lib/base-url"
 import {
   Sheet,
   SheetClose,
@@ -101,7 +102,7 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 md:px-8">
         {/* Logo */}
         <a
-          href="/"
+          href={withBase("/")}
           aria-label="BioBuilds — Go to homepage"
           onClick={(e) => {
             e.preventDefault()
