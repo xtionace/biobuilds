@@ -1,4 +1,4 @@
-import { useContext } from "react"
+import { useContext, type ReactNode } from "react"
 import { Info, AlertTriangle, Video, BookOpen, Lightbulb, Bookmark, FileText } from "lucide-react"
 import { cn } from "@/lib/utils"
 import type { LessonContent, CourseLanguage } from "@/types/course"
@@ -9,6 +9,54 @@ import { getText, getItems, makeHeadingId } from "@/lib/lesson-utils"
 function useLanguage(): CourseLanguage {
   const ctx = useContext(LanguageContext)
   return ctx?.language ?? "en"
+}
+
+/** Matches Contact / button-link styling for inline mailto / tel links. */
+const contactLinkClassName =
+  "rounded-sm text-primary underline-offset-4 transition-colors hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+
+const CONTACT_LINK_PATTERN =
+  /(sales@biobuildsystems\.com)|\(701\)\s*581-7578/g
+
+/** Turn known email/phone plain text into tappable links; visible text unchanged. */
+function linkifyContacts(text: string | undefined): ReactNode {
+  if (!text) return text
+
+  const parts: ReactNode[] = []
+  let lastIndex = 0
+  let key = 0
+
+  for (const match of text.matchAll(CONTACT_LINK_PATTERN)) {
+    const index = match.index ?? 0
+    if (index > lastIndex) {
+      parts.push(text.slice(lastIndex, index))
+    }
+
+    const matched = match[0]
+    if (match[1]) {
+      parts.push(
+        <a
+          key={key++}
+          href="mailto:sales@biobuildsystems.com"
+          className={contactLinkClassName}
+        >
+          {matched}
+        </a>
+      )
+    } else {
+      parts.push(
+        <a key={key++} href="tel:+17015817578" className={contactLinkClassName}>
+          {matched}
+        </a>
+      )
+    }
+
+    lastIndex = index + matched.length
+  }
+
+  if (lastIndex === 0) return text
+  if (lastIndex < text.length) parts.push(text.slice(lastIndex))
+  return parts
 }
 
 interface LessonRendererProps {
@@ -51,7 +99,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
   switch (block.type) {
     case "paragraph":
       return (
-        <p className="mb-5 text-base leading-7 text-foreground">{getText(block, "text", lang)}</p>
+        <p className="mb-5 text-base leading-7 text-foreground">{linkifyContacts(getText(block, "text", lang))}</p>
       )
 
     case "heading": {
@@ -82,7 +130,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
         <ul className="mb-5 ml-6 list-disc space-y-2">
           {getItems(block, lang)?.map((item, i) => (
             <li key={i} className="text-base leading-7">
-              {item}
+              {linkifyContacts(item)}
             </li>
           ))}
         </ul>
@@ -92,7 +140,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
       return (
         <div className="my-6 flex gap-3 rounded-lg border border-info-border bg-info-bg p-4">
           <Info className="mt-0.5 size-5 shrink-0 text-info-icon" />
-          <p className="text-sm leading-6 text-info-text">{getText(block, "text", lang)}</p>
+          <p className="text-sm leading-6 text-info-text">{linkifyContacts(getText(block, "text", lang))}</p>
         </div>
       )
 
@@ -102,7 +150,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
         <div className="my-6 rounded-lg border border-warning-border bg-warning-bg p-4">
           <div className="flex gap-3">
             <AlertTriangle className="mt-0.5 size-5 shrink-0 text-warning-icon" />
-            <p className="text-sm leading-6 text-warning-text">{getText(block, "text", lang)}</p>
+            <p className="text-sm leading-6 text-warning-text">{linkifyContacts(getText(block, "text", lang))}</p>
           </div>
           {block.src && (
             <img
@@ -127,7 +175,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
             <div className="w-0.5 flex-1 bg-border" />
           </div>
           <div className="pb-6">
-            <p className="text-sm leading-7">{getText(block, "text", lang)}</p>
+            <p className="text-sm leading-7">{linkifyContacts(getText(block, "text", lang))}</p>
             {block.src && (
               <img src={block.src} alt={getText(block, "alt", lang) ?? "Step illustration"} loading="lazy" decoding="async" className="mt-3 w-full rounded-lg border" />
             )}
@@ -232,11 +280,11 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
             <CalloutIcon className={cn("size-5", s.iconColor)} />
             {calloutTitle && <h4 className={cn("text-sm font-bold", s.titleColor)}>{calloutTitle}</h4>}
           </div>
-          {calloutText && <p className={cn("text-sm leading-6", s.textColor)}>{calloutText}</p>}
+          {calloutText && <p className={cn("text-sm leading-6", s.textColor)}>{linkifyContacts(calloutText)}</p>}
           {block.items && (
             <ul className="mt-2 ml-6 list-disc space-y-1">
               {getItems(block, lang)?.map((item, i) => (
-                <li key={i} className={cn("text-sm leading-6", s.textColor)}>{item}</li>
+                <li key={i} className={cn("text-sm leading-6", s.textColor)}>{linkifyContacts(item)}</li>
               ))}
             </ul>
           )}
@@ -259,7 +307,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
                   {i < stepsData.length - 1 && <div className="w-0.5 flex-1 bg-border" />}
                 </div>
                 <div className="pb-8 last:pb-0">
-                  <p className="text-sm leading-7">{stepText}</p>
+                  <p className="text-sm leading-7">{linkifyContacts(stepText)}</p>
                   {step.image && (
                     <img src={step.image} alt={`Step ${i + 1} illustration`} loading="lazy" decoding="async" className="mt-3 max-w-sm rounded-lg border" />
                   )}
@@ -286,7 +334,7 @@ function ContentBlock({ block, blockIndex, stepNumber, headingIndex }: { block: 
                 key={i}
                 className="text-sm leading-6 text-overview-text"
               >
-                {item}
+                {linkifyContacts(item)}
               </li>
             ))}
           </ul>

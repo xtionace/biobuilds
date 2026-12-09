@@ -102,7 +102,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <MapPin className="size-4 shrink-0" />
-                <span>San Carlos City, Negros Occidental</span>
+                <span>San Carlos City, Negros Occidental, Philippines</span>
               </li>
             </ul>
             {/* Social links — hidden until real URLs are provided
