@@ -54,10 +54,14 @@ function contact_ensure_dir(string $path): bool
     if ($path === '') {
         return false;
     }
-    if (is_dir($path)) {
-        return true;
+    if (!is_dir($path)) {
+        if (!@mkdir($path, 0700, true) && !is_dir($path)) {
+            return false;
+        }
     }
-    return @mkdir($path, 0700, true) || is_dir($path);
+    // Always tighten mode on existing dirs too (e.g. pre-created 0755).
+    @chmod($path, 0700);
+    return is_dir($path) && is_writable($path);
 }
 
 $privateBase = contact_private_base();
@@ -208,46 +212,40 @@ function contact_origin_allowed(array $allowedOrigins): bool
 }
 
 /**
- * File-based rate limit with flock. Tracks per-IP and a global bucket.
+ * Ensure the private ratelimit directory exists and is writable.
+ * @return string|null Absolute ratelimit dir, or null if unavailable.
  */
-function contact_rate_limit_ok(string $ip): bool
+function contact_ratelimit_dir(): ?string
 {
     $base = contact_private_base();
     if ($base === '') {
-        return false;
+        return null;
     }
     $dir = $base . '/ratelimit';
-    if (!contact_ensure_dir($dir)) {
-        return false;
+    if (!contact_ensure_dir($base) || !contact_ensure_dir($dir)) {
+        return null;
     }
-
-    $now = time();
-    $windowStart = $now - CONTACT_RATE_LIMIT_WINDOW_SEC;
-
-    $ipFile = $dir . '/ip-' . hash('sha256', $ip) . '.json';
-    $globalFile = $dir . '/global.json';
-
-    if (!contact_rate_bucket_ok($ipFile, $windowStart, $now, CONTACT_RATE_LIMIT_MAX)) {
-        return false;
-    }
-    if (!contact_rate_bucket_ok($globalFile, $windowStart, $now, CONTACT_RATE_LIMIT_GLOBAL_MAX)) {
-        return false;
-    }
-    return true;
+    return $dir;
 }
 
-function contact_rate_bucket_ok(string $file, int $windowStart, int $now, int $max): bool
+/**
+ * Consume one slot in a rate-limit bucket file.
+ * @return 'ok'|'limited'|'unavailable'
+ */
+function contact_rate_bucket_consume(string $file, int $max): string
 {
     $fh = @fopen($file, 'c+');
     if ($fh === false) {
-        return false;
+        return 'unavailable';
     }
 
     try {
         if (!flock($fh, LOCK_EX)) {
-            return false;
+            return 'unavailable';
         }
 
+        $now = time();
+        $windowStart = $now - CONTACT_RATE_LIMIT_WINDOW_SEC;
         $raw = stream_get_contents($fh);
         $hits = [];
         if (is_string($raw) && $raw !== '') {
@@ -269,7 +267,7 @@ function contact_rate_bucket_ok(string $file, int $windowStart, int $now, int $m
             fwrite($fh, json_encode($hits, JSON_UNESCAPED_SLASHES));
             fflush($fh);
             flock($fh, LOCK_UN);
-            return false;
+            return 'limited';
         }
 
         $hits[] = $now;
@@ -278,10 +276,48 @@ function contact_rate_bucket_ok(string $file, int $windowStart, int $now, int $m
         fwrite($fh, json_encode($hits, JSON_UNESCAPED_SLASHES));
         fflush($fh);
         flock($fh, LOCK_UN);
-        return true;
+        return 'ok';
     } finally {
         fclose($fh);
     }
+}
+
+/** Per-IP limit (early, after field validation). @return 'ok'|'limited'|'unavailable' */
+function contact_rate_limit_ip(string $ip): string
+{
+    $dir = contact_ratelimit_dir();
+    if ($dir === null) {
+        return 'unavailable';
+    }
+    return contact_rate_bucket_consume(
+        $dir . '/ip-' . hash('sha256', $ip) . '.json',
+        CONTACT_RATE_LIMIT_MAX
+    );
+}
+
+/**
+ * Global cap — only call AFTER validation + config/URL checks pass
+ * (so bad origin / non-https / missing config cannot exhaust it).
+ * @return 'ok'|'limited'|'unavailable'
+ */
+function contact_rate_limit_global(): string
+{
+    $dir = contact_ratelimit_dir();
+    if ($dir === null) {
+        return 'unavailable';
+    }
+    return contact_rate_bucket_consume($dir . '/global.json', CONTACT_RATE_LIMIT_GLOBAL_MAX);
+}
+
+function contact_rate_limit_respond(string $result): void
+{
+    if ($result === 'ok') {
+        return;
+    }
+    if ($result === 'unavailable') {
+        contact_json(503, ['ok' => false, 'error' => 'not configured']);
+    }
+    contact_json(429, ['ok' => false, 'error' => 'Too many messages. Please try again later.']);
 }
 
 // --- Method ---
@@ -367,9 +403,7 @@ if (($nowMs - (int) $startedAt) < CONTACT_MIN_SUBMIT_MS) {
 }
 
 $ip = contact_client_ip();
-if (!contact_rate_limit_ok($ip)) {
-    contact_json(429, ['ok' => false, 'error' => 'Too many messages. Please try again later.']);
-}
+contact_rate_limit_respond(contact_rate_limit_ip($ip));
 
 if ($config['url'] === '' || $config['key'] === '') {
     // Fail closed — never log the key.
@@ -381,6 +415,9 @@ if (!contact_webhook_url_allowed($config['url'])) {
     error_log('[contact] webhook URL rejected (https required unless CONTACT_ALLOW_HTTP_WEBHOOK=1)');
     contact_json(503, ['ok' => false, 'error' => 'not configured']);
 }
+
+// Global cap only after validation + config/URL pass (not on bad origin / https / config).
+contact_rate_limit_respond(contact_rate_limit_global());
 
 $receivedAt = gmdate('c');
 $payload = [

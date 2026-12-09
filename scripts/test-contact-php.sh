@@ -233,6 +233,93 @@ clear_state
 run_case "http webhook URL refused -> 503" 503 "$STRICT_BASE" -X POST "${common_headers[@]}" \
   --data "$(valid_json "Strict User" "strict@example.com")"
 
+# 14) Invalid / bad-origin / non-https / missing-config must NOT consume global bucket
+write_config "http://127.0.0.1:$MOCK_OK_PORT/"
+clear_state
+mkdir -p "$STATE_DIR/ratelimit"
+# Seed global at cap so a mistaken consume would block a later valid request
+python3 - <<PY
+import json, time, pathlib
+path = pathlib.Path("$STATE_DIR/ratelimit/global.json")
+now = int(time.time())
+path.write_text(json.dumps([now] * 30))
+PY
+global_before=$(cat "$STATE_DIR/ratelimit/global.json")
+
+# bad origin
+curl -sS -o /dev/null -X POST \
+  -H "Content-Type: application/json" \
+  -H "Origin: https://evil.example" \
+  -H "X-Forwarded-Proto: https" \
+  --data "$(valid_json "NoGlobal1" "ng1@example.com")" "$BASE" >/dev/null || true
+# non-https
+curl -sS -o /dev/null -X POST \
+  -H "Content-Type: application/json" \
+  -H "Origin: $ORIGIN" \
+  --data "$(valid_json "NoGlobal2" "ng2@example.com")" "$BASE" >/dev/null || true
+# invalid email (fails field validation)
+curl -sS -o /dev/null -X POST "${common_headers[@]}" \
+  --data '{"name":"X","email":"bad","company":"","message":"Hi","website":"","startedAt":'"$STARTED"'}' \
+  "$BASE" >/dev/null || true
+# missing config
+rm -f "$PARENT/biobuilds-contact-config.php"
+curl -sS -o /dev/null -X POST "${common_headers[@]}" \
+  --data "$(valid_json "NoGlobal3" "ng3@example.com")" "$BASE" >/dev/null || true
+
+global_after=$(cat "$STATE_DIR/ratelimit/global.json")
+{
+  echo "=== global bucket untouched by invalid requests ==="
+  echo "before=$global_before"
+  echo "after=$global_after"
+  echo
+} | tee -a "$LOG"
+if [[ "$global_before" == "$global_after" ]]; then
+  pass=$((pass + 1))
+  echo "global bucket unchanged OK" | tee -a "$LOG"
+else
+  fail=$((fail + 1))
+  echo "FAIL: global bucket changed after invalid requests" | tee -a "$LOG"
+fi
+
+# Restore config; with global still at 30, a fully-valid request should hit global 429
+write_config "http://127.0.0.1:$MOCK_OK_PORT/"
+# Clear per-IP so we isolate global
+rm -f "$STATE_DIR/ratelimit"/ip-*.json
+run_case "global cap after validation -> 429" 429 "$BASE" -X POST "${common_headers[@]}" \
+  --data "$(valid_json "GlobalCap" "gcap@example.com")"
+
+# 15) Unwritable / blocked private state -> 503 (not 429)
+# A file at the ratelimit path blocks mkdir; ensure_dir fails closed.
+write_config "http://127.0.0.1:$MOCK_OK_PORT/"
+clear_state
+mkdir -p "$STATE_DIR"
+touch "$STATE_DIR/ratelimit"
+run_case "unwritable state dir -> 503" 503 "$BASE" -X POST "${common_headers[@]}" \
+  --data "$(valid_json "State User" "state@example.com")"
+clear_state
+
+# 16) Pre-existing 0755 private dir becomes 0700
+write_config "http://127.0.0.1:$MOCK_OK_PORT/"
+clear_state
+mkdir -p "$STATE_DIR" "$STATE_DIR/ratelimit" "$STATE_DIR/logs"
+chmod 0755 "$STATE_DIR" "$STATE_DIR/ratelimit" "$STATE_DIR/logs"
+run_case "0755 private dir request succeeds" 200 "$BASE" -X POST "${common_headers[@]}" \
+  --data "$(valid_json "Chmod User" "chmod@example.com")"
+mode=$(stat -c '%a' "$STATE_DIR" 2>/dev/null || stat -f '%OLp' "$STATE_DIR")
+rl_mode=$(stat -c '%a' "$STATE_DIR/ratelimit" 2>/dev/null || stat -f '%OLp' "$STATE_DIR/ratelimit")
+{
+  echo "=== private dir mode after request ==="
+  echo "STATE_DIR mode=$mode ratelimit mode=$rl_mode"
+  echo
+} | tee -a "$LOG"
+if [[ "$mode" == "700" && "$rl_mode" == "700" ]]; then
+  pass=$((pass + 1))
+  echo "chmod 0700 OK" | tee -a "$LOG"
+else
+  fail=$((fail + 1))
+  echo "FAIL: expected 0700 got state=$mode ratelimit=$rl_mode" | tee -a "$LOG"
+fi
+
 # Ensure secret never appeared in any response body we captured
 if grep -R "test-secret-key-do-not-leak" "$LOG" "$TMP/body.json" 2>/dev/null; then
   echo "FAIL: secret leaked into log/response" | tee -a "$LOG"
