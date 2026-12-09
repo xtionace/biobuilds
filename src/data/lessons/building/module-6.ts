@@ -264,13 +264,11 @@ export const buildingModule6Lessons: Lesson[] = [
         type: "list",
         items: [
           "Email: sales@biobuildsystems.com — for pricing, availability, and project consultations",
-          "Phone: (701) 581-7578",
           "BioBuilds supplies eco blocks and can advise on ricecrete mix ratios for the Philippine climate",
           "Share your project with us — we feature student projects on our website and social media",
         ],
         items_ceb: [
           "Email: sales@biobuildsystems.com — para sa presyo, availability, ug project consultations",
-          "Phone: (701) 581-7578",
           "Ang BioBuilds nagsuplay og eco blocks ug makatambag sa ricecrete mix ratios para sa klima sa Pilipinas",
           "Ipaambit ang imong proyekto namo — gipa-feature namo ang mga proyekto sa studyante sa among website ug social media",
         ],

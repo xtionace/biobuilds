@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin } from "lucide-react"
+import { Mail, MapPin } from "lucide-react"
 import { Section } from "@/components/Section"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
@@ -37,20 +37,6 @@ export function Contact() {
         <AnimatedSection delay={150}>
           <Card>
             <CardContent className="space-y-6 p-6 md:p-8">
-              <a
-                href="tel:+17015817578"
-                className="flex items-center gap-4 rounded-lg p-3 transition-colors hover:bg-primary/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-              >
-                <div className="flex size-11 shrink-0 items-center justify-center rounded-full bg-primary/10">
-                  <Phone className="size-5 text-primary" />
-                </div>
-                <div>
-                  <p className="text-sm font-semibold">Phone</p>
-                  <p className="text-sm text-primary">+1 (701) 581-7578</p>
-                </div>
-              </a>
-
-              <div className="border-t" />
 
               <div className="flex items-center gap-4 rounded-lg p-3">
                 <div className="flex size-11 shrink-0 items-center justify-center rounded-full bg-primary/10">

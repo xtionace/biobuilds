@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import { MapPin, Phone, Mail } from "lucide-react"
+import { MapPin, Mail } from "lucide-react"
 import { Logo } from "@/components/Logo"
 import { CopyTextButton } from "@/components/CopyTextButton"
 import { withBase } from "@/lib/base-url"
@@ -86,15 +86,6 @@ export function Footer() {
               Contact
             </h3>
             <ul className="flex flex-col gap-3 text-sm text-footer-muted">
-              <li className="flex items-center gap-2">
-                <Phone className="size-4 shrink-0" />
-                <a
-                  href="tel:+17015817578"
-                  className="rounded-sm py-2 transition-colors hover:text-footer-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-footer"
-                >
-                  +1 (701) 581-7578
-                </a>
-              </li>
               <li className="flex flex-wrap items-center gap-2">
                 <Mail className="size-4 shrink-0" />
                 <a
