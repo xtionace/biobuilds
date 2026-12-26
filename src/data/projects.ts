@@ -154,49 +154,37 @@ export const dirtyKitchen: Project = {
     "Cast-in-place rice-husk fiber walls formed around a bamboo structural frame, with a bamboo roof.",
   details: [
     "Cast-in-place FiberCrete is mixed and placed on site. The mix is hand-tamped inside reusable formwork, so the wall comes out as one continuous piece around the frame rather than as stacked blocks.",
-    "The bamboo frame goes up first. Site photos show bamboo posts on concrete footings, a poured slab, and bamboo roof framing.",
+    "The bamboo frame goes up first. Site photos show bamboo posts and bamboo roof framing.",
     "Formwork photos show the rice-husk mix being placed between boards around vertical posts. After the forms come off, the wall is finished with breathable lime plaster and lime wash.",
   ],
   facts: [
-    "Bamboo posts and beams standing on a poured slab",
+    "Bamboo posts and roof framing on the build site",
     "Rice-husk mix hand-tamped inside reusable formwork",
     "Bamboo roof framing over the post cluster",
     "Specified finish: breathable lime plaster and lime wash",
   ],
   highlights: [
     {
-      src: kitchen("slab-and-bamboo-posts.webp"),
-      alt: "Concrete slab pour beside bamboo posts on concrete footings",
+      src: kitchen("bamboo-roof-framing.webp"),
+      alt: "Bamboo roof framing radiating from a cluster of bamboo posts",
     },
     {
       src: kitchen("formwork-tamping.webp"),
       alt: "Rice-husk fiber mix being placed inside timber formwork around vertical posts",
     },
     {
-      src: kitchen("bamboo-roof-framing.webp"),
-      alt: "Bamboo roof framing radiating from a cluster of bamboo posts",
+      src: kitchen("wall-form-texture.webp"),
+      alt: "Cast-in-place wall surface showing the texture left by formwork boards",
     },
   ],
   cover: {
     kind: "image",
-    src: kitchen("bamboo-frame-slab.webp"),
-    alt: "Bamboo structural frame standing on a concrete slab with crew working on site",
+    src: kitchen("bamboo-roof-framing.webp"),
+    alt: "Bamboo roof framing radiating from a cluster of bamboo posts",
     caption:
-      "Bamboo frame on a poured slab — the structural skeleton that cast-in-place walls wrap around.",
+      "Bamboo roof framing over the post cluster — the structural skeleton that cast-in-place walls wrap around.",
   },
   gallery: [
-    {
-      kind: "image",
-      src: kitchen("slab-and-bamboo-posts.webp"),
-      alt: "Concrete slab pour beside bamboo posts on concrete footings",
-      caption: "Slab work and bamboo posts set on concrete footings.",
-    },
-    {
-      kind: "image",
-      src: kitchen("bamboo-frame-slab.webp"),
-      alt: "Bamboo frame erected on a concrete slab at a San Carlos City build site",
-      caption: "Bamboo posts and beams in place on the slab.",
-    },
     {
       kind: "image",
       src: kitchen("bamboo-roof-framing.webp"),
@@ -209,6 +197,13 @@ export const dirtyKitchen: Project = {
       alt: "Rice-husk fiber mix being placed inside timber formwork around vertical posts",
       caption:
         "Cast-in-place FiberCrete: rice-husk mix placed and tamped inside reusable formwork around posts.",
+    },
+    {
+      kind: "image",
+      src: kitchen("wall-form-texture.webp"),
+      alt: "Cast-in-place wall surface showing the texture left by formwork boards",
+      caption:
+        "Wall surface after forming, showing the board texture left by the formwork.",
     },
     {
       kind: "video",
@@ -245,10 +240,6 @@ export const carouselImages: { src: string; alt: string }[] = [
     alt: "Finished Circle House with plastered walls and blue roof",
   },
   {
-    src: kitchen("bamboo-frame-slab.webp"),
-    alt: "Bamboo frame on a concrete slab at the Dirty Kitchen site",
-  },
-  {
     src: kitchen("formwork-tamping.webp"),
     alt: "Cast-in-place FiberCrete being tamped in formwork",
   },
@@ -257,11 +248,11 @@ export const carouselImages: { src: string; alt: string }[] = [
     alt: "Bamboo roof framing on the Dirty Kitchen build",
   },
   {
-    src: circle("curved-blocks-row.webp"),
-    alt: "Row of curved hollow FiberCrete blocks",
+    src: kitchen("wall-form-texture.webp"),
+    alt: "Cast-in-place wall surface showing formwork board texture",
   },
   {
-    src: kitchen("slab-and-bamboo-posts.webp"),
-    alt: "Slab pour and bamboo posts on concrete footings",
+    src: circle("curved-blocks-row.webp"),
+    alt: "Row of curved hollow FiberCrete blocks",
   },
 ]
