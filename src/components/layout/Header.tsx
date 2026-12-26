@@ -4,7 +4,7 @@ import { Menu } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Logo } from "@/components/Logo"
 import { ThemeToggle } from "@/components/ThemeToggle"
-import { suppressScrollReset } from "@/components/ScrollToTop"
+import { suppressScrollReset } from "@/lib/scroll-reset"
 import { useActiveSection } from "@/hooks/useActiveSection"
 import { cn } from "@/lib/utils"
 import { withBase } from "@/lib/base-url"
@@ -20,6 +20,7 @@ import {
 
 const navLinks = [
   { label: "Home", href: "/", hash: "" },
+  { label: "Projects", href: "/projects", hash: "" },
   { label: "Benefits", href: "/", hash: "benefits" },
   { label: "Product", href: "/", hash: "product" },
   { label: "Why Rice Husks", href: "/", hash: "why-rice" },
@@ -68,7 +69,7 @@ export function Header() {
 
   // Scroll-spy: track which section is in view on the home page
   const sectionIds = useMemo(
-    () => ["hero", "benefits", "product", "why-rice", "about", "contact"],
+    () => ["hero", "systems", "projects", "film", "media", "benefits", "product", "why-rice", "about", "contact"],
     [],
   )
   const activeSectionId = useActiveSection(sectionIds)
@@ -117,9 +118,37 @@ export function Header() {
         </a>
 
         {/* Desktop Navigation */}
-        <nav aria-label="Main navigation" className="hidden items-center gap-8 lg:flex">
+        <nav aria-label="Main navigation" className="hidden items-center gap-6 lg:flex">
           {navLinks.map((link) => {
-            const isActive = isHome && link.hash === activeHash
+            const isRoute = link.href !== "/"
+            const isActive = isRoute
+              ? location.pathname === link.href
+              : isHome && link.hash === activeHash
+            if (isRoute) {
+              return (
+                <Link
+                  key={link.label}
+                  to={link.href}
+                  className={cn(
+                    "group relative rounded-sm text-sm font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+                    isActive
+                      ? "text-foreground"
+                      : "text-muted-foreground hover:text-foreground",
+                  )}
+                  aria-current={isActive ? "page" : undefined}
+                >
+                  {link.label}
+                  <span
+                    className={cn(
+                      "absolute -bottom-1 left-0 right-0 h-0.5 rounded-full bg-primary transition-all duration-300 ease-in-out motion-reduce:transition-none",
+                      isActive
+                        ? "scale-x-100 opacity-100"
+                        : "scale-x-0 opacity-0 group-hover:scale-x-100 group-hover:opacity-40",
+                    )}
+                  />
+                </Link>
+              )
+            }
             return (
               <a
                 key={link.label}
@@ -185,25 +214,44 @@ export function Header() {
             </SheetHeader>
             <nav aria-label="Main navigation" className="mt-6 flex flex-col gap-1 px-4">
               {navLinks.map((link) => {
-                const isActive = isHome && link.hash === activeHash
+                const isRoute = link.href !== "/"
+                const isActive = isRoute
+                  ? location.pathname === link.href
+                  : isHome && link.hash === activeHash
                 return (
                   <SheetClose asChild key={link.label}>
-                    <a
-                      href={link.hash ? `${link.href}#${link.hash}` : link.href}
-                      className={cn(
-                        "rounded-md px-3 py-2 text-base font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
-                        isActive
-                          ? "bg-accent/50 text-foreground"
-                          : "text-muted-foreground hover:bg-accent/30 hover:text-foreground",
-                      )}
-                      onClick={(e) => {
-                        handleNavClick(e, link.href, link.hash)
-                        setOpen(false)
-                      }}
-                      aria-current={isActive ? "page" : undefined}
-                    >
-                      {link.label}
-                    </a>
+                    {isRoute ? (
+                      <Link
+                        to={link.href}
+                        className={cn(
+                          "rounded-md px-3 py-2 text-base font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+                          isActive
+                            ? "bg-accent/50 text-foreground"
+                            : "text-muted-foreground hover:bg-accent/30 hover:text-foreground",
+                        )}
+                        onClick={() => setOpen(false)}
+                        aria-current={isActive ? "page" : undefined}
+                      >
+                        {link.label}
+                      </Link>
+                    ) : (
+                      <a
+                        href={link.hash ? `${link.href}#${link.hash}` : link.href}
+                        className={cn(
+                          "rounded-md px-3 py-2 text-base font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+                          isActive
+                            ? "bg-accent/50 text-foreground"
+                            : "text-muted-foreground hover:bg-accent/30 hover:text-foreground",
+                        )}
+                        onClick={(e) => {
+                          handleNavClick(e, link.href, link.hash)
+                          setOpen(false)
+                        }}
+                        aria-current={isActive ? "page" : undefined}
+                      >
+                        {link.label}
+                      </a>
+                    )}
                   </SheetClose>
                 )
               })}

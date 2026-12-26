@@ -1,27 +1,31 @@
 import { useEffect } from "react"
 import { useLocation } from "react-router-dom"
-
-/**
- * When set to true, the next pathname-change scroll-to-top is suppressed.
- * Used by hash-based nav links that scroll to a specific section after
- * cross-route navigation (e.g. /learn → /#about).
- */
-let suppressNextScrollReset = false
-
-export function suppressScrollReset() {
-  suppressNextScrollReset = true
-}
+import { consumeScrollResetSuppression } from "@/lib/scroll-reset"
 
 export function ScrollToTop() {
-  const { pathname } = useLocation()
+  const { pathname, hash } = useLocation()
 
   useEffect(() => {
-    if (suppressNextScrollReset) {
-      suppressNextScrollReset = false
+    if (consumeScrollResetSuppression()) {
+      return
+    }
+    if (hash) {
+      const id = hash.replace("#", "")
+      const scrollToHash = (attempts: number) => {
+        const el = document.getElementById(id)
+        if (el) {
+          el.scrollIntoView({ behavior: "smooth" })
+          return
+        }
+        if (attempts > 0) {
+          window.setTimeout(() => scrollToHash(attempts - 1), 50)
+        }
+      }
+      scrollToHash(20)
       return
     }
     window.scrollTo(0, 0)
-  }, [pathname])
+  }, [pathname, hash])
 
   return null
 }

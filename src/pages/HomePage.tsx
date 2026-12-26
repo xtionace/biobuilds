@@ -1,5 +1,9 @@
 import { usePageTitle } from "@/hooks/usePageTitle"
 import { Hero } from "@/sections/Hero"
+import { SystemsStrip } from "@/sections/SystemsStrip"
+import { ProjectsShowcase } from "@/sections/ProjectsShowcase"
+import { FeaturedFilm } from "@/sections/FeaturedFilm"
+import { MediaShowcase } from "@/sections/MediaShowcase"
 import { Benefits } from "@/sections/Benefits"
 import { CourseBanner } from "@/sections/CourseBanner"
 import { Product } from "@/sections/Product"
@@ -13,6 +17,10 @@ export function HomePage() {
   return (
     <>
       <Hero />
+      <SystemsStrip />
+      <ProjectsShowcase />
+      <FeaturedFilm variant="muted" />
+      <MediaShowcase />
       <Benefits />
       <CourseBanner />
       <Product />

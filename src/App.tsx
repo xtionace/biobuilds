@@ -7,6 +7,9 @@ import { routerBasename } from "@/lib/base-url"
 import { ScrollToTopButton } from "@/components/ui/scroll-to-top"
 import { HomePage } from "@/pages/HomePage"
 
+const ProjectsPage = lazy(() =>
+  import("@/pages/ProjectsPage").then((m) => ({ default: m.ProjectsPage })),
+)
 const CourseSelectionPage = lazy(() =>
   import("@/pages/CourseSelectionPage").then((m) => ({
     default: m.CourseSelectionPage,
@@ -73,6 +76,7 @@ export function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<HomePage />} />
+          <Route path="/projects" element={<ProjectsPage />} />
           <Route path="/learn" element={<CourseSelectionPage />} />
           <Route path="/learn/:courseSlug" element={<CoursePage />} />
           <Route

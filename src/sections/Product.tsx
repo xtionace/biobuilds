@@ -17,15 +17,7 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { AnimatedSection } from "@/components/ui/animated-section"
 
-import {
-  clip08Poster,
-  clip09Poster,
-  fireTest2Poster,
-  photo01,
-  photo04,
-  photo17,
-  photoHeic1111,
-} from "@/assets"
+import { carouselImages } from "@/data/projects"
 
 // ─── Types ──────────────────────────────────────────────────────────────────
 
@@ -50,14 +42,14 @@ const manufacturingSteps: ManufacturingStep[] = [
     icon: Wheat,
     title: "Rice Husks",
     description:
-      "Abundant agricultural waste from local rice mills — 4 million tons available annually.",
+      "Agricultural leftover from local rice mills, used here as the fiber in the wall mix.",
   },
   {
     step: 2,
     icon: Droplets,
     title: "Natural Lime Binder",
     description:
-      "Mixed with natural lime and water to create a strong, carbon-absorbing composite.",
+      "Rice-husk fiber mixed with a natural lime binder and water, then formed into blocks or cast walls.",
   },
   {
     step: 3,
@@ -100,15 +92,7 @@ const dryFitAdvantages: DryFitAdvantage[] = [
 export function Product() {
   const scrollRef = useRef<HTMLDivElement>(null)
 
-  const images = [
-    { src: photo01, alt: "BioBuilds eco block construction" },
-    { src: photo04, alt: "Fire resistance test with butane torch" },
-    { src: photo17, alt: "BioBuilds finished structure" },
-    { src: fireTest2Poster, alt: "Fire test demonstration" },
-    { src: clip08Poster, alt: "Block manufacturing process" },
-    { src: clip09Poster, alt: "Eco block production" },
-    { src: photoHeic1111, alt: "Ricecrete block detail" },
-  ]
+  const images = carouselImages
 
   const scroll = useCallback((direction: "left" | "right") => {
     if (!scrollRef.current) return

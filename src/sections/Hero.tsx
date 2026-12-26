@@ -1,5 +1,4 @@
 import { useEffect, useRef } from "react"
-import { Link } from "react-router-dom"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { heroFireTestPoster, videos } from "@/assets"
@@ -85,7 +84,7 @@ export function Hero() {
 
         <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center">
           <Button size="lg" asChild>
-            <Link to="/learn">Courses</Link>
+            <a href="#contact">Get a Project Estimate</a>
           </Button>
           <Button
             variant="outline"
@@ -93,7 +92,7 @@ export function Hero() {
             asChild
             className="border-white/30 bg-transparent text-white hover:bg-white/10 hover:text-white"
           >
-            <a href="#benefits">Learn More</a>
+            <a href="#projects">See the builds</a>
           </Button>
         </div>
       </div>

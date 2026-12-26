@@ -16,15 +16,15 @@ export function Contact() {
         <AnimatedSection>
           <div>
             <Badge variant="secondary" className="mb-4">
-              Get In Touch
+              Project estimate
             </Badge>
             <h2 className="text-3xl font-bold tracking-tight md:text-4xl">
-              Let&apos;s Build Something Better
+              Get a Project Estimate
             </h2>
             <p className="mt-4 max-w-lg text-muted-foreground">
-              Whether you&apos;re planning a build, sourcing natural materials,
-              or exploring our training courses — we&apos;d love to hear from
-              you.
+              Tell us about the site, whether you want preformed fiber blocks
+              or cast-in-place fiber walls, and the roof you have in mind.
+              We&apos;ll follow up from San Carlos City.
             </p>
             <div className="mt-8">
               <Button asChild size="lg">

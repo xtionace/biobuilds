@@ -8,6 +8,7 @@ const SALES_EMAIL = "sales@biobuildsystems.com"
 
 const routeLinks = [
   { label: "Home", to: "/" },
+  { label: "Projects", to: "/projects" },
 ] as const
 
 const hashLinks = [
