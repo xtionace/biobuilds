@@ -27,6 +27,8 @@ export type Project = {
   location: string
   summary: string
   details: string[]
+  facts: string[]
+  highlights: { src: string; alt: string }[]
   cover: ProjectMedia & { kind: "image" }
   gallery: ProjectMedia[]
 }
@@ -47,6 +49,26 @@ export const circleHouse: Project = {
     "The blocks are preformed off the wall: rice-husk fiber mixed with a lime-dominant binder, molded into curved hollow units, then carried and set in courses.",
     "Photos show the circular wall going up in block courses, with cylinders and rebar cages set along the top of the wall, then the same round wall finished with a plaster coat.",
     "Bamboo poles stand around the building as work proceeds. The finished walls are meant to stay breathable, so the specified finish is lime plaster and lime wash.",
+  ],
+  facts: [
+    "Curved hollow blocks, molded before they reach the wall",
+    "Laid in courses on the circular wall",
+    "Plastered round walls and a blue metal roof",
+    "Specified finish: breathable lime plaster and lime wash",
+  ],
+  highlights: [
+    {
+      src: circle("crew-lifting-curved-block.webp"),
+      alt: "Crew member carrying a large curved FiberCrete block with two handles",
+    },
+    {
+      src: circle("circular-wall-courses.webp"),
+      alt: "Circular wall of FiberCrete blocks in courses, with cylinders set along the top",
+    },
+    {
+      src: circle("plastered-round-wall.webp"),
+      alt: "Plastered round wall of Circle House with a blue roof and bamboo scaffolding",
+    },
   ],
   cover: {
     kind: "image",
@@ -134,6 +156,26 @@ export const dirtyKitchen: Project = {
     "Cast-in-place FiberCrete is mixed and placed on site. The mix is hand-tamped inside reusable formwork, so the wall comes out as one continuous piece around the frame rather than as stacked blocks.",
     "The bamboo frame goes up first. Site photos show bamboo posts on concrete footings, a poured slab, and bamboo roof framing.",
     "Formwork photos show the rice-husk mix being placed between boards around vertical posts. After the forms come off, the wall is finished with breathable lime plaster and lime wash.",
+  ],
+  facts: [
+    "Bamboo posts and beams standing on a poured slab",
+    "Rice-husk mix hand-tamped inside reusable formwork",
+    "Bamboo roof framing over the post cluster",
+    "Specified finish: breathable lime plaster and lime wash",
+  ],
+  highlights: [
+    {
+      src: kitchen("slab-and-bamboo-posts.webp"),
+      alt: "Concrete slab pour beside bamboo posts on concrete footings",
+    },
+    {
+      src: kitchen("formwork-tamping.webp"),
+      alt: "Rice-husk fiber mix being placed inside timber formwork around vertical posts",
+    },
+    {
+      src: kitchen("bamboo-roof-framing.webp"),
+      alt: "Bamboo roof framing radiating from a cluster of bamboo posts",
+    },
   ],
   cover: {
     kind: "image",

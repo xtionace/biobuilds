@@ -80,10 +80,9 @@ export function About() {
               themselves are the problem. We're changing that.
             </p>
             <p>
-              BioBuilds uses bamboo framing, cast-in-place ecocrete, and
-              rice-husk insulation to create homes that insulate ten times
-              better than standard CHB — naturally cool, from walls to
-              roof.
+              BioBuilds uses bamboo framing with preformed fiber blocks or
+              cast-in-place fiber walls, finished with breathable lime
+              plaster and lime wash.
             </p>
           </div>
         </div>

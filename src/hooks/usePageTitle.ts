@@ -2,7 +2,7 @@ import { useEffect } from "react"
 
 const BASE_TITLE = "BioBuilds"
 const DEFAULT_TITLE = `${BASE_TITLE} — Sustainable Building Blocks from Philippine Rice Husks`
-const DEFAULT_DESCRIPTION = "BioBuilds produces sustainable, affordable eco blocks from rice husks and lime. Fire resistant, termite proof, and carbon negative building materials for the Philippines."
+const DEFAULT_DESCRIPTION = "BioBuilds builds with rice-husk fiber and a natural lime binder in the Philippines: preformed fiber blocks, cast-in-place fiber walls, and bamboo roofs."
 
 export function usePageTitle(pageTitle?: string, description?: string) {
   useEffect(() => {

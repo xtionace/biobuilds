@@ -42,14 +42,14 @@ const manufacturingSteps: ManufacturingStep[] = [
     icon: Wheat,
     title: "Rice Husks",
     description:
-      "Abundant agricultural waste from local rice mills — 4 million tons available annually.",
+      "Agricultural leftover from local rice mills, used here as the fiber in the wall mix.",
   },
   {
     step: 2,
     icon: Droplets,
     title: "Natural Lime Binder",
     description:
-      "Mixed with natural lime and water to create a strong, carbon-absorbing composite.",
+      "Rice-husk fiber mixed with a natural lime binder and water, then formed into blocks or cast walls.",
   },
   {
     step: 3,

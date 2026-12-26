@@ -4,7 +4,7 @@ import {
   Leaf,
   ThermometerSun,
   Flame,
-  BugOff,
+  Droplets,
   Zap,
   Feather,
   TreeDeciduous,
@@ -43,37 +43,37 @@ const benefits: Benefit[] = [
     icon: ThermometerSun,
     title: "Thermal Insulation",
     description:
-      "Rice-husk walls and Bingo Roof insulation keep interiors dramatically cooler in tropical heat — cutting the need for air conditioning.",
+      "Rice-husk fiber walls are thicker and more porous than a typical uninsulated hollow-block wall, which helps rooms stay more comfortable in tropical heat.",
   },
   {
     icon: Flame,
     title: "Fire Resistant",
     description:
-      "Lime-based composition provides natural fire resistance, meeting Philippine building safety standards.",
+      "The wall mix is rice-husk fiber with a lime binder, finished with breathable lime plaster and lime wash. Ask us about fire requirements for your site.",
   },
   {
-    icon: BugOff,
-    title: "Bug Resistant",
+    icon: Droplets,
+    title: "Breathable Finish",
     description:
-      "Alkaline materials naturally repel insects — no chemical treatment needed for long-lasting protection.",
+      "Specified finish is breathable lime plaster and lime wash, so the wall can still dry.",
   },
   {
     icon: Zap,
-    title: "Fast Assembly",
+    title: "Site Assembly",
     description:
-      "Dry-fit eco blocks and prefabricated bamboo framing cut construction time by up to 30% compared to conventional methods.",
+      "Preformed blocks are carried to the wall and laid in courses. Cast-in-place walls are tamped in formwork around the frame. Timing depends on the crew and the site.",
   },
   {
     icon: Feather,
     title: "Lightweight",
     description:
-      "Significantly lighter than concrete blocks, reducing transportation costs and making on-site handling easier.",
+      "Rice-husk fiber blocks are lighter to carry than typical concrete blocks, which shows up in the Circle House photos of crew handling curved units.",
   },
   {
     icon: TreeDeciduous,
-    title: "Carbon Negative",
+    title: "Rice-husk materials",
     description:
-      "Sequesters CO₂ during the curing process — every block built is carbon removed from the atmosphere.",
+      "Walls use rice husks from local mills and a natural lime binder, in place of a cement-heavy block wall.",
   },
 ]
 

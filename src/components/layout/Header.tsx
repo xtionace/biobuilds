@@ -69,7 +69,7 @@ export function Header() {
 
   // Scroll-spy: track which section is in view on the home page
   const sectionIds = useMemo(
-    () => ["hero", "projects", "benefits", "product", "why-rice", "about", "contact"],
+    () => ["hero", "systems", "projects", "film", "media", "benefits", "product", "why-rice", "about", "contact"],
     [],
   )
   const activeSectionId = useActiveSection(sectionIds)

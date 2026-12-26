@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { AnimatedSection } from "@/components/ui/animated-section"
+import { FeaturedFilm } from "@/sections/FeaturedFilm"
 import { circleHouse, dirtyKitchen, projects } from "@/data/projects"
 
 export function ProjectsPage() {
@@ -40,6 +41,8 @@ export function ProjectsPage() {
           </p>
         </div>
       </section>
+
+      <FeaturedFilm variant="default" />
 
       <Section>
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
