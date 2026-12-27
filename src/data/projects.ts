@@ -165,26 +165,60 @@ export const dirtyKitchen: Project = {
   ],
   highlights: [
     {
-      src: kitchen("bamboo-roof-framing.webp"),
-      alt: "Bamboo roof framing radiating from a cluster of bamboo posts",
+      src: kitchen("bamboo-pavilion-blue-roof.webp"),
+      alt: "Bamboo Dirty Kitchen pavilion under a blue metal roof, with palms and Circle House beside it",
+    },
+    {
+      src: kitchen("bamboo-rafters-blue-sky.webp"),
+      alt: "Double-layer bamboo purlins and rafters under a blue metal roof against a clear blue sky",
     },
     {
       src: kitchen("formwork-tamping.webp"),
       alt: "Rice-husk fiber mix being placed inside timber formwork around vertical posts",
     },
-    {
-      src: kitchen("wall-form-texture.webp"),
-      alt: "Cast-in-place wall surface showing the texture left by formwork boards",
-    },
   ],
   cover: {
     kind: "image",
-    src: kitchen("bamboo-roof-framing.webp"),
-    alt: "Bamboo roof framing radiating from a cluster of bamboo posts",
+    src: kitchen("bamboo-pavilion-blue-roof.webp"),
+    alt: "Bamboo Dirty Kitchen pavilion with a blue metal roof in San Carlos City",
     caption:
-      "Bamboo roof framing over the post cluster — the structural skeleton that cast-in-place walls wrap around.",
+      "Bamboo Dirty Kitchen pavilion with a blue metal roof in San Carlos City, with palms and Circle House beside it.",
   },
   gallery: [
+    {
+      kind: "image",
+      src: kitchen("bamboo-pavilion-blue-roof.webp"),
+      alt: "Wide front view of the bamboo Dirty Kitchen pavilion under a blue metal roof",
+      caption:
+        "Bamboo Dirty Kitchen pavilion with a blue metal roof, palms, and Circle House beside it in San Carlos City.",
+    },
+    {
+      kind: "image",
+      src: kitchen("dirty-kitchen-exterior-frame.webp"),
+      alt: "Three-quarter exterior view of the bamboo Dirty Kitchen frame under a blue metal roof",
+      caption:
+        "Three-quarter exterior view of the bamboo Dirty Kitchen frame under the blue metal roof.",
+    },
+    {
+      kind: "image",
+      src: kitchen("bamboo-rafters-blue-sky.webp"),
+      alt: "Close-up of double-layer bamboo purlins, rafters, and blue metal roof against a clear blue sky",
+      caption:
+        "Double-layer bamboo purlins and rafters under the blue metal roof.",
+    },
+    {
+      kind: "image",
+      src: kitchen("bamboo-eaves-underside.webp"),
+      alt: "Upward view along the bamboo roof eaves, with foliage beyond the pavilion",
+      caption: "Looking up along the bamboo roof eaves and the trees beyond.",
+    },
+    {
+      kind: "image",
+      src: kitchen("crew-installing-blue-roof.webp"),
+      alt: "Crew on the roof edge installing blue metal roofing over the bamboo frame",
+      caption:
+        "Crew installing blue metal roofing over the bamboo Dirty Kitchen frame.",
+    },
     {
       kind: "image",
       src: kitchen("bamboo-roof-framing.webp"),
@@ -240,8 +274,16 @@ export const carouselImages: { src: string; alt: string }[] = [
     alt: "Finished Circle House with plastered walls and blue roof",
   },
   {
+    src: kitchen("bamboo-pavilion-blue-roof.webp"),
+    alt: "Bamboo Dirty Kitchen pavilion with a blue metal roof in San Carlos City",
+  },
+  {
     src: kitchen("formwork-tamping.webp"),
     alt: "Cast-in-place FiberCrete being tamped in formwork",
+  },
+  {
+    src: kitchen("bamboo-rafters-blue-sky.webp"),
+    alt: "Bamboo purlins and rafters under a blue metal roof against a clear blue sky",
   },
   {
     src: kitchen("bamboo-roof-framing.webp"),
